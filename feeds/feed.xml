@@ -4,17 +4,24 @@
         <description><![CDATA[Latest opinion pieces from The Daily Star]]></description>
         <link>https://www.thedailystar.net</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 29 Nov 2026 09:43:10 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 18:25:44 GMT</lastBuildDate>
         <atom:link href="https://www.thedailystar.net/opinion" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 29 Nov 2026 09:43:10 GMT</pubDate>
+        <pubDate>Sun, 29 Nov 2026 18:25:44 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
+            <title><![CDATA[Time to overhaul National University]]></title>
+            <description><![CDATA[Address its systemic weaknesses to improve students’ learning and job prospects.]]></description>
+            <link>https://www.thedailystar.net/opinion/editorial/news/time-overhaul-national-university-4335906</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/time-overhaul-national-university-4335906</guid>
+            <pubDate>Sun, 29 Nov 2026 18:25:44 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Is Bangladesh missing out on the AI boom?]]></title>
-            <description><![CDATA[In the 1990s, when commercial internet began taking off, Bangladesh was poorly positioned to benefit from the new technology that was taking the rest of the world by storm.]]></description>
+            <description><![CDATA[By Zarif Faiaz]]></description>
             <link>https://www.thedailystar.net/opinion/views/news/bangladesh-missing-out-the-ai-boom-4335316</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/bangladesh-missing-out-the-ai-boom-4335316</guid>
             <dc:creator><![CDATA[Zarif Faiaz]]></dc:creator>
-            <pubDate>Sun, 29 Nov 2026 09:43:10 GMT</pubDate>
+            <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Why a new Ganges treaty is needed and what must be done]]></title>
@@ -22,7 +29,13 @@
             <link>https://www.thedailystar.net/opinion/views/news/why-new-ganges-treaty-needed-and-what-must-be-done-4335336</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/why-new-ganges-treaty-needed-and-what-must-be-done-4335336</guid>
             <dc:creator><![CDATA[Md. Mostafa Ali]]></dc:creator>
-            <pubDate>Sun, 29 Nov 2026 09:43:10 GMT</pubDate>
+            <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Reaction  / No dynasty is above justice]]></title>
+            <link>https://www.thedailystar.net/opinion/views/news/no-dynasty-above-justice-4335916</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/no-dynasty-above-justice-4335916</guid>
+            <pubDate>Sun, 29 Nov 2026 18:25:44 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[The Speaker’s words mustn’t be misinterpreted to distort 1971]]></title>
@@ -30,7 +43,7 @@
             <link>https://www.thedailystar.net/opinion/views/news/the-speakers-words-mustnt-be-misinterpreted-distort-1971-4335321</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-speakers-words-mustnt-be-misinterpreted-distort-1971-4335321</guid>
             <dc:creator><![CDATA[Jannatul Naym Pieal]]></dc:creator>
-            <pubDate>Sun, 29 Nov 2026 09:43:10 GMT</pubDate>
+            <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Ganges Water Sharing Treaty / ‘A treaty with limitations is better than no treaty’]]></title>
@@ -38,7 +51,7 @@
             <link>https://www.thedailystar.net/opinion/views/news/treaty-limitations-better-no-treaty-4335326</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/treaty-limitations-better-no-treaty-4335326</guid>
             <dc:creator><![CDATA[Badiuzzaman Bay]]></dc:creator>
-            <pubDate>Sun, 29 Nov 2026 09:43:10 GMT</pubDate>
+            <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Jaiswal’s comments on communal violence unhelpful]]></title>
@@ -55,26 +68,10 @@
             <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Stop treating Dhaka's water as an endless resource]]></title>
-            <description><![CDATA[By Imrul Mohammad Sifat]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/stop-treating-dhakas-water-endless-resource-4334806</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/stop-treating-dhakas-water-endless-resource-4334806</guid>
-            <dc:creator><![CDATA[Imrul Mohammad Sifat]]></dc:creator>
-            <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Bangladesh’s problems are rooted in systemic inequalities]]></title>
-            <description><![CDATA[By Altaf Parvez]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/bangladeshs-problems-are-rooted-systemic-inequalities-4334811</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/bangladeshs-problems-are-rooted-systemic-inequalities-4334811</guid>
-            <dc:creator><![CDATA[Altaf Parvez]]></dc:creator>
-            <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Shishu Paribar homes need care]]></title>
             <link>https://www.thedailystar.net/opinion/editorial/news/shishu-paribar-homes-need-care-4335311</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/shishu-paribar-homes-need-care-4335311</guid>
-            <pubDate>Sun, 29 Nov 2026 09:43:10 GMT</pubDate>
+            <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Act now to curb antibiotic resistance]]></title>
@@ -99,6 +96,22 @@
             <link>https://www.thedailystar.net/opinion/editorial/news/us-tariff-threats-are-unfair-irrational-4333966</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/us-tariff-threats-are-unfair-irrational-4333966</guid>
             <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Technology alone cannot bridge our mental health treatment gap]]></title>
+            <description><![CDATA[By Imdadul Haque Talukdar]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/technology-alone-cannot-bridge-our-mental-health-treatment-gap-4334816</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/technology-alone-cannot-bridge-our-mental-health-treatment-gap-4334816</guid>
+            <dc:creator><![CDATA[Imdadul Haque Talukdar]]></dc:creator>
+            <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Stop treating Dhaka's water as an endless resource]]></title>
+            <description><![CDATA[By Imrul Mohammad Sifat]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/stop-treating-dhakas-water-endless-resource-4334806</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/stop-treating-dhakas-water-endless-resource-4334806</guid>
+            <dc:creator><![CDATA[Imrul Mohammad Sifat]]></dc:creator>
+            <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Column by Mahfuz Anam / PM’s policy is ‘Bangladesh first’, for others it is self-interest first]]></title>
@@ -138,22 +151,6 @@
             <link>https://www.thedailystar.net/opinion/views/news/healthcare-should-not-come-the-cost-financial-security-4333831</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/healthcare-should-not-come-the-cost-financial-security-4333831</guid>
             <dc:creator><![CDATA[Sumit Banik]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Shastho Batayon helpline: Why let a lifeline to healthcare fall silent over unpaid bills?]]></title>
-            <description><![CDATA[By M Morshed Alam]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/shastho-batayon-helpline-why-let-lifeline-healthcare-fall-silent-over-unpaid-bills-4333246</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/shastho-batayon-helpline-why-let-lifeline-healthcare-fall-silent-over-unpaid-bills-4333246</guid>
-            <dc:creator><![CDATA[M Morshed Alam]]></dc:creator>
-            <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The failure of climate leadership is a failure of gender justice, too]]></title>
-            <description><![CDATA[By Farah Kabir]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/the-failure-climate-leadership-failure-gender-justice-too-4333261</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-failure-climate-leadership-failure-gender-justice-too-4333261</guid>
-            <dc:creator><![CDATA[Farah Kabir]]></dc:creator>
             <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
