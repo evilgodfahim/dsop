@@ -4,16 +4,54 @@
         <description><![CDATA[Latest opinion pieces from The Daily Star]]></description>
         <link>https://www.thedailystar.net</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 30 Nov 2026 23:01:46 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 01 Dec 2026 13:34:57 GMT</lastBuildDate>
         <atom:link href="https://www.thedailystar.net/opinion" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 30 Nov 2026 23:01:46 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 13:34:57 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
+            <title><![CDATA[Reverse the slide in health and gender equality]]></title>
+            <description><![CDATA[Bangladesh is falling behind in key indicators.]]></description>
+            <link>https://www.thedailystar.net/opinion/editorial/news/reverse-the-slide-health-and-gender-equality-4337726</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/reverse-the-slide-health-and-gender-equality-4337726</guid>
+            <pubDate>Tue, 01 Dec 2026 13:34:57 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[A case for fewer, better-coordinated ministries that deliver more for less]]></title>
+            <description><![CDATA[By Mir Aftabuddin Ahmed]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/case-fewer-better-coordinated-ministries-deliver-more-less-4337141</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/case-fewer-better-coordinated-ministries-deliver-more-less-4337141</guid>
+            <dc:creator><![CDATA[Mir Aftabuddin Ahmed]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 13:34:57 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Maternal care should be part of the fight against violence against women]]></title>
+            <description><![CDATA[By Sahar Raza]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/maternal-care-should-be-part-the-fight-against-violence-against-women-4337156</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/maternal-care-should-be-part-the-fight-against-violence-against-women-4337156</guid>
+            <dc:creator><![CDATA[Sahar Raza]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 13:34:57 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[COP31 and the unresolved burden of climate action]]></title>
+            <description><![CDATA[By Fahmida Khatun]]></description>
+            <link>https://www.thedailystar.net/opinion/views/macro-mirror/news/cop31-and-the-unresolved-burden-climate-action-4337171</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/macro-mirror/news/cop31-and-the-unresolved-burden-climate-action-4337171</guid>
+            <dc:creator><![CDATA[Fahmida Khatun]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 13:34:57 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[A glimmer of hope in Bangladesh's quest to secure GI protection for Tangail sarees]]></title>
+            <description><![CDATA[By Aparajita DebnathAnupam Debashis Roy]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/glimmer-hope-bangladeshs-quest-secure-gi-protection-tangail-sarees-4337191</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/glimmer-hope-bangladeshs-quest-secure-gi-protection-tangail-sarees-4337191</guid>
+            <dc:creator><![CDATA[Aparajita DebnathAnupam Debashis Roy]]></dc:creator>
+            <pubDate>Tue, 01 Dec 2026 13:34:57 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Pharma sector must make the most of the LDC extension]]></title>
-            <description><![CDATA[Use the additional years to build a competitive and resilient industry.]]></description>
             <link>https://www.thedailystar.net/opinion/editorial/news/pharma-sector-must-make-the-most-the-ldc-extension-4336856</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/pharma-sector-must-make-the-most-the-ldc-extension-4336856</guid>
-            <pubDate>Mon, 30 Nov 2026 23:01:46 GMT</pubDate>
+            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Can we build a greener paper industry from our own resources?]]></title>
@@ -21,7 +59,7 @@
             <link>https://www.thedailystar.net/opinion/views/news/can-we-build-greener-paper-industry-our-own-resources-4336836</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/can-we-build-greener-paper-industry-our-own-resources-4336836</guid>
             <dc:creator><![CDATA[Nafew Sajed Joy]]></dc:creator>
-            <pubDate>Mon, 30 Nov 2026 23:01:46 GMT</pubDate>
+            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Dengue control needs strong planning]]></title>
@@ -30,36 +68,10 @@
             <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[How fair is the new minimum wage for garment workers?]]></title>
-            <description><![CDATA[By Kallol Mustafa]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/how-fair-the-new-minimum-wage-garment-workers-4336281</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/how-fair-the-new-minimum-wage-garment-workers-4336281</guid>
-            <dc:creator><![CDATA[Kallol Mustafa]]></dc:creator>
-            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Bangladesh should rethink its approach to sharing river water with India]]></title>
-            <description><![CDATA[By S Nazrul Islam]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/bangladesh-should-rethink-its-approach-sharing-river-water-india-4336291</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/bangladesh-should-rethink-its-approach-sharing-river-water-india-4336291</guid>
-            <dc:creator><![CDATA[S Nazrul Islam]]></dc:creator>
-            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[High Court directive on children's online safety must lead to wider reform]]></title>
-            <description><![CDATA[By Md Nazmul Hossain Sefat]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/high-court-directive-childrens-online-safety-must-lead-wider-reform-4336286</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/high-court-directive-childrens-online-safety-must-lead-wider-reform-4336286</guid>
-            <dc:creator><![CDATA[Md Nazmul Hossain Sefat]]></dc:creator>
-            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[What we can learn from China's push for green skills]]></title>
-            <description><![CDATA[By Manzoor Ahmed]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/what-we-can-learn-chinas-push-green-skills-4336296</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/what-we-can-learn-chinas-push-green-skills-4336296</guid>
-            <dc:creator><![CDATA[Manzoor Ahmed]]></dc:creator>
-            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[Rising HIV cases warrant closer scrutiny]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/rising-hiv-cases-warrant-closer-scrutiny-4337126</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/rising-hiv-cases-warrant-closer-scrutiny-4337126</guid>
+            <pubDate>Tue, 01 Dec 2026 13:34:57 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Time to overhaul National University]]></title>
@@ -86,16 +98,36 @@
             <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Target Khulna’s drug kingpins]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/target-khulnas-drug-kingpins-4334571</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/target-khulnas-drug-kingpins-4334571</guid>
-            <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[Bangladesh should rethink its approach to sharing river water with India]]></title>
+            <description><![CDATA[By S Nazrul Islam]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/bangladesh-should-rethink-its-approach-sharing-river-water-india-4336291</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/bangladesh-should-rethink-its-approach-sharing-river-water-india-4336291</guid>
+            <dc:creator><![CDATA[S Nazrul Islam]]></dc:creator>
+            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Urgently tackle the nutrition crisis]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/urgently-tackle-the-nutrition-crisis-4334276</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/urgently-tackle-the-nutrition-crisis-4334276</guid>
-            <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[What we can learn from China's push for green skills]]></title>
+            <description><![CDATA[By Manzoor Ahmed]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/what-we-can-learn-chinas-push-green-skills-4336296</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/what-we-can-learn-chinas-push-green-skills-4336296</guid>
+            <dc:creator><![CDATA[Manzoor Ahmed]]></dc:creator>
+            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[High Court directive on children's online safety must lead to wider reform]]></title>
+            <description><![CDATA[By Md Nazmul Hossain Sefat]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/high-court-directive-childrens-online-safety-must-lead-wider-reform-4336286</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/high-court-directive-childrens-online-safety-must-lead-wider-reform-4336286</guid>
+            <dc:creator><![CDATA[Md Nazmul Hossain Sefat]]></dc:creator>
+            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Is Bangladesh missing out on the AI boom?]]></title>
+            <description><![CDATA[By Zarif Faiaz]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/bangladesh-missing-out-the-ai-boom-4335316</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/bangladesh-missing-out-the-ai-boom-4335316</guid>
+            <dc:creator><![CDATA[Zarif Faiaz]]></dc:creator>
+            <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Reaction  / No dynasty is above justice]]></title>
@@ -118,38 +150,6 @@
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/why-new-ganges-treaty-needed-and-what-must-be-done-4335336</guid>
             <dc:creator><![CDATA[Md. Mostafa Ali]]></dc:creator>
             <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Bangladesh’s problems are rooted in systemic inequalities]]></title>
-            <description><![CDATA[By Altaf Parvez]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/bangladeshs-problems-are-rooted-systemic-inequalities-4334811</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/bangladeshs-problems-are-rooted-systemic-inequalities-4334811</guid>
-            <dc:creator><![CDATA[Altaf Parvez]]></dc:creator>
-            <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Bangladesh must learn to trade electricity, not just import it]]></title>
-            <description><![CDATA[By Khondaker Golam MoazzemMd Mehadi Hasan Shamim]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/bangladesh-must-learn-trade-electricity-not-just-import-it-4334796</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/bangladesh-must-learn-trade-electricity-not-just-import-it-4334796</guid>
-            <dc:creator><![CDATA[Khondaker Golam MoazzemMd Mehadi Hasan Shamim]]></dc:creator>
-            <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Technology alone cannot bridge our mental health treatment gap]]></title>
-            <description><![CDATA[By Imdadul Haque Talukdar]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/technology-alone-cannot-bridge-our-mental-health-treatment-gap-4334816</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/technology-alone-cannot-bridge-our-mental-health-treatment-gap-4334816</guid>
-            <dc:creator><![CDATA[Imdadul Haque Talukdar]]></dc:creator>
-            <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Stop treating Dhaka's water as an endless resource]]></title>
-            <description><![CDATA[By Imrul Mohammad Sifat]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/stop-treating-dhakas-water-endless-resource-4334806</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/stop-treating-dhakas-water-endless-resource-4334806</guid>
-            <dc:creator><![CDATA[Imrul Mohammad Sifat]]></dc:creator>
-            <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
