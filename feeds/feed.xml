@@ -4,16 +4,47 @@
         <description><![CDATA[Latest opinion pieces from The Daily Star]]></description>
         <link>https://www.thedailystar.net</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 01 Dec 2026 13:34:57 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 02 Dec 2026 12:08:38 GMT</lastBuildDate>
         <atom:link href="https://www.thedailystar.net/opinion" rel="self" type="application/rss+xml"/>
-        <pubDate>Tue, 01 Dec 2026 13:34:57 GMT</pubDate>
+        <pubDate>Wed, 02 Dec 2026 12:08:38 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
+            <title><![CDATA[COP31 and Bangladesh’s growing climate finance dilemma]]></title>
+            <description><![CDATA[Bangladesh needs to spend considerably more on climate adaptation.]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/cop31-and-bangladeshs-growing-climate-finance-dilemma-4338066</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/cop31-and-bangladeshs-growing-climate-finance-dilemma-4338066</guid>
+            <dc:creator><![CDATA[Selim Raihan]]></dc:creator>
+            <pubDate>Wed, 02 Dec 2026 12:08:38 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Fight Nipah virus without waging a war on bats]]></title>
+            <description><![CDATA[By Fariha Sultana]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/fight-nipah-virus-without-waging-war-bats-4338096</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/fight-nipah-virus-without-waging-war-bats-4338096</guid>
+            <dc:creator><![CDATA[Fariha Sultana]]></dc:creator>
+            <pubDate>Wed, 02 Dec 2026 12:08:38 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[We need to understand why girls are really married off early and act accordingly]]></title>
+            <description><![CDATA[By Tasmiah T Rahman]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/we-need-understand-why-girls-are-really-married-early-and-act-accordingly-4338101</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/we-need-understand-why-girls-are-really-married-early-and-act-accordingly-4338101</guid>
+            <dc:creator><![CDATA[Tasmiah T Rahman]]></dc:creator>
+            <pubDate>Wed, 02 Dec 2026 12:08:38 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The ICJ Rohingya verdict offers us a chance to lead abroad and unite at home]]></title>
+            <description><![CDATA[By Mir Ahmad Bin Quasem]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/the-icj-rohingya-verdict-offers-us-chance-lead-abroad-and-unite-home-4338106</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-icj-rohingya-verdict-offers-us-chance-lead-abroad-and-unite-home-4338106</guid>
+            <dc:creator><![CDATA[Mir Ahmad Bin Quasem]]></dc:creator>
+            <pubDate>Wed, 02 Dec 2026 12:08:38 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Reverse the slide in health and gender equality]]></title>
-            <description><![CDATA[Bangladesh is falling behind in key indicators.]]></description>
             <link>https://www.thedailystar.net/opinion/editorial/news/reverse-the-slide-health-and-gender-equality-4337726</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/reverse-the-slide-health-and-gender-equality-4337726</guid>
-            <pubDate>Tue, 01 Dec 2026 13:34:57 GMT</pubDate>
+            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[A case for fewer, better-coordinated ministries that deliver more for less]]></title>
@@ -21,7 +52,7 @@
             <link>https://www.thedailystar.net/opinion/views/news/case-fewer-better-coordinated-ministries-deliver-more-less-4337141</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/case-fewer-better-coordinated-ministries-deliver-more-less-4337141</guid>
             <dc:creator><![CDATA[Mir Aftabuddin Ahmed]]></dc:creator>
-            <pubDate>Tue, 01 Dec 2026 13:34:57 GMT</pubDate>
+            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Maternal care should be part of the fight against violence against women]]></title>
@@ -29,7 +60,7 @@
             <link>https://www.thedailystar.net/opinion/views/news/maternal-care-should-be-part-the-fight-against-violence-against-women-4337156</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/maternal-care-should-be-part-the-fight-against-violence-against-women-4337156</guid>
             <dc:creator><![CDATA[Sahar Raza]]></dc:creator>
-            <pubDate>Tue, 01 Dec 2026 13:34:57 GMT</pubDate>
+            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[COP31 and the unresolved burden of climate action]]></title>
@@ -37,21 +68,37 @@
             <link>https://www.thedailystar.net/opinion/views/macro-mirror/news/cop31-and-the-unresolved-burden-climate-action-4337171</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/macro-mirror/news/cop31-and-the-unresolved-burden-climate-action-4337171</guid>
             <dc:creator><![CDATA[Fahmida Khatun]]></dc:creator>
-            <pubDate>Tue, 01 Dec 2026 13:34:57 GMT</pubDate>
+            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[A glimmer of hope in Bangladesh's quest to secure GI protection for Tangail sarees]]></title>
-            <description><![CDATA[By Aparajita DebnathAnupam Debashis Roy]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/glimmer-hope-bangladeshs-quest-secure-gi-protection-tangail-sarees-4337191</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/glimmer-hope-bangladeshs-quest-secure-gi-protection-tangail-sarees-4337191</guid>
-            <dc:creator><![CDATA[Aparajita DebnathAnupam Debashis Roy]]></dc:creator>
-            <pubDate>Tue, 01 Dec 2026 13:34:57 GMT</pubDate>
+            <title><![CDATA[Recognise reproductive coercion as domestic violence]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/recognise-reproductive-coercion-domestic-violence-4338046</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/recognise-reproductive-coercion-domestic-violence-4338046</guid>
+            <pubDate>Wed, 02 Dec 2026 12:08:38 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Rising HIV cases warrant closer scrutiny]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/rising-hiv-cases-warrant-closer-scrutiny-4337126</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/rising-hiv-cases-warrant-closer-scrutiny-4337126</guid>
+            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Pharma sector must make the most of the LDC extension]]></title>
             <link>https://www.thedailystar.net/opinion/editorial/news/pharma-sector-must-make-the-most-the-ldc-extension-4336856</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/pharma-sector-must-make-the-most-the-ldc-extension-4336856</guid>
             <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Dengue control needs strong planning]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/dengue-control-needs-strong-planning-4336276</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/dengue-control-needs-strong-planning-4336276</guid>
+            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Time to overhaul National University]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/time-overhaul-national-university-4335906</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/time-overhaul-national-university-4335906</guid>
+            <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Can we build a greener paper industry from our own resources?]]></title>
@@ -62,40 +109,12 @@
             <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Dengue control needs strong planning]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/dengue-control-needs-strong-planning-4336276</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/dengue-control-needs-strong-planning-4336276</guid>
+            <title><![CDATA[How fair is the new minimum wage for garment workers?]]></title>
+            <description><![CDATA[By Kallol Mustafa]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/how-fair-the-new-minimum-wage-garment-workers-4336281</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/how-fair-the-new-minimum-wage-garment-workers-4336281</guid>
+            <dc:creator><![CDATA[Kallol Mustafa]]></dc:creator>
             <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Rising HIV cases warrant closer scrutiny]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/rising-hiv-cases-warrant-closer-scrutiny-4337126</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/rising-hiv-cases-warrant-closer-scrutiny-4337126</guid>
-            <pubDate>Tue, 01 Dec 2026 13:34:57 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Time to overhaul National University]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/time-overhaul-national-university-4335906</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/time-overhaul-national-university-4335906</guid>
-            <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Shishu Paribar homes need care]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/shishu-paribar-homes-need-care-4335311</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/shishu-paribar-homes-need-care-4335311</guid>
-            <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Jaiswal’s comments on communal violence unhelpful]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/jaiswals-comments-communal-violence-unhelpful-4335126</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/jaiswals-comments-communal-violence-unhelpful-4335126</guid>
-            <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Act now to curb antibiotic resistance]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/act-now-curb-antibiotic-resistance-4334736</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/act-now-curb-antibiotic-resistance-4334736</guid>
-            <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Bangladesh should rethink its approach to sharing river water with India]]></title>
@@ -133,22 +152,6 @@
             <title><![CDATA[Reaction  / No dynasty is above justice]]></title>
             <link>https://www.thedailystar.net/opinion/views/news/no-dynasty-above-justice-4335916</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/no-dynasty-above-justice-4335916</guid>
-            <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The Speaker’s words mustn’t be misinterpreted to distort 1971]]></title>
-            <description><![CDATA[By Jannatul Naym Pieal]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/the-speakers-words-mustnt-be-misinterpreted-distort-1971-4335321</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-speakers-words-mustnt-be-misinterpreted-distort-1971-4335321</guid>
-            <dc:creator><![CDATA[Jannatul Naym Pieal]]></dc:creator>
-            <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why a new Ganges treaty is needed and what must be done]]></title>
-            <description><![CDATA[By Md. Mostafa Ali]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/why-new-ganges-treaty-needed-and-what-must-be-done-4335336</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/why-new-ganges-treaty-needed-and-what-must-be-done-4335336</guid>
-            <dc:creator><![CDATA[Md. Mostafa Ali]]></dc:creator>
             <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
