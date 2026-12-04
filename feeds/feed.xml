@@ -4,13 +4,20 @@
         <description><![CDATA[Latest opinion pieces from The Daily Star]]></description>
         <link>https://www.thedailystar.net</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 04 Dec 2026 08:49:27 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 17:37:43 GMT</lastBuildDate>
         <atom:link href="https://www.thedailystar.net/opinion" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 04 Dec 2026 08:49:27 GMT</pubDate>
+        <pubDate>Fri, 04 Dec 2026 17:37:43 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
+            <title><![CDATA[Uphold the independence of the judiciary]]></title>
+            <description><![CDATA[Strengthen the police instead of granting sweeping powers to executive magistrates]]></description>
+            <link>https://www.thedailystar.net/opinion/editorial/news/uphold-the-independence-the-judiciary-4352731</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/uphold-the-independence-the-judiciary-4352731</guid>
+            <pubDate>Fri, 04 Dec 2026 17:37:43 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Column by Mahfuz Anam / The three-year ‘window of opportunity’]]></title>
-            <description><![CDATA[Is the private sector ready to provide the leadership that the country needs?]]></description>
+            <description><![CDATA[By Mahfuz Anam]]></description>
             <link>https://www.thedailystar.net/opinion/views/the-third-view/news/the-three-year-window-opportunity-4339781</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/the-third-view/news/the-three-year-window-opportunity-4339781</guid>
             <dc:creator><![CDATA[Mahfuz Anam]]></dc:creator>
@@ -22,7 +29,7 @@
             <link>https://www.thedailystar.net/opinion/views/news/proposed-banking-reforms-are-welcome-move-important-gaps-still-remain-4339841</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/proposed-banking-reforms-are-welcome-move-important-gaps-still-remain-4339841</guid>
             <dc:creator><![CDATA[Md Main Uddin]]></dc:creator>
-            <pubDate>Fri, 04 Dec 2026 08:49:27 GMT</pubDate>
+            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[British Bangladeshis must move beyond divisive politics]]></title>
@@ -30,13 +37,13 @@
             <link>https://www.thedailystar.net/opinion/views/news/british-bangladeshis-must-move-beyond-divisive-politics-4339851</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/british-bangladeshis-must-move-beyond-divisive-politics-4339851</guid>
             <dc:creator><![CDATA[Ismail Ali]]></dc:creator>
-            <pubDate>Fri, 04 Dec 2026 08:49:27 GMT</pubDate>
+            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Break the cycle of teen gang violence]]></title>
             <link>https://www.thedailystar.net/opinion/editorial/news/break-the-cycle-teen-gang-violence-4339856</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/break-the-cycle-teen-gang-violence-4339856</guid>
-            <pubDate>Fri, 04 Dec 2026 08:49:27 GMT</pubDate>
+            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Ending gender violence must include access to justice for women with disabilities]]></title>
@@ -58,14 +65,6 @@
             <link>https://www.thedailystar.net/opinion/views/news/can-bholas-gas-help-ease-bangladeshs-energy-crisis-4338871</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/can-bholas-gas-help-ease-bangladeshs-energy-crisis-4338871</guid>
             <dc:creator><![CDATA[Kazi Md. Abdullah Al Borhan Rizvi]]></dc:creator>
-            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[International Day of Persons with Disabilities / Digital public services must be accessible to everyone]]></title>
-            <description><![CDATA[By Vashkar Bhattacharjee]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/digital-public-services-must-be-accessible-everyone-4338896</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/digital-public-services-must-be-accessible-everyone-4338896</guid>
-            <dc:creator><![CDATA[Vashkar Bhattacharjee]]></dc:creator>
             <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -97,6 +96,14 @@
             <link>https://www.thedailystar.net/opinion/editorial/news/pharma-sector-must-make-the-most-the-ldc-extension-4336856</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/pharma-sector-must-make-the-most-the-ldc-extension-4336856</guid>
             <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Sheikh Hasina's planned return and the unfinished reckoning of power]]></title>
+            <description><![CDATA[By Zillur Rahman]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/sheikh-hasinas-planned-return-and-the-unfinished-reckoning-power-4338926</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/sheikh-hasinas-planned-return-and-the-unfinished-reckoning-power-4338926</guid>
+            <dc:creator><![CDATA[Zillur Rahman]]></dc:creator>
+            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Amid concerns over predatory journals, we must rethink how research is rewarded]]></title>
@@ -144,14 +151,6 @@
             <link>https://www.thedailystar.net/opinion/views/news/case-fewer-better-coordinated-ministries-deliver-more-less-4337141</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/case-fewer-better-coordinated-ministries-deliver-more-less-4337141</guid>
             <dc:creator><![CDATA[Mir Aftabuddin Ahmed]]></dc:creator>
-            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Maternal care should be part of the fight against violence against women]]></title>
-            <description><![CDATA[By Sahar Raza]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/maternal-care-should-be-part-the-fight-against-violence-against-women-4337156</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/maternal-care-should-be-part-the-fight-against-violence-against-women-4337156</guid>
-            <dc:creator><![CDATA[Sahar Raza]]></dc:creator>
             <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
