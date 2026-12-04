@@ -4,23 +4,53 @@
         <description><![CDATA[Latest opinion pieces from The Daily Star]]></description>
         <link>https://www.thedailystar.net</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 03 Dec 2026 15:29:11 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 08:49:27 GMT</lastBuildDate>
         <atom:link href="https://www.thedailystar.net/opinion" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 03 Dec 2026 15:29:11 GMT</pubDate>
+        <pubDate>Fri, 04 Dec 2026 08:49:27 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
+            <title><![CDATA[Column by Mahfuz Anam / The three-year ‘window of opportunity’]]></title>
+            <description><![CDATA[Is the private sector ready to provide the leadership that the country needs?]]></description>
+            <link>https://www.thedailystar.net/opinion/views/the-third-view/news/the-three-year-window-opportunity-4339781</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/the-third-view/news/the-three-year-window-opportunity-4339781</guid>
+            <dc:creator><![CDATA[Mahfuz Anam]]></dc:creator>
+            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Proposed banking reforms are a welcome move, but important gaps still remain]]></title>
+            <description><![CDATA[By Md Main Uddin]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/proposed-banking-reforms-are-welcome-move-important-gaps-still-remain-4339841</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/proposed-banking-reforms-are-welcome-move-important-gaps-still-remain-4339841</guid>
+            <dc:creator><![CDATA[Md Main Uddin]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 08:49:27 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[British Bangladeshis must move beyond divisive politics]]></title>
+            <description><![CDATA[By Ismail Ali]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/british-bangladeshis-must-move-beyond-divisive-politics-4339851</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/british-bangladeshis-must-move-beyond-divisive-politics-4339851</guid>
+            <dc:creator><![CDATA[Ismail Ali]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 08:49:27 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Break the cycle of teen gang violence]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/break-the-cycle-teen-gang-violence-4339856</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/break-the-cycle-teen-gang-violence-4339856</guid>
+            <pubDate>Fri, 04 Dec 2026 08:49:27 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Ending gender violence must include access to justice for women with disabilities]]></title>
-            <description><![CDATA[Violence against women with disabilities cannot be understood through gender or disability in isolation.]]></description>
+            <description><![CDATA[By Jannatun Naim Monira]]></description>
             <link>https://www.thedailystar.net/opinion/views/news/ending-gender-violence-must-include-access-justice-women-disabilities-4339406</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/ending-gender-violence-must-include-access-justice-women-disabilities-4339406</guid>
             <dc:creator><![CDATA[Jannatun Naim Monira]]></dc:creator>
-            <pubDate>Thu, 03 Dec 2026 15:29:11 GMT</pubDate>
+            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Why procure spy gear for SRB?]]></title>
             <link>https://www.thedailystar.net/opinion/editorial/news/why-procure-spy-gear-srb-4339451</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/why-procure-spy-gear-srb-4339451</guid>
-            <pubDate>Thu, 03 Dec 2026 15:29:11 GMT</pubDate>
+            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Can Bhola's gas help ease Bangladesh's energy crisis?]]></title>
@@ -39,42 +69,10 @@
             <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Sheikh Hasina's planned return and the unfinished reckoning of power]]></title>
-            <description><![CDATA[By Zillur Rahman]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/sheikh-hasinas-planned-return-and-the-unfinished-reckoning-power-4338926</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/sheikh-hasinas-planned-return-and-the-unfinished-reckoning-power-4338926</guid>
-            <dc:creator><![CDATA[Zillur Rahman]]></dc:creator>
-            <pubDate>Thu, 03 Dec 2026 15:29:11 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Amid concerns over predatory journals, we must rethink how research is rewarded]]></title>
-            <description><![CDATA[By M Kabir Hassan]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/amid-concerns-over-predatory-journals-we-must-rethink-how-research-rewarded-4338916</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/amid-concerns-over-predatory-journals-we-must-rethink-how-research-rewarded-4338916</guid>
-            <dc:creator><![CDATA[M Kabir Hassan]]></dc:creator>
-            <pubDate>Thu, 03 Dec 2026 15:29:11 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[COP31 and Bangladesh’s growing climate finance dilemma]]></title>
-            <description><![CDATA[By Selim Raihan]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/cop31-and-bangladeshs-growing-climate-finance-dilemma-4338066</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/cop31-and-bangladeshs-growing-climate-finance-dilemma-4338066</guid>
-            <dc:creator><![CDATA[Selim Raihan]]></dc:creator>
-            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Fight Nipah virus without waging a war on bats]]></title>
-            <description><![CDATA[By Fariha Sultana]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/fight-nipah-virus-without-waging-war-bats-4338096</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/fight-nipah-virus-without-waging-war-bats-4338096</guid>
-            <dc:creator><![CDATA[Fariha Sultana]]></dc:creator>
-            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Don’t build hospitals that cannot serve]]></title>
             <link>https://www.thedailystar.net/opinion/editorial/news/dont-build-hospitals-cannot-serve-4338846</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/dont-build-hospitals-cannot-serve-4338846</guid>
-            <pubDate>Thu, 03 Dec 2026 15:29:11 GMT</pubDate>
+            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Recognise reproductive coercion as domestic violence]]></title>
@@ -101,6 +99,38 @@
             <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[Amid concerns over predatory journals, we must rethink how research is rewarded]]></title>
+            <description><![CDATA[By M Kabir Hassan]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/amid-concerns-over-predatory-journals-we-must-rethink-how-research-rewarded-4338916</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/amid-concerns-over-predatory-journals-we-must-rethink-how-research-rewarded-4338916</guid>
+            <dc:creator><![CDATA[M Kabir Hassan]]></dc:creator>
+            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[COP31 and Bangladesh’s growing climate finance dilemma]]></title>
+            <description><![CDATA[By Selim Raihan]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/cop31-and-bangladeshs-growing-climate-finance-dilemma-4338066</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/cop31-and-bangladeshs-growing-climate-finance-dilemma-4338066</guid>
+            <dc:creator><![CDATA[Selim Raihan]]></dc:creator>
+            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Fight Nipah virus without waging a war on bats]]></title>
+            <description><![CDATA[By Fariha Sultana]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/fight-nipah-virus-without-waging-war-bats-4338096</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/fight-nipah-virus-without-waging-war-bats-4338096</guid>
+            <dc:creator><![CDATA[Fariha Sultana]]></dc:creator>
+            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[We need to understand why girls are really married off early and act accordingly]]></title>
+            <description><![CDATA[By Tasmiah T Rahman]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/we-need-understand-why-girls-are-really-married-early-and-act-accordingly-4338101</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/we-need-understand-why-girls-are-really-married-early-and-act-accordingly-4338101</guid>
+            <dc:creator><![CDATA[Tasmiah T Rahman]]></dc:creator>
+            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[The ICJ Rohingya verdict offers us a chance to lead abroad and unite at home]]></title>
             <description><![CDATA[By Mir Ahmad Bin Quasem]]></description>
             <link>https://www.thedailystar.net/opinion/views/news/the-icj-rohingya-verdict-offers-us-chance-lead-abroad-and-unite-home-4338106</link>
@@ -123,38 +153,6 @@
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/maternal-care-should-be-part-the-fight-against-violence-against-women-4337156</guid>
             <dc:creator><![CDATA[Sahar Raza]]></dc:creator>
             <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[COP31 and the unresolved burden of climate action]]></title>
-            <description><![CDATA[By Fahmida Khatun]]></description>
-            <link>https://www.thedailystar.net/opinion/views/macro-mirror/news/cop31-and-the-unresolved-burden-climate-action-4337171</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/macro-mirror/news/cop31-and-the-unresolved-burden-climate-action-4337171</guid>
-            <dc:creator><![CDATA[Fahmida Khatun]]></dc:creator>
-            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[A glimmer of hope in Bangladesh's quest to secure GI protection for Tangail sarees]]></title>
-            <description><![CDATA[By Aparajita DebnathAnupam Debashis Roy]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/glimmer-hope-bangladeshs-quest-secure-gi-protection-tangail-sarees-4337191</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/glimmer-hope-bangladeshs-quest-secure-gi-protection-tangail-sarees-4337191</guid>
-            <dc:creator><![CDATA[Aparajita DebnathAnupam Debashis Roy]]></dc:creator>
-            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Can we build a greener paper industry from our own resources?]]></title>
-            <description><![CDATA[By Nafew Sajed Joy]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/can-we-build-greener-paper-industry-our-own-resources-4336836</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/can-we-build-greener-paper-industry-our-own-resources-4336836</guid>
-            <dc:creator><![CDATA[Nafew Sajed Joy]]></dc:creator>
-            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[How fair is the new minimum wage for garment workers?]]></title>
-            <description><![CDATA[By Kallol Mustafa]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/how-fair-the-new-minimum-wage-garment-workers-4336281</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/how-fair-the-new-minimum-wage-garment-workers-4336281</guid>
-            <dc:creator><![CDATA[Kallol Mustafa]]></dc:creator>
-            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
