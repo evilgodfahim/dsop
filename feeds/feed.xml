@@ -4,16 +4,22 @@
         <description><![CDATA[Latest opinion pieces from The Daily Star]]></description>
         <link>https://www.thedailystar.net</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 05 Dec 2026 08:41:14 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 17:39:53 GMT</lastBuildDate>
         <atom:link href="https://www.thedailystar.net/opinion" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 05 Dec 2026 08:41:14 GMT</pubDate>
+        <pubDate>Sat, 05 Dec 2026 17:39:53 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
+            <title><![CDATA[KNF ambush sends an ominous signal]]></title>
+            <description><![CDATA[Our borders must be better protected, as must ordinary civilians]]></description>
+            <link>https://www.thedailystar.net/opinion/editorial/news/knf-ambush-sends-ominous-signal-4353406</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/knf-ambush-sends-ominous-signal-4353406</guid>
+            <pubDate>Sat, 05 Dec 2026 17:39:53 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Why is there no end to the schoolteacher crisis?]]></title>
-            <description><![CDATA[Govt must expedite recruitment to fill vacant teacher positions]]></description>
             <link>https://www.thedailystar.net/opinion/editorial/news/why-there-no-end-the-schoolteacher-crisis-4352906</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/why-there-no-end-the-schoolteacher-crisis-4352906</guid>
-            <pubDate>Sat, 05 Dec 2026 08:41:14 GMT</pubDate>
+            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[World Soil Day / Soil health needs to be an agricultural priority]]></title>
@@ -21,7 +27,7 @@
             <link>https://www.thedailystar.net/opinion/views/news/soil-health-needs-be-agricultural-priority-4352931</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/soil-health-needs-be-agricultural-priority-4352931</guid>
             <dc:creator><![CDATA[Md. Hasnain]]></dc:creator>
-            <pubDate>Sat, 05 Dec 2026 08:41:14 GMT</pubDate>
+            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Uphold the independence of the judiciary]]></title>
@@ -35,7 +41,7 @@
             <link>https://www.thedailystar.net/opinion/views/news/bangladesh-needs-smarter-solar-policies-not-more-barriers-4352946</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/bangladesh-needs-smarter-solar-policies-not-more-barriers-4352946</guid>
             <dc:creator><![CDATA[Shahriar Ahmed Chowdhury]]></dc:creator>
-            <pubDate>Sat, 05 Dec 2026 08:41:14 GMT</pubDate>
+            <pubDate>Sat, 05 Dec 2026 17:39:53 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Why do national surveys in Bangladesh fail to tell the same story?]]></title>
@@ -43,7 +49,7 @@
             <link>https://www.thedailystar.net/opinion/views/news/why-do-national-surveys-bangladesh-fail-tell-the-same-story-4352911</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/why-do-national-surveys-bangladesh-fail-tell-the-same-story-4352911</guid>
             <dc:creator><![CDATA[Md Nuruzzaman Khan]]></dc:creator>
-            <pubDate>Sat, 05 Dec 2026 08:41:14 GMT</pubDate>
+            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[National University reform must begin with a change in mindset]]></title>
@@ -51,7 +57,7 @@
             <link>https://www.thedailystar.net/opinion/views/blowin-the-wind/news/national-university-reform-must-begin-change-mindset-4352941</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/blowin-the-wind/news/national-university-reform-must-begin-change-mindset-4352941</guid>
             <dc:creator><![CDATA[Shamsad Mortuza]]></dc:creator>
-            <pubDate>Sat, 05 Dec 2026 08:41:14 GMT</pubDate>
+            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Column by Mahfuz Anam / The three-year ‘window of opportunity’]]></title>
@@ -60,14 +66,6 @@
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/the-third-view/news/the-three-year-window-opportunity-4339781</guid>
             <dc:creator><![CDATA[Mahfuz Anam]]></dc:creator>
             <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Proposed banking reforms are a welcome move, but important gaps still remain]]></title>
-            <description><![CDATA[By Md Main Uddin]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/proposed-banking-reforms-are-welcome-move-important-gaps-still-remain-4339841</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/proposed-banking-reforms-are-welcome-move-important-gaps-still-remain-4339841</guid>
-            <dc:creator><![CDATA[Md Main Uddin]]></dc:creator>
-            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Break the cycle of teen gang violence]]></title>
@@ -98,6 +96,14 @@
             <link>https://www.thedailystar.net/opinion/editorial/news/reverse-the-slide-health-and-gender-equality-4337726</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/reverse-the-slide-health-and-gender-equality-4337726</guid>
             <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[British Bangladeshis must move beyond divisive politics]]></title>
+            <description><![CDATA[By Ismail Ali]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/british-bangladeshis-must-move-beyond-divisive-politics-4339851</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/british-bangladeshis-must-move-beyond-divisive-politics-4339851</guid>
+            <dc:creator><![CDATA[Ismail Ali]]></dc:creator>
+            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Ending gender violence must include access to justice for women with disabilities]]></title>
@@ -145,14 +151,6 @@
             <link>https://www.thedailystar.net/opinion/views/news/cop31-and-bangladeshs-growing-climate-finance-dilemma-4338066</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/cop31-and-bangladeshs-growing-climate-finance-dilemma-4338066</guid>
             <dc:creator><![CDATA[Selim Raihan]]></dc:creator>
-            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Fight Nipah virus without waging a war on bats]]></title>
-            <description><![CDATA[By Fariha Sultana]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/fight-nipah-virus-without-waging-war-bats-4338096</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/fight-nipah-virus-without-waging-war-bats-4338096</guid>
-            <dc:creator><![CDATA[Fariha Sultana]]></dc:creator>
             <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
