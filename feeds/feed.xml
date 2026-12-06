@@ -4,17 +4,24 @@
         <description><![CDATA[Latest opinion pieces from The Daily Star]]></description>
         <link>https://www.thedailystar.net</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 06 Dec 2026 05:16:13 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 15:00:13 GMT</lastBuildDate>
         <atom:link href="https://www.thedailystar.net/opinion" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 06 Dec 2026 05:16:13 GMT</pubDate>
+        <pubDate>Sun, 06 Dec 2026 15:00:13 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
+            <title><![CDATA[Ensure food security for informal workers]]></title>
+            <description><![CDATA[Strengthen wage protection, expand food assistance for low-income families]]></description>
+            <link>https://www.thedailystar.net/opinion/editorial/news/ensure-food-security-informal-workers-4354111</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/ensure-food-security-informal-workers-4354111</guid>
+            <pubDate>Sun, 06 Dec 2026 15:00:13 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Can the Family Card help RMG workers make their pay rise go further?]]></title>
-            <description><![CDATA[Bangladesh’s garment wage negotiations are over for now. With the entry-level minimum set at Tk 17,000, up from Tk 12,500, attention is shifting to what the extra pay will buy.]]></description>
+            <description><![CDATA[By M Niaz Asadullah]]></description>
             <link>https://www.thedailystar.net/opinion/views/news/can-the-family-card-help-rmg-workers-make-their-pay-rise-go-further-4353571</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/can-the-family-card-help-rmg-workers-make-their-pay-rise-go-further-4353571</guid>
             <dc:creator><![CDATA[M Niaz Asadullah]]></dc:creator>
-            <pubDate>Sun, 06 Dec 2026 05:16:13 GMT</pubDate>
+            <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Can Bangladesh overcome the burden of competing memories?]]></title>
@@ -22,7 +29,7 @@
             <link>https://www.thedailystar.net/opinion/views/news/can-bangladesh-overcome-the-burden-competing-memories-4353576</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/can-bangladesh-overcome-the-burden-competing-memories-4353576</guid>
             <dc:creator><![CDATA[Mohiuddin Ahmad]]></dc:creator>
-            <pubDate>Sun, 06 Dec 2026 05:16:13 GMT</pubDate>
+            <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[As the UP polls approach, the EC must remove barriers facing voters with disabilities]]></title>
@@ -30,13 +37,19 @@
             <link>https://www.thedailystar.net/opinion/views/news/the-polls-approach-the-ec-must-remove-barriers-facing-voters-disabilities-4353581</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-polls-approach-the-ec-must-remove-barriers-facing-voters-disabilities-4353581</guid>
             <dc:creator><![CDATA[Tashkia Tabassum Prerona]]></dc:creator>
-            <pubDate>Sun, 06 Dec 2026 05:16:13 GMT</pubDate>
+            <pubDate>Sun, 06 Dec 2026 15:00:13 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[KNF ambush sends an ominous signal]]></title>
             <link>https://www.thedailystar.net/opinion/editorial/news/knf-ambush-sends-ominous-signal-4353406</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/knf-ambush-sends-ominous-signal-4353406</guid>
             <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Don't fail children with disabilities]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/dont-fail-children-disabilities-4353566</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/dont-fail-children-disabilities-4353566</guid>
+            <pubDate>Sun, 06 Dec 2026 15:00:13 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Why is there no end to the schoolteacher crisis?]]></title>
@@ -57,14 +70,6 @@
             <link>https://www.thedailystar.net/opinion/editorial/news/uphold-the-independence-the-judiciary-4352731</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/uphold-the-independence-the-judiciary-4352731</guid>
             <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Bangladesh needs smarter solar policies, not more barriers]]></title>
-            <description><![CDATA[By Shahriar Ahmed Chowdhury]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/bangladesh-needs-smarter-solar-policies-not-more-barriers-4352946</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/bangladesh-needs-smarter-solar-policies-not-more-barriers-4352946</guid>
-            <dc:creator><![CDATA[Shahriar Ahmed Chowdhury]]></dc:creator>
-            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Break the cycle of teen gang violence]]></title>
@@ -91,10 +96,12 @@
             <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Reverse the slide in health and gender equality]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/reverse-the-slide-health-and-gender-equality-4337726</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/reverse-the-slide-health-and-gender-equality-4337726</guid>
-            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[Bangladesh needs smarter solar policies, not more barriers]]></title>
+            <description><![CDATA[By Shahriar Ahmed Chowdhury]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/bangladesh-needs-smarter-solar-policies-not-more-barriers-4352946</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/bangladesh-needs-smarter-solar-policies-not-more-barriers-4352946</guid>
+            <dc:creator><![CDATA[Shahriar Ahmed Chowdhury]]></dc:creator>
+            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[National University reform must begin with a change in mindset]]></title>
@@ -142,14 +149,6 @@
             <link>https://www.thedailystar.net/opinion/views/news/ending-gender-violence-must-include-access-justice-women-disabilities-4339406</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/ending-gender-violence-must-include-access-justice-women-disabilities-4339406</guid>
             <dc:creator><![CDATA[Jannatun Naim Monira]]></dc:creator>
-            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Can Bhola's gas help ease Bangladesh's energy crisis?]]></title>
-            <description><![CDATA[By Kazi Md. Abdullah Al Borhan Rizvi]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/can-bholas-gas-help-ease-bangladeshs-energy-crisis-4338871</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/can-bholas-gas-help-ease-bangladeshs-energy-crisis-4338871</guid>
-            <dc:creator><![CDATA[Kazi Md. Abdullah Al Borhan Rizvi]]></dc:creator>
             <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
