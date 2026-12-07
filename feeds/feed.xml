@@ -4,17 +4,32 @@
         <description><![CDATA[Latest opinion pieces from The Daily Star]]></description>
         <link>https://www.thedailystar.net</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 07 Dec 2026 03:56:31 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 14:37:36 GMT</lastBuildDate>
         <atom:link href="https://www.thedailystar.net/opinion" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 07 Dec 2026 03:56:31 GMT</pubDate>
+        <pubDate>Mon, 07 Dec 2026 14:37:36 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
+            <title><![CDATA[Stop funding river projects doomed to fail]]></title>
+            <description><![CDATA[An integrated approach to protect riverbank communities is essential.]]></description>
+            <link>https://www.thedailystar.net/opinion/editorial/news/stop-funding-river-projects-doomed-fail-4354936</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/stop-funding-river-projects-doomed-fail-4354936</guid>
+            <pubDate>Mon, 07 Dec 2026 14:37:36 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Why is Bangladesh losing the year-round fight against dengue?]]></title>
-            <description><![CDATA[College Hospital, patients like Mohammad Harun from Narsingdi had to spend nearly two weeks in intensive care due to fluid build-up around their kidneys.]]></description>
+            <description><![CDATA[By Imrul Mohammad Sifat]]></description>
             <link>https://www.thedailystar.net/opinion/views/news/why-bangladesh-losing-the-year-round-fight-against-dengue-4354326</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/why-bangladesh-losing-the-year-round-fight-against-dengue-4354326</guid>
             <dc:creator><![CDATA[Imrul Mohammad Sifat]]></dc:creator>
-            <pubDate>Mon, 07 Dec 2026 03:56:31 GMT</pubDate>
+            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Must migrants be ‘good’ people to deserve a dignified return?]]></title>
+            <description><![CDATA[By Ataur Rahman]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/must-migrants-be-good-people-deserve-dignified-return-4354331</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/must-migrants-be-good-people-deserve-dignified-return-4354331</guid>
+            <dc:creator><![CDATA[Ataur Rahman]]></dc:creator>
+            <pubDate>Mon, 07 Dec 2026 14:37:36 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Women don’t need more laws against violence. They need laws that work]]></title>
@@ -22,7 +37,15 @@
             <link>https://www.thedailystar.net/opinion/views/mind-the-gap/news/women-dont-need-more-laws-against-violence-they-need-laws-work-4354346</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/mind-the-gap/news/women-dont-need-more-laws-against-violence-they-need-laws-work-4354346</guid>
             <dc:creator><![CDATA[Noshin Nawal]]></dc:creator>
-            <pubDate>Mon, 07 Dec 2026 03:56:31 GMT</pubDate>
+            <pubDate>Mon, 07 Dec 2026 14:37:36 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[As flood risks change, we must rethink our response]]></title>
+            <description><![CDATA[By Mowtushi PoitTasfia Tasneem Ahmed]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/flood-risks-change-we-must-rethink-our-response-4354351</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/flood-risks-change-we-must-rethink-our-response-4354351</guid>
+            <dc:creator><![CDATA[Mowtushi PoitTasfia Tasneem Ahmed]]></dc:creator>
+            <pubDate>Mon, 07 Dec 2026 14:37:36 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Ensure food security for informal workers]]></title>
@@ -47,11 +70,15 @@
             <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[As the UP polls approach, the EC must remove barriers facing voters with disabilities]]></title>
-            <description><![CDATA[By Tashkia Tabassum Prerona]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/the-polls-approach-the-ec-must-remove-barriers-facing-voters-disabilities-4353581</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-polls-approach-the-ec-must-remove-barriers-facing-voters-disabilities-4353581</guid>
-            <dc:creator><![CDATA[Tashkia Tabassum Prerona]]></dc:creator>
+            <title><![CDATA[Don’t neglect women tea workers’ health]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/dont-neglect-women-tea-workers-health-4354306</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/dont-neglect-women-tea-workers-health-4354306</guid>
+            <pubDate>Mon, 07 Dec 2026 14:37:36 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Don't fail children with disabilities]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/dont-fail-children-disabilities-4353566</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/dont-fail-children-disabilities-4353566</guid>
             <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -59,12 +86,6 @@
             <link>https://www.thedailystar.net/opinion/editorial/news/knf-ambush-sends-ominous-signal-4353406</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/knf-ambush-sends-ominous-signal-4353406</guid>
             <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Don't fail children with disabilities]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/dont-fail-children-disabilities-4353566</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/dont-fail-children-disabilities-4353566</guid>
-            <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Why is there no end to the schoolteacher crisis?]]></title>
@@ -79,22 +100,12 @@
             <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Break the cycle of teen gang violence]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/break-the-cycle-teen-gang-violence-4339856</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/break-the-cycle-teen-gang-violence-4339856</guid>
-            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why procure spy gear for SRB?]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/why-procure-spy-gear-srb-4339451</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/why-procure-spy-gear-srb-4339451</guid>
-            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Don’t build hospitals that cannot serve]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/dont-build-hospitals-cannot-serve-4338846</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/dont-build-hospitals-cannot-serve-4338846</guid>
-            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[Our diaspora is a bridge to Britain. Don’t burn it with political violence]]></title>
+            <description><![CDATA[By Alauddin Mohammad]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/our-diaspora-bridge-britain-dont-burn-it-political-violence-4353381</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/our-diaspora-bridge-britain-dont-burn-it-political-violence-4353381</guid>
+            <dc:creator><![CDATA[Alauddin Mohammad]]></dc:creator>
+            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[World Soil Day / Soil health needs to be an agricultural priority]]></title>
@@ -142,14 +153,6 @@
             <link>https://www.thedailystar.net/opinion/views/news/proposed-banking-reforms-are-welcome-move-important-gaps-still-remain-4339841</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/proposed-banking-reforms-are-welcome-move-important-gaps-still-remain-4339841</guid>
             <dc:creator><![CDATA[Md Main Uddin]]></dc:creator>
-            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[British Bangladeshis must move beyond divisive politics]]></title>
-            <description><![CDATA[By Ismail Ali]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/british-bangladeshis-must-move-beyond-divisive-politics-4339851</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/british-bangladeshis-must-move-beyond-divisive-politics-4339851</guid>
-            <dc:creator><![CDATA[Ismail Ali]]></dc:creator>
             <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
