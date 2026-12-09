@@ -4,17 +4,24 @@
         <description><![CDATA[Latest opinion pieces from The Daily Star]]></description>
         <link>https://www.thedailystar.net</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 09 Dec 2026 01:34:46 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 14:02:03 GMT</lastBuildDate>
         <atom:link href="https://www.thedailystar.net/opinion" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 09 Dec 2026 01:34:46 GMT</pubDate>
+        <pubDate>Wed, 09 Dec 2026 14:02:03 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
-            <title><![CDATA[International Anti-Corruption Day / Can we break the cycle of corruption or just keep changing its beneficiaries?]]></title>
-            <description><![CDATA[Corruption is a vicious crime that spares no country. Almost every other crime is facilitated, enabled and protected by corruption.]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/can-we-break-the-cycle-corruption-or-just-keep-changing-its-beneficiaries-4356041</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/can-we-break-the-cycle-corruption-or-just-keep-changing-its-beneficiaries-4356041</guid>
-            <dc:creator><![CDATA[Iftekharuzzaman]]></dc:creator>
-            <pubDate>Wed, 09 Dec 2026 01:34:46 GMT</pubDate>
+            <title><![CDATA[Overhaul the ACC to make it effective]]></title>
+            <description><![CDATA[Political will is vital to ensure its independence and accountability.]]></description>
+            <link>https://www.thedailystar.net/opinion/editorial/news/overhaul-the-acc-make-it-effective-4356821</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/overhaul-the-acc-make-it-effective-4356821</guid>
+            <pubDate>Wed, 09 Dec 2026 14:02:03 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[16 Days of Activism against Gender-Based Violence / Women's empowerment can't thrive without safe, inclusive digital spaces]]></title>
+            <description><![CDATA[By Fahmida Khatun]]></description>
+            <link>https://www.thedailystar.net/opinion/views/macro-mirror/news/womens-empowerment-cant-thrive-without-safe-inclusive-digital-spaces-4356101</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/macro-mirror/news/womens-empowerment-cant-thrive-without-safe-inclusive-digital-spaces-4356101</guid>
+            <dc:creator><![CDATA[Fahmida Khatun]]></dc:creator>
+            <pubDate>Wed, 09 Dec 2026 14:02:03 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Column by Mahfuz Anam /  A tribute to Shah Husain Imam]]></title>
@@ -22,7 +29,29 @@
             <link>https://www.thedailystar.net/opinion/views/news/tribute-shah-husain-imam-4356091</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/tribute-shah-husain-imam-4356091</guid>
             <dc:creator><![CDATA[Mahfuz Anam]]></dc:creator>
-            <pubDate>Wed, 09 Dec 2026 01:34:46 GMT</pubDate>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Public safety must be a priority]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/public-safety-must-be-priority-4355986</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/public-safety-must-be-priority-4355986</guid>
+            <pubDate>Wed, 09 Dec 2026 14:02:03 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[International Anti-Corruption Day / Can we break the cycle of corruption or just keep changing its beneficiaries?]]></title>
+            <description><![CDATA[By Iftekharuzzaman]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/can-we-break-the-cycle-corruption-or-just-keep-changing-its-beneficiaries-4356041</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/can-we-break-the-cycle-corruption-or-just-keep-changing-its-beneficiaries-4356041</guid>
+            <dc:creator><![CDATA[Iftekharuzzaman]]></dc:creator>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Rokeya Day / We celebrate Rokeya but ignore the revolution she envisioned]]></title>
+            <description><![CDATA[By Azra Humayra]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/we-celebrate-rokeya-ignore-the-revolution-she-envisioned-4356116</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/we-celebrate-rokeya-ignore-the-revolution-she-envisioned-4356116</guid>
+            <dc:creator><![CDATA[Azra Humayra]]></dc:creator>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Can Bangladesh protect its diplomatic space in a changing world order?]]></title>
@@ -41,19 +70,15 @@
             <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[We need a coherent strategy for health sector reform, not scattered projects]]></title>
-            <description><![CDATA[By Syed Abdul Hamid]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/we-need-coherent-strategy-health-sector-reform-not-scattered-projects-4355261</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/we-need-coherent-strategy-health-sector-reform-not-scattered-projects-4355261</guid>
-            <dc:creator><![CDATA[Syed Abdul Hamid]]></dc:creator>
+            <title><![CDATA[An unclear response to Ganges treaty request]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/unclear-response-ganges-treaty-request-4355826</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/unclear-response-ganges-treaty-request-4355826</guid>
             <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[A prison sentence should not come at the cost of mental health]]></title>
-            <description><![CDATA[By Md Nazmul Hossain Sefat]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/prison-sentence-should-not-come-the-cost-mental-health-4355266</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/prison-sentence-should-not-come-the-cost-mental-health-4355266</guid>
-            <dc:creator><![CDATA[Md Nazmul Hossain Sefat]]></dc:creator>
+            <title><![CDATA[What good do empty stadiums do?]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/what-good-do-empty-stadiums-do-4355256</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/what-good-do-empty-stadiums-do-4355256</guid>
             <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -61,20 +86,6 @@
             <link>https://www.thedailystar.net/opinion/editorial/news/stop-funding-river-projects-doomed-fail-4354936</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/stop-funding-river-projects-doomed-fail-4354936</guid>
             <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why is Bangladesh losing the year-round fight against dengue?]]></title>
-            <description><![CDATA[By Imrul Mohammad Sifat]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/why-bangladesh-losing-the-year-round-fight-against-dengue-4354326</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/why-bangladesh-losing-the-year-round-fight-against-dengue-4354326</guid>
-            <dc:creator><![CDATA[Imrul Mohammad Sifat]]></dc:creator>
-            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[What good do empty stadiums do?]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/what-good-do-empty-stadiums-do-4355256</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/what-good-do-empty-stadiums-do-4355256</guid>
-            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Don’t neglect women tea workers’ health]]></title>
@@ -89,16 +100,28 @@
             <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Don't fail children with disabilities]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/dont-fail-children-disabilities-4353566</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/dont-fail-children-disabilities-4353566</guid>
-            <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[A prison sentence should not come at the cost of mental health]]></title>
+            <description><![CDATA[By Md Nazmul Hossain Sefat]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/prison-sentence-should-not-come-the-cost-mental-health-4355266</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/prison-sentence-should-not-come-the-cost-mental-health-4355266</guid>
+            <dc:creator><![CDATA[Md Nazmul Hossain Sefat]]></dc:creator>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[KNF ambush sends an ominous signal]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/knf-ambush-sends-ominous-signal-4353406</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/knf-ambush-sends-ominous-signal-4353406</guid>
-            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[Why is Bangladesh losing the year-round fight against dengue?]]></title>
+            <description><![CDATA[By Imrul Mohammad Sifat]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/why-bangladesh-losing-the-year-round-fight-against-dengue-4354326</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/why-bangladesh-losing-the-year-round-fight-against-dengue-4354326</guid>
+            <dc:creator><![CDATA[Imrul Mohammad Sifat]]></dc:creator>
+            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Must migrants be ‘good’ people to deserve a dignified return?]]></title>
+            <description><![CDATA[By Ataur Rahman]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/must-migrants-be-good-people-deserve-dignified-return-4354331</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/must-migrants-be-good-people-deserve-dignified-return-4354331</guid>
+            <dc:creator><![CDATA[Ataur Rahman]]></dc:creator>
+            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Women don’t need more laws against violence. They need laws that work]]></title>
@@ -131,30 +154,6 @@
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/can-bangladesh-overcome-the-burden-competing-memories-4353576</guid>
             <dc:creator><![CDATA[Mohiuddin Ahmad]]></dc:creator>
             <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[As the UP polls approach, the EC must remove barriers facing voters with disabilities]]></title>
-            <description><![CDATA[By Tashkia Tabassum Prerona]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/the-polls-approach-the-ec-must-remove-barriers-facing-voters-disabilities-4353581</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-polls-approach-the-ec-must-remove-barriers-facing-voters-disabilities-4353581</guid>
-            <dc:creator><![CDATA[Tashkia Tabassum Prerona]]></dc:creator>
-            <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Our diaspora is a bridge to Britain. Don’t burn it with political violence]]></title>
-            <description><![CDATA[By Alauddin Mohammad]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/our-diaspora-bridge-britain-dont-burn-it-political-violence-4353381</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/our-diaspora-bridge-britain-dont-burn-it-political-violence-4353381</guid>
-            <dc:creator><![CDATA[Alauddin Mohammad]]></dc:creator>
-            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[World Soil Day / Soil health needs to be an agricultural priority]]></title>
-            <description><![CDATA[By Md. Hasnain]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/soil-health-needs-be-agricultural-priority-4352931</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/soil-health-needs-be-agricultural-priority-4352931</guid>
-            <dc:creator><![CDATA[Md. Hasnain]]></dc:creator>
-            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
