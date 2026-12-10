@@ -4,17 +4,47 @@
         <description><![CDATA[Latest opinion pieces from The Daily Star]]></description>
         <link>https://www.thedailystar.net</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 10 Dec 2026 05:24:21 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 21:45:35 GMT</lastBuildDate>
         <atom:link href="https://www.thedailystar.net/opinion" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 10 Dec 2026 05:24:21 GMT</pubDate>
+        <pubDate>Thu, 10 Dec 2026 21:45:35 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
-            <title><![CDATA[Why engage a US company for immigration security?]]></title>
-            <description><![CDATA[The BNP-led government is reportedly considering handing over the management of Bangladesh’s immigration security system to a US company without a competitive bidding process.]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/why-engage-us-company-immigration-security-4357006</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/why-engage-us-company-immigration-security-4357006</guid>
+            <title><![CDATA[Column by Mahfuz Anam / Are we hearing the cries of Gazan children?]]></title>
+            <description><![CDATA[The world appears to have forgotten the Gazans. In many parts of the world, people have suffered unbelievable calamities in various phases of modern history.]]></description>
+            <link>https://www.thedailystar.net/opinion/views/the-third-view/news/are-we-hearing-the-cries-gazan-children-4358051</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/the-third-view/news/are-we-hearing-the-cries-gazan-children-4358051</guid>
+            <dc:creator><![CDATA[Mahfuz Anam]]></dc:creator>
+            <pubDate>Thu, 10 Dec 2026 21:45:35 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Why engage a foreign company for immigration security?]]></title>
+            <description><![CDATA[By Kallol Mustafa]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/why-engage-foreign-company-immigration-security-4357006</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/why-engage-foreign-company-immigration-security-4357006</guid>
             <dc:creator><![CDATA[Kallol Mustafa]]></dc:creator>
-            <pubDate>Thu, 10 Dec 2026 05:24:21 GMT</pubDate>
+            <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Address prison overcrowding urgently]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/address-prison-overcrowding-urgently-4357001</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/address-prison-overcrowding-urgently-4357001</guid>
+            <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[International Animal Rights Day / The law must empower citizens to fight animal cruelty]]></title>
+            <description><![CDATA[By Raska Arjucy Orthi]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/the-law-must-empower-citizens-fight-animal-cruelty-4357031</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-law-must-empower-citizens-fight-animal-cruelty-4357031</guid>
+            <dc:creator><![CDATA[Raska Arjucy Orthi]]></dc:creator>
+            <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Renewing the Ganges treaty is vital, but we must rethink how we share the river]]></title>
+            <description><![CDATA[By Ahad Chowdhury]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/renewing-the-ganges-treaty-vital-we-must-rethink-how-we-share-the-river-4357056</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/renewing-the-ganges-treaty-vital-we-must-rethink-how-we-share-the-river-4357056</guid>
+            <dc:creator><![CDATA[Ahad Chowdhury]]></dc:creator>
+            <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Overhaul the ACC to make it effective]]></title>
@@ -28,15 +58,7 @@
             <link>https://www.thedailystar.net/opinion/views/news/human-rights-cannot-be-conditional-identity-or-political-affiliation-4357046</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/human-rights-cannot-be-conditional-identity-or-political-affiliation-4357046</guid>
             <dc:creator><![CDATA[Jannatul Naym Pieal]]></dc:creator>
-            <pubDate>Thu, 10 Dec 2026 05:24:21 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Renewing the Ganges treaty is vital, but we must rethink how we share the river]]></title>
-            <description><![CDATA[By Ahad Chowdhury]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/renewing-the-ganges-treaty-vital-we-must-rethink-how-we-share-the-river-4357056</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/renewing-the-ganges-treaty-vital-we-must-rethink-how-we-share-the-river-4357056</guid>
-            <dc:creator><![CDATA[Ahad Chowdhury]]></dc:creator>
-            <pubDate>Thu, 10 Dec 2026 05:24:21 GMT</pubDate>
+            <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[16 Days of Activism against Gender-Based Violence / Women's empowerment can't thrive without safe, inclusive digital spaces]]></title>
@@ -47,24 +69,10 @@
             <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Column by Mahfuz Anam /  A tribute to Shah Husain Imam]]></title>
-            <description><![CDATA[By Mahfuz Anam]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/tribute-shah-husain-imam-4356091</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/tribute-shah-husain-imam-4356091</guid>
-            <dc:creator><![CDATA[Mahfuz Anam]]></dc:creator>
-            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Public safety must be a priority]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/public-safety-must-be-priority-4355986</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/public-safety-must-be-priority-4355986</guid>
-            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Address prison overcrowding urgently]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/address-prison-overcrowding-urgently-4357001</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/address-prison-overcrowding-urgently-4357001</guid>
-            <pubDate>Thu, 10 Dec 2026 05:24:21 GMT</pubDate>
+            <title><![CDATA[Do not let lack of official IDs deny citizens their fundamental rights]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/do-not-let-lack-official-ids-deny-citizens-their-fundamental-rights-4357681</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/do-not-let-lack-official-ids-deny-citizens-their-fundamental-rights-4357681</guid>
+            <pubDate>Thu, 10 Dec 2026 21:45:35 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[An unclear response to Ganges treaty request]]></title>
@@ -79,22 +87,24 @@
             <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[Public safety must be a priority]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/public-safety-must-be-priority-4355986</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/public-safety-must-be-priority-4355986</guid>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Stop funding river projects doomed to fail]]></title>
             <link>https://www.thedailystar.net/opinion/editorial/news/stop-funding-river-projects-doomed-fail-4354936</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/stop-funding-river-projects-doomed-fail-4354936</guid>
             <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Don’t neglect women tea workers’ health]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/dont-neglect-women-tea-workers-health-4354306</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/dont-neglect-women-tea-workers-health-4354306</guid>
-            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Ensure food security for informal workers]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/ensure-food-security-informal-workers-4354111</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/ensure-food-security-informal-workers-4354111</guid>
-            <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[International Anti-Corruption Day / Can we break the cycle of corruption or just keep changing its beneficiaries?]]></title>
+            <description><![CDATA[By Iftekharuzzaman]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/can-we-break-the-cycle-corruption-or-just-keep-changing-its-beneficiaries-4356041</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/can-we-break-the-cycle-corruption-or-just-keep-changing-its-beneficiaries-4356041</guid>
+            <dc:creator><![CDATA[Iftekharuzzaman]]></dc:creator>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Rokeya Day / We celebrate Rokeya but ignore the revolution she envisioned]]></title>
@@ -142,14 +152,6 @@
             <link>https://www.thedailystar.net/opinion/views/news/why-bangladesh-losing-the-year-round-fight-against-dengue-4354326</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/why-bangladesh-losing-the-year-round-fight-against-dengue-4354326</guid>
             <dc:creator><![CDATA[Imrul Mohammad Sifat]]></dc:creator>
-            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Must migrants be ‘good’ people to deserve a dignified return?]]></title>
-            <description><![CDATA[By Ataur Rahman]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/must-migrants-be-good-people-deserve-dignified-return-4354331</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/must-migrants-be-good-people-deserve-dignified-return-4354331</guid>
-            <dc:creator><![CDATA[Ataur Rahman]]></dc:creator>
             <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>

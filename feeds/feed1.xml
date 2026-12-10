@@ -4,219 +4,219 @@
         <description><![CDATA[The very best in news and research across the sciences.]]></description>
         <link>https://www.science.org</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 10 Dec 2026 05:24:23 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 21:45:37 GMT</lastBuildDate>
         <atom:link href="https://feeds.science.org/rss/science.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 10 Dec 2026 05:24:23 GMT</pubDate>
+        <pubDate>Thu, 10 Dec 2026 21:45:37 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
-            <title><![CDATA[Quantum computers made of superconducting qubits reach milestone]]></title>
-            <description><![CDATA[But once-favored approach may still be overtaken by a fast-improving rival technology]]></description>
-            <link>https://www.science.org/content/article/quantum-computers-made-superconducting-qubits-reach-milestone</link>
-            <guid isPermaLink="true">https://www.science.org/content/article/quantum-computers-made-superconducting-qubits-reach-milestone</guid>
-            <pubDate>Thu, 03 Dec 2026 19:00:00 GMT</pubDate>
+            <title><![CDATA[Can injections of mitochondria combat aging and disease? Bold idea faces skepticism]]></title>
+            <description><![CDATA[As transplants of cells’ energy generators draw investment and human trials, some warn the claims outpace the evidence]]></description>
+            <link>https://www.science.org/content/article/can-injections-mitochondria-combat-aging-and-disease-bold-idea-faces-skepticism</link>
+            <guid isPermaLink="true">https://www.science.org/content/article/can-injections-mitochondria-combat-aging-and-disease-bold-idea-faces-skepticism</guid>
+            <pubDate>Thu, 10 Dec 2026 19:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[More than 20,000 academic journals boast dubious ‘impact factors’]]></title>
-            <description><![CDATA[Investigation finds eight firms promising unproven metrics—and charging journals for the honor]]></description>
-            <link>https://www.science.org/content/article/more-20-000-academic-journals-boast-fake-impact-factors</link>
-            <guid isPermaLink="true">https://www.science.org/content/article/more-20-000-academic-journals-boast-fake-impact-factors</guid>
-            <pubDate>Thu, 03 Dec 2026 19:00:00 GMT</pubDate>
+            <title><![CDATA[Did the 1977 ‘Russian flu’ really kill 700,000 people?]]></title>
+            <description><![CDATA[Scientists likely caused the accidental release of an old virus, triggering a pandemic. But its widely cited death toll is wrong]]></description>
+            <link>https://www.science.org/content/article/did-1977-russian-flu-really-kill-700-000-people</link>
+            <guid isPermaLink="true">https://www.science.org/content/article/did-1977-russian-flu-really-kill-700-000-people</guid>
+            <pubDate>Thu, 10 Dec 2026 19:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[‘Paralyzing’: How Trump brought chaos and uncertainty to a top research school]]></title>
-            <description><![CDATA[Along with funding woes, researchers at Boston University face anxiety and self-censorship]]></description>
-            <link>https://www.science.org/content/article/paralyzing-how-trump-brought-chaos-and-uncertainty-top-research-school</link>
-            <guid isPermaLink="true">https://www.science.org/content/article/paralyzing-how-trump-brought-chaos-and-uncertainty-top-research-school</guid>
-            <pubDate>Thu, 03 Dec 2026 15:00:00 GMT</pubDate>
+            <title><![CDATA[Decoupling the molecular origins of epilepsy and cognitive dysfunction in mTORC1-mediated disease | Science]]></title>
+            <description><![CDATA[mTORopathies are neurological disorders caused by hyperactivation of mechanistic target of rapamycin complex 1 (mTORC1), leading to drug-resistant epilepsy and cognitive impairment. Loss-of-function variants in DEPDC5, which activate mTORC1 by disrupting ...]]></description>
+            <link>https://www.science.org/doi/10.1126/science.aej0828</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aej0828</guid>
+            <pubDate>Thu, 10 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[A corticostriatal circuit updates subjective beliefs about latent task states | Science]]></title>
-            <description><![CDATA[Beliefs about states of the world profoundly affect decision-making and learning, but little is known about how neural circuits represent and update beliefs. We recorded and perturbed neurons in the orbitofrontal cortex (OFC) projecting to the ...]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aeh1762</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aeh1762</guid>
-            <pubDate>Thu, 03 Dec 2026 14:01:00 GMT</pubDate>
+            <title><![CDATA[Androgen deprivation induces prostate epithelial ferroptosis | Science]]></title>
+            <description><![CDATA[The mechanisms by which sex hormones maintain tissue integrity—and by which their disruption promotes cancer—are of central biological interest. In men, androgens are crucial for prostate development, homeostasis, and cancer. In this study, we show that ...]]></description>
+            <link>https://www.science.org/doi/10.1126/science.aei8587</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aei8587</guid>
+            <pubDate>Thu, 10 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Electronic DNA functions in electrochemical transistors | Science]]></title>
-            <description><![CDATA[DNA sequences offer exceptional density and parallelism for data storage and computation. Inspired by biochemical DNA logic, we report a hardware platform monolithically integrating three-dimensional organic electrochemical transistor (OECT) arrays for ...]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aef6372</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aef6372</guid>
-            <pubDate>Thu, 03 Dec 2026 14:01:00 GMT</pubDate>
+            <title><![CDATA[Coupling of electron-bifurcation modules powers aromatic ring reduction | Science]]></title>
+            <description><![CDATA[Microbial degradation of ubiquitous aromatic compounds is central to the global carbon cycle and bioremediation, but their intrinsic stability largely limits their breakdown. Class II benzoyl–coenzyme A reductase (BCRII) reduces aromatic rings to cyclic ...]]></description>
+            <link>https://www.science.org/doi/10.1126/science.aei0873</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aei0873</guid>
+            <pubDate>Thu, 10 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Cephalopod brain expansion is driven by neurogenic organs outside the central nervous system | Science]]></title>
-            <description><![CDATA[Posthatching, squid and octopus brains can grow more than a thousandfold in a matter of weeks. We identify neural progenitors located outside the brain in specialized tissues, the most prominent of which are located adjacent to the eyes. Targeted spatial ...]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aee8374</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aee8374</guid>
-            <pubDate>Thu, 03 Dec 2026 14:01:00 GMT</pubDate>
+            <title><![CDATA[Uniformly strained stable phase-pure FAPbI3 perovskite photovoltaics | Science]]></title>
+            <description><![CDATA[Empirical alloying of formamidinium (FA) with other cations, such as cesium or methylammonium (MA), as a conventional strategy for stabilizing the photoactive cubic α–formamidinium lead triiodide (α-FAPbI3) phase at room temperature encounters stability ...]]></description>
+            <link>https://www.science.org/doi/10.1126/science.aee1827</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aee1827</guid>
+            <pubDate>Thu, 10 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Opposing regulation of emotional versus physical pain by oxytocin in the mouse insular cortex | Science]]></title>
-            <description><![CDATA[Pain comprises both physical and emotional dimensions, yet the mechanisms that regulate emotional pain and govern the interaction between these two dimensions remain elusive. Here, we show that oxytocin (OXT) exerts dimension-specific, opposing effects ...]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aee5904</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aee5904</guid>
-            <pubDate>Thu, 03 Dec 2026 14:01:00 GMT</pubDate>
+            <title><![CDATA[Cytoplasmic NLP7 nitrate sensor activates Ca2+-CPK-TOR circuitry to remodel shoot growth | Science]]></title>
+            <description><![CDATA[Nitrate promotes plant shoot growth, which is fundamental to photosynthesis, biomass, reproduction, and integrated carbon-nitrogen growth networks by unknown molecular mechanisms. Real-time single-cell imaging with a NIN-like protein 7 (NLP7)–based ...]]></description>
+            <link>https://www.science.org/doi/10.1126/science.aed2894</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aed2894</guid>
+            <pubDate>Thu, 10 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Genomic insights into population dynamics at the agropastoral crossroads of East Eurasia | Science]]></title>
-            <description><![CDATA[Interactions between mobile pastoralists and settled farmers made the Gansu-Qinghai region a major crossroads of East Eurasia. We generated genome-wide data from 369 ancient individuals spanning 3000 years to reconstruct its demographic history. Bronze ...]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aeb5120</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aeb5120</guid>
-            <pubDate>Thu, 03 Dec 2026 14:01:00 GMT</pubDate>
+            <title><![CDATA[A tumor-to-brainstem circuit drives sympathetic outflow and myelopoiesis in BAP1-deficient cancers | Science]]></title>
+            <description><![CDATA[Tumors exert systemic effects that extend beyond the primary site, disrupting autonomic and endocrine homeostasis. Yet, the mechanisms underlying such effects are currently poorly understood. By integrating multisynaptic tracing and whole-brain or whole-...]]></description>
+            <link>https://www.science.org/doi/10.1126/science.aed1271</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aed1271</guid>
+            <pubDate>Thu, 10 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[From continental exploration to global prediction: Why the future of Antarctic science relies on sustained observations and international collaboration | Science]]></title>
-            <description><![CDATA[The central challenge of Antarctic science is to understand how the continent, its surrounding ocean, its ice, and its ecosystems are changing, and what those changes mean for the global climate, for biodiversity, and for people around the world. As climate change, scientific and station operations, tourism, fisheries, culture, shipping, biosecurity, and pollution increasingly impact Antarctic ecosystems, meeting this challenge requires national research programs to engage in coordinated international science, collecting Antarctic-wide sustained observations and integrating knowledge. The future of Antarctic research will depend not only on what we observe, but on our ability to observe and analyze together, over time.]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aen4327</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aen4327</guid>
-            <pubDate>Thu, 03 Dec 2026 14:01:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Deliberate translocation of two wallaby species to Wallacea 42,000 years ago | Science]]></title>
-            <description><![CDATA[How early humans successfully colonized remote oceanic islands remains a central question in human evolution. The islands of southern Wallacea required repeated crossings of deep-water barriers and offered limited terrestrial resources. We report ...]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aeh5214</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aeh5214</guid>
-            <pubDate>Thu, 03 Dec 2026 14:01:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Compute-in-physics with a memristor dynamic system for combinatorial optimization | Science]]></title>
-            <description><![CDATA[The exponential complexity of NP-hard optimization problems challenges conventional digital computing systems. Although quantum and classical physics–based Ising machines show promise, they are often limited by cryogenic requirements, discretized ...]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aec3435</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aec3435</guid>
-            <pubDate>Thu, 03 Dec 2026 14:01:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[A trove of antiviral TRIM family E3 ligases in reptiles | Science]]></title>
-            <description><![CDATA[Scaled reptiles (squamates) naturally encounter orthoflaviviruses and in some cases robustly resist infection. To identify antiviral defenses encoded in reptile genomes, we screened a green iguana complementary DNA library and discovered a reptilian ...]]></description>
-            <link>https://www.science.org/doi/10.1126/science.adz8341</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.adz8341</guid>
-            <pubDate>Thu, 03 Dec 2026 14:01:00 GMT</pubDate>
+            <title><![CDATA[Answering biology’s biggest questions requires mesoscale exploration | Science]]></title>
+            <description><![CDATA[Science often begins with wonder at the beauty of the natural world and advances when that curiosity finds a way to observe and measure hidden phenomena. Optical microscopy revealed cellular architecture, changing the view of biological organization by establishing the cell as the basic unit of life. Electrical recordings enabled quantitative explanations of nerve impulses, opening the way to predictive models of how ion flows across cell membranes generate and propagate electrical signals.]]></description>
+            <link>https://www.science.org/doi/10.1126/science.aen6220</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aen6220</guid>
+            <pubDate>Thu, 10 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[In Other Journals | Science]]></title>
             <description><![CDATA[Editors’ selections from the current scientific literature]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aeo6343</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aeo6343</guid>
-            <pubDate>Thu, 03 Dec 2026 14:01:00 GMT</pubDate>
+            <link>https://www.science.org/doi/10.1126/science.aeo8539</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aeo8539</guid>
+            <pubDate>Thu, 10 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[In Science Journals | Science]]></title>
             <description><![CDATA[Highlights from the Science family of journals]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aeo6342</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aeo6342</guid>
-            <pubDate>Thu, 03 Dec 2026 14:01:00 GMT</pubDate>
+            <link>https://www.science.org/doi/10.1126/science.aeo8538</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aeo8538</guid>
+            <pubDate>Thu, 10 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Mars’ dynamic habitability, past and present | Science]]></title>
-            <description><![CDATA[For at least 2 billion years after its formation, Mars episodically hosted rivers, lakes, groundwater, and hydrothermal activity. Today, Mars has water ice, signs of geologically recent transient surface meltwater, and potentially aquifers. We review the ...]]></description>
-            <link>https://www.science.org/doi/10.1126/science.adp0865</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.adp0865</guid>
-            <pubDate>Thu, 03 Dec 2026 14:01:00 GMT</pubDate>
+            <title><![CDATA[Ancient evolution of human pathogens | Science]]></title>
+            <description><![CDATA[Infectious diseases have profoundly shaped human culture, behavior, and ecology. Advances in ancient pathogen genomics are now revealing not just the presence of past pathogens and disease outbreaks but also coinfections and diverse pathogen lineages—...]]></description>
+            <link>https://www.science.org/doi/10.1126/science.aea1196</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aea1196</guid>
+            <pubDate>Thu, 10 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Maintain Canada’s environmental safeguards | Science]]></title>
-            <description><![CDATA[Canada helped secure the Kunming–Montreal Global Biodiversity Framework (1), and its 2026 A Force of Nature strategy pledged that economic development would “work with nature rather than against it” (2). Yet Bill C-39, introduced in September, threatens to expand and entrench the fast-track approval powers created in 2025 amid US economic pressure (3–5). Canada should not allow this policy, which began as time-limited powers to override approval processes for individual projects of national interest, to be extended to entire regions and become a permanent feature of Canada’s governance (4, 6).]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aem7193</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aem7193</guid>
-            <pubDate>Thu, 03 Dec 2026 14:01:00 GMT</pubDate>
+            <title><![CDATA[Add Arctic amphibians to conservation plans | Science]]></title>
+            <description><![CDATA[Arctic conservation is now a global priority as warming transforms northern ecosystems (1). Amphibians are the only vertebrate group almost entirely absent from this agenda (2). Although only five amphibian species occur north of the Arctic Circle, all five are rare and declining in at least some parts of their range. Given the high risk of extinction of the amphibian class (3), these species are important to science and conservation. The Arctic Council’s Conservation of Arctic Flora and Fauna (CAFF) framework and the Circumpolar Biodiversity Monitoring Program (CBMP) should include these species in conservation efforts.]]></description>
+            <link>https://www.science.org/doi/10.1126/science.aem8406</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aem8406</guid>
+            <pubDate>Thu, 10 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Mexico’s megadiversity under a megathreat | Science]]></title>
-            <description><![CDATA[The predicted 2026 “Super” El Niño (1), along with ongoing global warming, underscores the urgency of protecting Mexico’s mega-diversity. From kelp forests to cloud forests, from deserts to coral reefs, the megadiversity of Mexico, which comprises about 10% of global biodiversity (2), is located squarely in the path of intensifying climate extremes. However, researchers based in Mexico account for barely 1% of authors in climate change biology worldwide (3). Protecting this biodiversity with so few specialists requires scientists, managers, and decision-makers to act together, guided by local evidence, before extreme events strike.]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aen0271</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aen0271</guid>
-            <pubDate>Thu, 03 Dec 2026 14:01:00 GMT</pubDate>
+            <title><![CDATA[Closing the HBCU research capacity gap | Science]]></title>
+            <description><![CDATA[Historically Black Colleges and Universities (HBCUs) in the US generate millions in annual federal research funding and include 13 R2- and one R1-classified programs (1). HBCUs provide the undergraduate foundation for 30% of first-generation Black recipients of science, technology, engineering, and mathematics (STEM) PhDs at predominantly white institutions (2, 3). Yet in 2025, HBCUs received less than 1% of federal research and development expenditures, despite constituting 3.2% of 4-year degree–granting institutions (4). Two pending bills—the HBCU Research Capacity Act (S. 4167) and the IGNITE HBCU Excellence Act (S. 4528)—address HBCU funding shortfalls and infrastructure needs, respectively (5, 6). Neither, however, resolves the administrative bottleneck that prevents HBCUs from converting new funding into research output.]]></description>
+            <link>https://www.science.org/doi/10.1126/science.aek8712</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aek8712</guid>
+            <pubDate>Thu, 10 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Southeast Asia must tackle the roots of haze | Science]]></title>
-            <description><![CDATA[HomeScienceVol. 394, No. 6828Southeast Asia must tackle the roots of hazeBack To Vol. 394, No. 6828 Full accessLetter Share on Southeast Asia must tackle the roots of hazeTharaka S. Priyadarshana and Carlos Martínez-NúñezAuthors Info & AffiliationsScience3 Dec 2026Vol 394, Issue 6828p. 1069DOI: 10.1126/science.aen5612 PREVIOUS ARTICLEScience must resist casting the public as passivePreviousNEXT A…]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aen5612</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aen5612</guid>
-            <pubDate>Thu, 03 Dec 2026 14:01:00 GMT</pubDate>
+            <title><![CDATA[Upgrade tiger corridors in India | Science]]></title>
+            <description><![CDATA[HomeScienceVol. 394, No. 6829Upgrade tiger corridors in IndiaBack To Vol. 394, No. 6829 Full accessLetter Share on Upgrade tiger corridors in IndiaSandeep Sharma and Trishna DuttaAuthors Info & AffiliationsScience10 Dec 2026Vol 394, Issue 6829p. 1195DOI: 10.1126/science.aem6771 PREVIOUS ARTICLESimulation theory goes to spacePreviousNEXT ARTICLEClosing the HBCU research capacity gapNext  Notificat…]]></description>
+            <link>https://www.science.org/doi/10.1126/science.aem6771</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aem6771</guid>
+            <pubDate>Thu, 10 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Science must resist casting the public as passive | Science]]></title>
-            <description><![CDATA[An emphasis on “impact” implies that science acts and the public receives—that is a problem for building trust]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aem2610</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aem2610</guid>
-            <pubDate>Thu, 03 Dec 2026 14:01:00 GMT</pubDate>
+            <title><![CDATA[Simulation theory goes to space | Science]]></title>
+            <description><![CDATA[Drawing parallels with her research on cosmological simulation, an astrophysicist questions the nature of reality]]></description>
+            <link>https://www.science.org/doi/10.1126/science.ael6226</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.ael6226</guid>
+            <pubDate>Thu, 10 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[The persistence of memory in health AI | Science]]></title>
-            <description><![CDATA[Will data be proprietary or be shared assets in a patient-centered engine for a learning health system?]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aeh7972</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aeh7972</guid>
-            <pubDate>Thu, 03 Dec 2026 14:01:00 GMT</pubDate>
+            <title><![CDATA[Animating Earth | Science]]></title>
+            <description><![CDATA[A rocky start, a breath of fresh air, and a fiery finish all led to a flourishing planet, argues an evolutionary biologist]]></description>
+            <link>https://www.science.org/doi/10.1126/science.aej0110</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aej0110</guid>
+            <pubDate>Thu, 10 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Built with earth | Science]]></title>
-            <description><![CDATA[An ancient building material attracts renewed interest in future constructions]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aej3494</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aej3494</guid>
-            <pubDate>Thu, 03 Dec 2026 14:01:00 GMT</pubDate>
+            <title><![CDATA[Research to improve the psychological well-being of dogs | Science]]></title>
+            <description><![CDATA[Ethical and collaborative research can be responsive to public concerns regarding animal research]]></description>
+            <link>https://www.science.org/doi/10.1126/science.aej1866</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aej1866</guid>
+            <pubDate>Thu, 10 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[The curious cargo of Pleistocene mariners | Science]]></title>
-            <description><![CDATA[Early human voyagers transported wallabies across the sea tens of thousands of years before farming]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aen0404</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aen0404</guid>
-            <pubDate>Thu, 03 Dec 2026 14:01:00 GMT</pubDate>
+            <title><![CDATA[How cancer recruits the brain | Science]]></title>
+            <description><![CDATA[A tumor mutation shapes a vicious cycle of brain-body-cancer communication that stokes malignancy]]></description>
+            <link>https://www.science.org/doi/10.1126/science.aen3852</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aen3852</guid>
+            <pubDate>Thu, 10 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Did CAR T cell therapies for blood cancer teach the wrong lesson? | Science]]></title>
-            <description><![CDATA[Treating solid tumors with CAR T cells requires engineering the ecosystem, not just the cell]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aem9861</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aem9861</guid>
-            <pubDate>Thu, 03 Dec 2026 14:01:00 GMT</pubDate>
+            <title><![CDATA[Prostate cancer death by ferroptosis | Science]]></title>
+            <description><![CDATA[An unexpected mechanism kills prostate tumor cells after androgen deprivation]]></description>
+            <link>https://www.science.org/doi/10.1126/science.aen3292</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aen3292</guid>
+            <pubDate>Thu, 10 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[How cephalopods build big brains | Science]]></title>
-            <description><![CDATA[Newly hatched squid tap a source for brain neurons that lies outside the central nervous system]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aen3035</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aen3035</guid>
-            <pubDate>Thu, 03 Dec 2026 14:01:00 GMT</pubDate>
+            <title><![CDATA[The X-factor for breaking down carbon rings | Science]]></title>
+            <description><![CDATA[An X-shaped energy landscape reveals how anaerobic organisms power energy-intensive cellular processes]]></description>
+            <link>https://www.science.org/doi/10.1126/science.aen2301</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aen2301</guid>
+            <pubDate>Thu, 10 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Unmet desire for science in policy | Science]]></title>
-            <description><![CDATA[Politicization of science, in which complex scientific issues are turned into partisan talking points, is a long-standing problem in many countries. In response, many make diffuse calls for scientists to engage more with policy-makers (e.g., to “advise ...]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aen8880</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aen8880</guid>
-            <pubDate>Thu, 03 Dec 2026 14:01:00 GMT</pubDate>
+            <title><![CDATA[GATOR aid to the rescue | Science]]></title>
+            <description><![CDATA[Seizure and cognitive dysfunction lie downstream of two pathways that share a genetic mutation]]></description>
+            <link>https://www.science.org/doi/10.1126/science.aen2719</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aen2719</guid>
+            <pubDate>Thu, 10 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[In refugee camps in Bangladesh, one in five adults has hepatitis C]]></title>
-            <description><![CDATA[Aid groups have launched a major effort to find and treat Rohingya refugees infected with the liver-destroying virus]]></description>
-            <link>https://www.science.org/content/article/refugee-camps-bangladesh-one-five-adults-has-hepatitis-c</link>
-            <guid isPermaLink="true">https://www.science.org/content/article/refugee-camps-bangladesh-one-five-adults-has-hepatitis-c</guid>
-            <pubDate>Wed, 02 Dec 2026 17:30:00 GMT</pubDate>
+            <title><![CDATA[The science of social media in court | Science]]></title>
+            <description><![CDATA[In October, a New Mexico judge levied a $25 billion civil penalty against Meta, joining a series of legal rulings against Facebook and other platforms. These cases have taken scientific debates about the risks of social media out of academic journals and ...]]></description>
+            <link>https://www.science.org/doi/10.1126/science.aen8879</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aen8879</guid>
+            <pubDate>Thu, 10 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[European satellite reveals a trove of giant planets]]></title>
-            <description><![CDATA[Gaia’s latest data could yield thousands of distant worlds other techniques struggle to find]]></description>
-            <link>https://www.science.org/content/article/european-satellite-reveals-trove-giant-planets</link>
-            <guid isPermaLink="true">https://www.science.org/content/article/european-satellite-reveals-trove-giant-planets</guid>
-            <pubDate>Wed, 02 Dec 2026 14:00:00 GMT</pubDate>
+            <title><![CDATA[Small brains, big skills: How human ancestors butchered an elephant 2.6 million years ago]]></title>
+            <description><![CDATA[Stone blades and cracked bones reveal sophisticated teamwork in a mysterious group of our ancient relatives]]></description>
+            <link>https://www.science.org/content/article/small-brains-big-skills-how-human-ancestors-butchered-elephant-2-6-million-years-ago</link>
+            <guid isPermaLink="true">https://www.science.org/content/article/small-brains-big-skills-how-human-ancestors-butchered-elephant-2-6-million-years-ago</guid>
+            <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[A little ignorance can make AI more creative]]></title>
-            <description><![CDATA[Large language models deprived of key knowledge dream up more novel inventions, study suggests]]></description>
-            <link>https://www.science.org/content/article/little-ignorance-can-make-ai-more-creative</link>
-            <guid isPermaLink="true">https://www.science.org/content/article/little-ignorance-can-make-ai-more-creative</guid>
-            <pubDate>Mon, 30 Nov 2026 20:30:00 GMT</pubDate>
+            <title><![CDATA[Horses may supercharge their muscles by burning toxic amounts of sulfur]]></title>
+            <description><![CDATA[A metabolic pathway that fueled the earliest microbes re-emerged in horse evolution]]></description>
+            <link>https://www.science.org/content/article/horses-may-supercharge-their-speed-burning-toxic-sulfur</link>
+            <guid isPermaLink="true">https://www.science.org/content/article/horses-may-supercharge-their-speed-burning-toxic-sulfur</guid>
+            <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Inside the global effort to make sense of AI’s massive Riemann proof]]></title>
-            <description><![CDATA[How an ad hoc alliance of mathematicians raced to verify and prune its 17 million lines of code]]></description>
-            <link>https://www.science.org/content/article/inside-global-effort-make-sense-ai-s-massive-riemann-proof</link>
-            <guid isPermaLink="true">https://www.science.org/content/article/inside-global-effort-make-sense-ai-s-massive-riemann-proof</guid>
-            <pubDate>Mon, 30 Nov 2026 20:00:00 GMT</pubDate>
+            <title><![CDATA[A workhorse of quantum computing gets a long-overdue makeover]]></title>
+            <description><![CDATA[New Josephson junction outperforms conventional versions in tests of superconducting qubits]]></description>
+            <link>https://www.science.org/content/article/workhorse-quantum-computing-gets-long-overdue-makeover</link>
+            <guid isPermaLink="true">https://www.science.org/content/article/workhorse-quantum-computing-gets-long-overdue-makeover</guid>
+            <pubDate>Mon, 07 Dec 2026 18:40:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Snowball refrigeration of Earth’s crust mimics glacial erosion | Science]]></title>
-            <description><![CDATA[Glaciation cools the crust by setting its surface temperature to 0°C or well below. During the Cryogenian Snowball Earth glaciations, these conditions were in place long enough to cool the entire crustal column. Although crustal thermal history can be ...]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aed3341</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aed3341</guid>
-            <pubDate>Thu, 01 Oct 2026 13:01:00 GMT</pubDate>
+            <title><![CDATA[Findings upend long-held ideas about how brain’s key gateway works]]></title>
+            <description><![CDATA[Studies reveal new rules for penetrating the blood-brain barrier, suggesting better ways to deliver therapies]]></description>
+            <link>https://www.science.org/content/article/new-findings-upend-long-held-ideas-about-how-body-s-gateway-brain-actually-works</link>
+            <guid isPermaLink="true">https://www.science.org/content/article/new-findings-upend-long-held-ideas-about-how-body-s-gateway-brain-actually-works</guid>
+            <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Researchers baffled by U.S. rollout of ultraprocessed food definition]]></title>
+            <description><![CDATA[Kennedy says it is needed for better studies, but nutrition scientists disagree]]></description>
+            <link>https://www.science.org/content/article/researchers-baffled-u-s-rollout-ultraprocessed-food-definition</link>
+            <guid isPermaLink="true">https://www.science.org/content/article/researchers-baffled-u-s-rollout-ultraprocessed-food-definition</guid>
+            <pubDate>Thu, 03 Dec 2026 21:40:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[NIH wants to require grantees to post their papers as preprints]]></title>
+            <description><![CDATA[Proposed policy would speed dissemination of findings before they are peer reviewed]]></description>
+            <link>https://www.science.org/content/article/nih-wants-require-grantees-post-their-papers-preprints</link>
+            <guid isPermaLink="true">https://www.science.org/content/article/nih-wants-require-grantees-post-their-papers-preprints</guid>
+            <pubDate>Thu, 03 Dec 2026 19:40:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[HHS proposal would shift ethical oversight of some human studies to investigators]]></title>
+            <description><![CDATA[Under draft revisions to the Common Rule, researchers could sometimes decide whether their own studies need review]]></description>
+            <link>https://www.science.org/content/article/hhs-proposal-would-shift-ethical-oversight-some-human-studies-investigators</link>
+            <guid isPermaLink="true">https://www.science.org/content/article/hhs-proposal-would-shift-ethical-oversight-some-human-studies-investigators</guid>
+            <pubDate>Wed, 02 Dec 2026 19:10:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
