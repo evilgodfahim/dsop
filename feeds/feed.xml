@@ -4,16 +4,39 @@
         <description><![CDATA[Latest opinion pieces from The Daily Star]]></description>
         <link>https://www.thedailystar.net</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 09 Dec 2026 14:02:03 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 05:24:21 GMT</lastBuildDate>
         <atom:link href="https://www.thedailystar.net/opinion" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 09 Dec 2026 14:02:03 GMT</pubDate>
+        <pubDate>Thu, 10 Dec 2026 05:24:21 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
+            <title><![CDATA[Why engage a US company for immigration security?]]></title>
+            <description><![CDATA[The BNP-led government is reportedly considering handing over the management of Bangladesh’s immigration security system to a US company without a competitive bidding process.]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/why-engage-us-company-immigration-security-4357006</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/why-engage-us-company-immigration-security-4357006</guid>
+            <dc:creator><![CDATA[Kallol Mustafa]]></dc:creator>
+            <pubDate>Thu, 10 Dec 2026 05:24:21 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Overhaul the ACC to make it effective]]></title>
-            <description><![CDATA[Political will is vital to ensure its independence and accountability.]]></description>
             <link>https://www.thedailystar.net/opinion/editorial/news/overhaul-the-acc-make-it-effective-4356821</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/overhaul-the-acc-make-it-effective-4356821</guid>
-            <pubDate>Wed, 09 Dec 2026 14:02:03 GMT</pubDate>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Human Rights Day / Human rights cannot be conditional on identity or political affiliation]]></title>
+            <description><![CDATA[By Jannatul Naym Pieal]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/human-rights-cannot-be-conditional-identity-or-political-affiliation-4357046</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/human-rights-cannot-be-conditional-identity-or-political-affiliation-4357046</guid>
+            <dc:creator><![CDATA[Jannatul Naym Pieal]]></dc:creator>
+            <pubDate>Thu, 10 Dec 2026 05:24:21 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Renewing the Ganges treaty is vital, but we must rethink how we share the river]]></title>
+            <description><![CDATA[By Ahad Chowdhury]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/renewing-the-ganges-treaty-vital-we-must-rethink-how-we-share-the-river-4357056</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/renewing-the-ganges-treaty-vital-we-must-rethink-how-we-share-the-river-4357056</guid>
+            <dc:creator><![CDATA[Ahad Chowdhury]]></dc:creator>
+            <pubDate>Thu, 10 Dec 2026 05:24:21 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[16 Days of Activism against Gender-Based Violence / Women's empowerment can't thrive without safe, inclusive digital spaces]]></title>
@@ -21,7 +44,7 @@
             <link>https://www.thedailystar.net/opinion/views/macro-mirror/news/womens-empowerment-cant-thrive-without-safe-inclusive-digital-spaces-4356101</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/macro-mirror/news/womens-empowerment-cant-thrive-without-safe-inclusive-digital-spaces-4356101</guid>
             <dc:creator><![CDATA[Fahmida Khatun]]></dc:creator>
-            <pubDate>Wed, 09 Dec 2026 14:02:03 GMT</pubDate>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Column by Mahfuz Anam /  A tribute to Shah Husain Imam]]></title>
@@ -35,39 +58,13 @@
             <title><![CDATA[Public safety must be a priority]]></title>
             <link>https://www.thedailystar.net/opinion/editorial/news/public-safety-must-be-priority-4355986</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/public-safety-must-be-priority-4355986</guid>
-            <pubDate>Wed, 09 Dec 2026 14:02:03 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[International Anti-Corruption Day / Can we break the cycle of corruption or just keep changing its beneficiaries?]]></title>
-            <description><![CDATA[By Iftekharuzzaman]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/can-we-break-the-cycle-corruption-or-just-keep-changing-its-beneficiaries-4356041</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/can-we-break-the-cycle-corruption-or-just-keep-changing-its-beneficiaries-4356041</guid>
-            <dc:creator><![CDATA[Iftekharuzzaman]]></dc:creator>
             <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Rokeya Day / We celebrate Rokeya but ignore the revolution she envisioned]]></title>
-            <description><![CDATA[By Azra Humayra]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/we-celebrate-rokeya-ignore-the-revolution-she-envisioned-4356116</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/we-celebrate-rokeya-ignore-the-revolution-she-envisioned-4356116</guid>
-            <dc:creator><![CDATA[Azra Humayra]]></dc:creator>
-            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Can Bangladesh protect its diplomatic space in a changing world order?]]></title>
-            <description><![CDATA[By Apon Zahir]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/can-bangladesh-protect-its-diplomatic-space-changing-world-order-4355291</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/can-bangladesh-protect-its-diplomatic-space-changing-world-order-4355291</guid>
-            <dc:creator><![CDATA[Apon Zahir]]></dc:creator>
-            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Expiry of Ganges treaty / What India stands to gain and lose from the Ganges treaty's expiry, and how Bangladesh can respond]]></title>
-            <description><![CDATA[By Shafiqul Islam]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/what-india-stands-gain-and-lose-the-ganges-treatys-expiry-and-how-bangladesh-can-respond-4355286</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/what-india-stands-gain-and-lose-the-ganges-treatys-expiry-and-how-bangladesh-can-respond-4355286</guid>
-            <dc:creator><![CDATA[Shafiqul Islam]]></dc:creator>
-            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[Address prison overcrowding urgently]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/address-prison-overcrowding-urgently-4357001</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/address-prison-overcrowding-urgently-4357001</guid>
+            <pubDate>Thu, 10 Dec 2026 05:24:21 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[An unclear response to Ganges treaty request]]></title>
@@ -100,6 +97,38 @@
             <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[Rokeya Day / We celebrate Rokeya but ignore the revolution she envisioned]]></title>
+            <description><![CDATA[By Azra Humayra]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/we-celebrate-rokeya-ignore-the-revolution-she-envisioned-4356116</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/we-celebrate-rokeya-ignore-the-revolution-she-envisioned-4356116</guid>
+            <dc:creator><![CDATA[Azra Humayra]]></dc:creator>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Can Bangladesh protect its diplomatic space in a changing world order?]]></title>
+            <description><![CDATA[By Apon Zahir]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/can-bangladesh-protect-its-diplomatic-space-changing-world-order-4355291</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/can-bangladesh-protect-its-diplomatic-space-changing-world-order-4355291</guid>
+            <dc:creator><![CDATA[Apon Zahir]]></dc:creator>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Expiry of Ganges treaty / What India stands to gain and lose from the Ganges treaty's expiry, and how Bangladesh can respond]]></title>
+            <description><![CDATA[By Shafiqul Islam]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/what-india-stands-gain-and-lose-the-ganges-treatys-expiry-and-how-bangladesh-can-respond-4355286</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/what-india-stands-gain-and-lose-the-ganges-treatys-expiry-and-how-bangladesh-can-respond-4355286</guid>
+            <dc:creator><![CDATA[Shafiqul Islam]]></dc:creator>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[We need a coherent strategy for health sector reform, not scattered projects]]></title>
+            <description><![CDATA[By Syed Abdul Hamid]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/we-need-coherent-strategy-health-sector-reform-not-scattered-projects-4355261</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/we-need-coherent-strategy-health-sector-reform-not-scattered-projects-4355261</guid>
+            <dc:creator><![CDATA[Syed Abdul Hamid]]></dc:creator>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[A prison sentence should not come at the cost of mental health]]></title>
             <description><![CDATA[By Md Nazmul Hossain Sefat]]></description>
             <link>https://www.thedailystar.net/opinion/views/news/prison-sentence-should-not-come-the-cost-mental-health-4355266</link>
@@ -122,38 +151,6 @@
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/must-migrants-be-good-people-deserve-dignified-return-4354331</guid>
             <dc:creator><![CDATA[Ataur Rahman]]></dc:creator>
             <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Women don’t need more laws against violence. They need laws that work]]></title>
-            <description><![CDATA[By Noshin Nawal]]></description>
-            <link>https://www.thedailystar.net/opinion/views/mind-the-gap/news/women-dont-need-more-laws-against-violence-they-need-laws-work-4354346</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/mind-the-gap/news/women-dont-need-more-laws-against-violence-they-need-laws-work-4354346</guid>
-            <dc:creator><![CDATA[Noshin Nawal]]></dc:creator>
-            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[As flood risks change, we must rethink our response]]></title>
-            <description><![CDATA[By Mowtushi PoitTasfia Tasneem Ahmed]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/flood-risks-change-we-must-rethink-our-response-4354351</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/flood-risks-change-we-must-rethink-our-response-4354351</guid>
-            <dc:creator><![CDATA[Mowtushi PoitTasfia Tasneem Ahmed]]></dc:creator>
-            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Can the Family Card help RMG workers make their pay rise go further?]]></title>
-            <description><![CDATA[By M Niaz Asadullah]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/can-the-family-card-help-rmg-workers-make-their-pay-rise-go-further-4353571</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/can-the-family-card-help-rmg-workers-make-their-pay-rise-go-further-4353571</guid>
-            <dc:creator><![CDATA[M Niaz Asadullah]]></dc:creator>
-            <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Can Bangladesh overcome the burden of competing memories?]]></title>
-            <description><![CDATA[By Mohiuddin Ahmad]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/can-bangladesh-overcome-the-burden-competing-memories-4353576</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/can-bangladesh-overcome-the-burden-competing-memories-4353576</guid>
-            <dc:creator><![CDATA[Mohiuddin Ahmad]]></dc:creator>
-            <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
