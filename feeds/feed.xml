@@ -4,13 +4,45 @@
         <description><![CDATA[Latest opinion pieces from The Daily Star]]></description>
         <link>https://www.thedailystar.net</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 14 Dec 2026 15:07:44 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 12:23:09 GMT</lastBuildDate>
         <atom:link href="https://www.thedailystar.net/opinion" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 14 Dec 2026 15:07:44 GMT</pubDate>
+        <pubDate>Tue, 15 Dec 2026 12:23:09 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
+            <title><![CDATA[Bangladesh needs a national biobank for better healthcare research]]></title>
+            <description><![CDATA[The largest genetic study of Bangladeshi people in the world isn’t in Dhaka. It’s in East London.]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/bangladesh-needs-national-biobank-better-healthcare-research-4361061</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/bangladesh-needs-national-biobank-better-healthcare-research-4361061</guid>
+            <dc:creator><![CDATA[Mohammad Shafayat Hossain Chowdhury]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 12:23:09 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Don't let collective blame put Indigenous women at risk]]></title>
+            <description><![CDATA[By Sumit Banik]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/dont-let-collective-blame-put-indigenous-women-risk-4361071</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/dont-let-collective-blame-put-indigenous-women-risk-4361071</guid>
+            <dc:creator><![CDATA[Sumit Banik]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 12:23:09 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Our approach to funding public universities deserves a rethink]]></title>
+            <description><![CDATA[By Md Main Uddin]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/our-approach-funding-public-universities-deserves-rethink-4361076</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/our-approach-funding-public-universities-deserves-rethink-4361076</guid>
+            <dc:creator><![CDATA[Md Main Uddin]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 12:23:09 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The RTI Act can help citizens track their MPs' development funds]]></title>
+            <description><![CDATA[By Shamsul BariRuhi Naz]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/the-rti-act-can-help-citizens-track-their-mps-development-funds-4361081</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-rti-act-can-help-citizens-track-their-mps-development-funds-4361081</guid>
+            <dc:creator><![CDATA[Shamsul BariRuhi Naz]]></dc:creator>
+            <pubDate>Tue, 15 Dec 2026 12:23:09 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Long-due appointments are only the first step in reviving the NHRC]]></title>
-            <description><![CDATA[Hearings, investigations, and complaint resolution stalled in NHRC in absence of commissioners.]]></description>
+            <description><![CDATA[By Moyeenul Islam Chowdhury]]></description>
             <link>https://www.thedailystar.net/opinion/views/news/long-due-appointments-are-only-the-first-step-reviving-the-nhrc-4360121</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/long-due-appointments-are-only-the-first-step-reviving-the-nhrc-4360121</guid>
             <dc:creator><![CDATA[Moyeenul Islam Chowdhury]]></dc:creator>
@@ -22,7 +54,7 @@
             <link>https://www.thedailystar.net/opinion/views/news/insuring-against-extreme-weather-may-help-farmers-offset-losses-4360131</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/insuring-against-extreme-weather-may-help-farmers-offset-losses-4360131</guid>
             <dc:creator><![CDATA[Tahmeed Rifa]]></dc:creator>
-            <pubDate>Mon, 14 Dec 2026 15:07:44 GMT</pubDate>
+            <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Martyred Intellectuals Day / The honesty we owe our martyrs]]></title>
@@ -38,43 +70,25 @@
             <link>https://www.thedailystar.net/opinion/views/news/can-the-governments-new-net-metering-tariff-drive-the-solar-revolution-4360161</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/can-the-governments-new-net-metering-tariff-drive-the-solar-revolution-4360161</guid>
             <dc:creator><![CDATA[Md. Mizanur Rahman]]></dc:creator>
-            <pubDate>Mon, 14 Dec 2026 15:07:44 GMT</pubDate>
+            <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[We cannot build a fair health system without curbing corruption]]></title>
-            <description><![CDATA[By Imrul Mohammad Sifat Ahmed Mushtaque Raza ChowdhuryShams El Arefin]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/we-cannot-build-fair-health-system-without-curbing-corruption-4359271</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/we-cannot-build-fair-health-system-without-curbing-corruption-4359271</guid>
-            <dc:creator><![CDATA[Imrul Mohammad Sifat Ahmed Mushtaque Raza ChowdhuryShams El Arefin]]></dc:creator>
-            <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[Keep 999 lines free for those in genuine need]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/keep-999-lines-free-those-genuine-need-4361031</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/keep-999-lines-free-those-genuine-need-4361031</guid>
+            <pubDate>Tue, 15 Dec 2026 12:23:09 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Proper support key for creative economy]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/proper-support-key-creative-economy-4360116</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/proper-support-key-creative-economy-4360116</guid>
+            <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[How can a river disappear from official records?]]></title>
             <link>https://www.thedailystar.net/opinion/editorial/news/how-can-river-disappear-official-records-4359261</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/how-can-river-disappear-official-records-4359261</guid>
             <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[20 years of CRPD: Where are the jobs for persons with disabilities?]]></title>
-            <description><![CDATA[By Vashkar Bhattacharjee]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/20-years-crpd-where-are-the-jobs-persons-disabilities-4359826</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/20-years-crpd-where-are-the-jobs-persons-disabilities-4359826</guid>
-            <dc:creator><![CDATA[Vashkar Bhattacharjee]]></dc:creator>
-            <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[How Israel’s scholasticide is erasing Gaza’s intellectual future]]></title>
-            <description><![CDATA[By Jamal Kanj]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/how-israels-scholasticide-erasing-gazas-intellectual-future-4359276</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/how-israels-scholasticide-erasing-gazas-intellectual-future-4359276</guid>
-            <dc:creator><![CDATA[Jamal Kanj]]></dc:creator>
-            <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Proper support key for creative economy]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/proper-support-key-creative-economy-4360116</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/proper-support-key-creative-economy-4360116</guid>
-            <pubDate>Mon, 14 Dec 2026 15:07:44 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Ganges treaty is crucial for both countries]]></title>
@@ -89,16 +103,28 @@
             <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Urban healthcare must be accessible to all]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/urban-healthcare-must-be-accessible-all-4358391</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/urban-healthcare-must-be-accessible-all-4358391</guid>
-            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[We cannot build a fair health system without curbing corruption]]></title>
+            <description><![CDATA[By Imrul Mohammad Sifat Ahmed Mushtaque Raza ChowdhuryShams El Arefin]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/we-cannot-build-fair-health-system-without-curbing-corruption-4359271</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/we-cannot-build-fair-health-system-without-curbing-corruption-4359271</guid>
+            <dc:creator><![CDATA[Imrul Mohammad Sifat Ahmed Mushtaque Raza ChowdhuryShams El Arefin]]></dc:creator>
+            <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Phase out hazardous pesticides without delay]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/phase-out-hazardous-pesticides-without-delay-4358006</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/phase-out-hazardous-pesticides-without-delay-4358006</guid>
-            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[How Israel’s scholasticide is erasing Gaza’s intellectual future]]></title>
+            <description><![CDATA[By Jamal Kanj]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/how-israels-scholasticide-erasing-gazas-intellectual-future-4359276</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/how-israels-scholasticide-erasing-gazas-intellectual-future-4359276</guid>
+            <dc:creator><![CDATA[Jamal Kanj]]></dc:creator>
+            <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The case for establishing research universities in Bangladesh]]></title>
+            <description><![CDATA[By Syed Saad Andaleeb]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/the-case-establishing-research-universities-bangladesh-4359281</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-case-establishing-research-universities-bangladesh-4359281</guid>
+            <dc:creator><![CDATA[Syed Saad Andaleeb]]></dc:creator>
+            <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Peace in the hills needs inclusion, not scapegoats]]></title>
@@ -131,30 +157,6 @@
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-case-preserving-the-old-trade-fair-ground-green-space-4358551</guid>
             <dc:creator><![CDATA[Md Ashrafuzzaman]]></dc:creator>
             <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Don't let healthcare costs undo poverty gains]]></title>
-            <description><![CDATA[By Rajesh Narwal]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/dont-let-healthcare-costs-undo-poverty-gains-4358536</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/dont-let-healthcare-costs-undo-poverty-gains-4358536</guid>
-            <dc:creator><![CDATA[Rajesh Narwal]]></dc:creator>
-            <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Column by Mahfuz Anam / Are we hearing the cries of Gazan children?]]></title>
-            <description><![CDATA[By Mahfuz Anam]]></description>
-            <link>https://www.thedailystar.net/opinion/views/the-third-view/news/are-we-hearing-the-cries-gazan-children-4358051</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/the-third-view/news/are-we-hearing-the-cries-gazan-children-4358051</guid>
-            <dc:creator><![CDATA[Mahfuz Anam]]></dc:creator>
-            <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Concerns over document forgery have real effects. We need stronger safeguards]]></title>
-            <description><![CDATA[By Zarif Faiaz]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/concerns-over-document-forgery-have-real-effects-we-need-stronger-safeguards-4358071</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/concerns-over-document-forgery-have-real-effects-we-need-stronger-safeguards-4358071</guid>
-            <dc:creator><![CDATA[Zarif Faiaz]]></dc:creator>
-            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
