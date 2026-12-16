@@ -4,17 +4,41 @@
         <description><![CDATA[Latest opinion pieces from The Daily Star]]></description>
         <link>https://www.thedailystar.net</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 15 Dec 2026 12:23:09 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 06:15:37 GMT</lastBuildDate>
         <atom:link href="https://www.thedailystar.net/opinion" rel="self" type="application/rss+xml"/>
-        <pubDate>Tue, 15 Dec 2026 12:23:09 GMT</pubDate>
+        <pubDate>Wed, 16 Dec 2026 06:15:37 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
+            <title><![CDATA[Victory Day / The last day of war, the first day of a dream]]></title>
+            <description><![CDATA[Some dates don’t belong to the calendar alone. They outgrow the narrow boundaries of hours, months, and years.]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/the-last-day-war-the-first-day-dream-4361881</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-last-day-war-the-first-day-dream-4361881</guid>
+            <dc:creator><![CDATA[Mohiuddin Ahmad]]></dc:creator>
+            <pubDate>Wed, 16 Dec 2026 06:15:37 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Victory Day / Have we lived up to the promises of independence?]]></title>
+            <description><![CDATA[By Fahmida Khatun]]></description>
+            <link>https://www.thedailystar.net/opinion/views/macro-mirror/news/have-we-lived-the-promises-independence-4361866</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/macro-mirror/news/have-we-lived-the-promises-independence-4361866</guid>
+            <dc:creator><![CDATA[Fahmida Khatun]]></dc:creator>
+            <pubDate>Wed, 16 Dec 2026 06:15:37 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Shrinking space for cultural diversity impoverishes democracy]]></title>
+            <description><![CDATA[By Ahmed Ahsanuzzaman]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/shrinking-space-cultural-diversity-impoverishes-democracy-4361891</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/shrinking-space-cultural-diversity-impoverishes-democracy-4361891</guid>
+            <dc:creator><![CDATA[Ahmed Ahsanuzzaman]]></dc:creator>
+            <pubDate>Wed, 16 Dec 2026 06:15:37 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Bangladesh needs a national biobank for better healthcare research]]></title>
-            <description><![CDATA[The largest genetic study of Bangladeshi people in the world isn’t in Dhaka. It’s in East London.]]></description>
+            <description><![CDATA[By Mohammad Shafayat Hossain Chowdhury]]></description>
             <link>https://www.thedailystar.net/opinion/views/news/bangladesh-needs-national-biobank-better-healthcare-research-4361061</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/bangladesh-needs-national-biobank-better-healthcare-research-4361061</guid>
             <dc:creator><![CDATA[Mohammad Shafayat Hossain Chowdhury]]></dc:creator>
-            <pubDate>Tue, 15 Dec 2026 12:23:09 GMT</pubDate>
+            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Don't let collective blame put Indigenous women at risk]]></title>
@@ -22,7 +46,7 @@
             <link>https://www.thedailystar.net/opinion/views/news/dont-let-collective-blame-put-indigenous-women-risk-4361071</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/dont-let-collective-blame-put-indigenous-women-risk-4361071</guid>
             <dc:creator><![CDATA[Sumit Banik]]></dc:creator>
-            <pubDate>Tue, 15 Dec 2026 12:23:09 GMT</pubDate>
+            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Our approach to funding public universities deserves a rethink]]></title>
@@ -30,7 +54,7 @@
             <link>https://www.thedailystar.net/opinion/views/news/our-approach-funding-public-universities-deserves-rethink-4361076</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/our-approach-funding-public-universities-deserves-rethink-4361076</guid>
             <dc:creator><![CDATA[Md Main Uddin]]></dc:creator>
-            <pubDate>Tue, 15 Dec 2026 12:23:09 GMT</pubDate>
+            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[The RTI Act can help citizens track their MPs' development funds]]></title>
@@ -38,15 +62,43 @@
             <link>https://www.thedailystar.net/opinion/views/news/the-rti-act-can-help-citizens-track-their-mps-development-funds-4361081</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-rti-act-can-help-citizens-track-their-mps-development-funds-4361081</guid>
             <dc:creator><![CDATA[Shamsul BariRuhi Naz]]></dc:creator>
-            <pubDate>Tue, 15 Dec 2026 12:23:09 GMT</pubDate>
+            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Long-due appointments are only the first step in reviving the NHRC]]></title>
-            <description><![CDATA[By Moyeenul Islam Chowdhury]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/long-due-appointments-are-only-the-first-step-reviving-the-nhrc-4360121</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/long-due-appointments-are-only-the-first-step-reviving-the-nhrc-4360121</guid>
-            <dc:creator><![CDATA[Moyeenul Islam Chowdhury]]></dc:creator>
+            <title><![CDATA[Ease restrictions on 4 banks only with strict oversight]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/ease-restrictions-4-banks-only-strict-oversight-4361861</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/ease-restrictions-4-banks-only-strict-oversight-4361861</guid>
+            <pubDate>Wed, 16 Dec 2026 06:15:37 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Time to recommit to the ideals of 1971]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/time-recommit-the-ideals-1971-4361856</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/time-recommit-the-ideals-1971-4361856</guid>
+            <pubDate>Wed, 16 Dec 2026 06:15:37 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Keep 999 lines free for those in genuine need]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/keep-999-lines-free-those-genuine-need-4361031</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/keep-999-lines-free-those-genuine-need-4361031</guid>
+            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Proper support key for creative economy]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/proper-support-key-creative-economy-4360116</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/proper-support-key-creative-economy-4360116</guid>
             <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How can a river disappear from official records?]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/how-can-river-disappear-official-records-4359261</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/how-can-river-disappear-official-records-4359261</guid>
+            <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Ganges treaty is crucial for both countries]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/ganges-treaty-crucial-both-countries-4359036</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/ganges-treaty-crucial-both-countries-4359036</guid>
+            <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Insuring against extreme weather may help farmers offset losses]]></title>
@@ -73,34 +125,12 @@
             <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Keep 999 lines free for those in genuine need]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/keep-999-lines-free-those-genuine-need-4361031</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/keep-999-lines-free-those-genuine-need-4361031</guid>
-            <pubDate>Tue, 15 Dec 2026 12:23:09 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Proper support key for creative economy]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/proper-support-key-creative-economy-4360116</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/proper-support-key-creative-economy-4360116</guid>
-            <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[How can a river disappear from official records?]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/how-can-river-disappear-official-records-4359261</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/how-can-river-disappear-official-records-4359261</guid>
+            <title><![CDATA[20 years of CRPD: Where are the jobs for persons with disabilities?]]></title>
+            <description><![CDATA[By Vashkar Bhattacharjee]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/20-years-crpd-where-are-the-jobs-persons-disabilities-4359826</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/20-years-crpd-where-are-the-jobs-persons-disabilities-4359826</guid>
+            <dc:creator><![CDATA[Vashkar Bhattacharjee]]></dc:creator>
             <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Ganges treaty is crucial for both countries]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/ganges-treaty-crucial-both-countries-4359036</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/ganges-treaty-crucial-both-countries-4359036</guid>
-            <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Prioritise safe water, not just access]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/prioritise-safe-water-not-just-access-4358521</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/prioritise-safe-water-not-just-access-4358521</guid>
-            <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[We cannot build a fair health system without curbing corruption]]></title>
@@ -125,38 +155,6 @@
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-case-establishing-research-universities-bangladesh-4359281</guid>
             <dc:creator><![CDATA[Syed Saad Andaleeb]]></dc:creator>
             <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Peace in the hills needs inclusion, not scapegoats]]></title>
-            <description><![CDATA[By Parban Chakma]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/peace-the-hills-needs-inclusion-not-scapegoats-4359286</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/peace-the-hills-needs-inclusion-not-scapegoats-4359286</guid>
-            <dc:creator><![CDATA[Parban Chakma]]></dc:creator>
-            <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Rights cannot depend on paperwork]]></title>
-            <description><![CDATA[By Shamsad Mortuza]]></description>
-            <link>https://www.thedailystar.net/opinion/views/blowin-the-wind/news/rights-cannot-depend-paperwork-4358531</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/blowin-the-wind/news/rights-cannot-depend-paperwork-4358531</guid>
-            <dc:creator><![CDATA[Shamsad Mortuza]]></dc:creator>
-            <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why we should prepare for the AI layoff trap]]></title>
-            <description><![CDATA[By Hussain A Samad]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/why-we-should-prepare-the-ai-layoff-trap-4358561</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/why-we-should-prepare-the-ai-layoff-trap-4358561</guid>
-            <dc:creator><![CDATA[Hussain A Samad]]></dc:creator>
-            <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The case for preserving the old trade fair ground as green space]]></title>
-            <description><![CDATA[By Md Ashrafuzzaman]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/the-case-preserving-the-old-trade-fair-ground-green-space-4358551</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-case-preserving-the-old-trade-fair-ground-green-space-4358551</guid>
-            <dc:creator><![CDATA[Md Ashrafuzzaman]]></dc:creator>
-            <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
