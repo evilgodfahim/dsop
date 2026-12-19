@@ -4,13 +4,20 @@
         <description><![CDATA[Latest opinion pieces from The Daily Star]]></description>
         <link>https://www.thedailystar.net</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 18 Dec 2026 23:16:21 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 03:29:19 GMT</lastBuildDate>
         <atom:link href="https://www.thedailystar.net/opinion" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 18 Dec 2026 23:16:21 GMT</pubDate>
+        <pubDate>Sat, 19 Dec 2026 03:29:19 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
+            <title><![CDATA[A year of arson attack on The Daily Star, Prothom Alo / The state cannot escape responsibility for the attacks on media outlets]]></title>
+            <description><![CDATA[The attacks on the offices of The Daily Star, Prothom Alo, Chhayanaut and Udichi one year ago were unthinkable, but they were neither sudden nor spontaneous.]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/the-state-cannot-escape-responsibility-the-attacks-media-outlets-4364231</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-state-cannot-escape-responsibility-the-attacks-media-outlets-4364231</guid>
+            <dc:creator><![CDATA[Anu Muhammad]]></dc:creator>
+            <pubDate>Sat, 19 Dec 2026 03:29:19 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Don’t destroy Bangladesh’s football]]></title>
-            <description><![CDATA[BFF must stop match-fixing, act on investigation findings.]]></description>
             <link>https://www.thedailystar.net/opinion/editorial/news/dont-destroy-bangladeshs-football-4363356</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/dont-destroy-bangladeshs-football-4363356</guid>
             <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
@@ -40,6 +47,12 @@
             <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[A hate crime against independent journalism and democracy]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/hate-crime-against-independent-journalism-and-democracy-4364226</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/hate-crime-against-independent-journalism-and-democracy-4364226</guid>
+            <pubDate>Sat, 19 Dec 2026 03:29:19 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[International Migrants Day / Bangladesh must learn from others to protect its migrant workers' interests abroad]]></title>
             <description><![CDATA[By Shariful Hasan]]></description>
             <link>https://www.thedailystar.net/opinion/views/news/bangladesh-must-learn-others-protect-its-migrant-workers-interests-abroad-4363676</link>
@@ -56,30 +69,22 @@
             <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[BRTC must stop wasting public money]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/brtc-must-stop-wasting-public-money-4362671</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/brtc-must-stop-wasting-public-money-4362671</guid>
-            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Delayed reforms keep Bangladesh trapped in slow growth]]></title>
-            <description><![CDATA[By Selim Raihan]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/delayed-reforms-keep-bangladesh-trapped-slow-growth-4362676</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/delayed-reforms-keep-bangladesh-trapped-slow-growth-4362676</guid>
-            <dc:creator><![CDATA[Selim Raihan]]></dc:creator>
-            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Build on the success of Tottho Apa]]></title>
             <link>https://www.thedailystar.net/opinion/editorial/news/build-the-success-tottho-apa-4364046</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/build-the-success-tottho-apa-4364046</guid>
-            <pubDate>Fri, 18 Dec 2026 23:16:21 GMT</pubDate>
+            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Prison overcrowding has become a human rights issue]]></title>
             <link>https://www.thedailystar.net/opinion/editorial/news/prison-overcrowding-has-become-human-rights-issue-4363606</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/prison-overcrowding-has-become-human-rights-issue-4363606</guid>
             <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[BRTC must stop wasting public money]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/brtc-must-stop-wasting-public-money-4362671</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/brtc-must-stop-wasting-public-money-4362671</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Cutting Sundarbans' protection is unwise]]></title>
@@ -94,17 +99,19 @@
             <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Ease restrictions on 4 banks only with strict oversight]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/ease-restrictions-4-banks-only-strict-oversight-4361861</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/ease-restrictions-4-banks-only-strict-oversight-4361861</guid>
-            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Why Lapid's promises cannot heal Palestine]]></title>
             <description><![CDATA[By Yousef SY Ramadan]]></description>
             <link>https://www.thedailystar.net/opinion/views/news/why-lapids-promises-cannot-heal-palestine-4362696</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/why-lapids-promises-cannot-heal-palestine-4362696</guid>
             <dc:creator><![CDATA[Yousef SY Ramadan]]></dc:creator>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Delayed reforms keep Bangladesh trapped in slow growth]]></title>
+            <description><![CDATA[By Selim Raihan]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/delayed-reforms-keep-bangladesh-trapped-slow-growth-4362676</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/delayed-reforms-keep-bangladesh-trapped-slow-growth-4362676</guid>
+            <dc:creator><![CDATA[Selim Raihan]]></dc:creator>
             <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -146,14 +153,6 @@
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/macro-mirror/news/have-we-lived-the-promises-independence-4361866</guid>
             <dc:creator><![CDATA[Fahmida Khatun]]></dc:creator>
             <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Bangladesh needs a national biobank for better healthcare research]]></title>
-            <description><![CDATA[By Mohammad Shafayat Hossain Chowdhury]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/bangladesh-needs-national-biobank-better-healthcare-research-4361061</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/bangladesh-needs-national-biobank-better-healthcare-research-4361061</guid>
-            <dc:creator><![CDATA[Mohammad Shafayat Hossain Chowdhury]]></dc:creator>
-            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
