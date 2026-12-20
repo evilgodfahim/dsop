@@ -4,16 +4,39 @@
         <description><![CDATA[Latest opinion pieces from The Daily Star]]></description>
         <link>https://www.thedailystar.net</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 20 Dec 2026 01:36:57 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 07:28:27 GMT</lastBuildDate>
         <atom:link href="https://www.thedailystar.net/opinion" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 20 Dec 2026 01:36:57 GMT</pubDate>
+        <pubDate>Sun, 20 Dec 2026 07:28:27 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
+            <title><![CDATA[What do foreign investors need most from Bangladesh?]]></title>
+            <description><![CDATA[A foreign investor contemplating entry into Bangladesh will ordinarily have some elementary questions. What regulatory approvals will it require?]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/what-do-foreign-investors-need-most-bangladesh-4364936</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/what-do-foreign-investors-need-most-bangladesh-4364936</guid>
+            <dc:creator><![CDATA[Md. Khademul Islam ChoyonSajid Hossain]]></dc:creator>
+            <pubDate>Sun, 20 Dec 2026 07:28:27 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Bangladesh’s green-certified factories are not as sustainable as they seem]]></title>
+            <description><![CDATA[By Polin Kumar Saha]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/bangladeshs-green-certified-factories-are-not-sustainable-they-seem-4364941</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/bangladeshs-green-certified-factories-are-not-sustainable-they-seem-4364941</guid>
+            <dc:creator><![CDATA[Polin Kumar Saha]]></dc:creator>
+            <pubDate>Sun, 20 Dec 2026 07:28:27 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Stop assaults on our cultural heritage]]></title>
-            <description><![CDATA[Clampdown on baul festival in Kushtia is disturbing.]]></description>
             <link>https://www.thedailystar.net/opinion/editorial/news/stop-assaults-our-cultural-heritage-4364701</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/stop-assaults-our-cultural-heritage-4364701</guid>
-            <pubDate>Sun, 20 Dec 2026 01:36:57 GMT</pubDate>
+            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[We need to protect children growing up in prisons]]></title>
+            <description><![CDATA[By Enayet H Jakaria]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/we-need-protect-children-growing-prisons-4364951</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/we-need-protect-children-growing-prisons-4364951</guid>
+            <dc:creator><![CDATA[Enayet H Jakaria]]></dc:creator>
+            <pubDate>Sun, 20 Dec 2026 07:28:27 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[A year of arson attack on The Daily Star, Prothom Alo / The state cannot escape responsibility for the attacks on media outlets]]></title>
@@ -40,34 +63,10 @@
             <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Don’t destroy Bangladesh’s football]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/dont-destroy-bangladeshs-football-4363356</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/dont-destroy-bangladeshs-football-4363356</guid>
-            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Leaving or staying? Give coastal families the means to choose]]></title>
-            <description><![CDATA[By Md. Nasif Ahsan  Sardar Al ImranMuhammad Sajjad Md. Nazmus Sadath]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/leaving-or-staying-give-coastal-families-the-means-choose-4363666</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/leaving-or-staying-give-coastal-families-the-means-choose-4363666</guid>
-            <dc:creator><![CDATA[Md. Nasif Ahsan  Sardar Al ImranMuhammad Sajjad Md. Nazmus Sadath]]></dc:creator>
-            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Restoring local elections must go hand in hand with preventing violence]]></title>
-            <description><![CDATA[By Raian Nafiza]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/restoring-local-elections-must-go-hand-hand-preventing-violence-4363616</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/restoring-local-elections-must-go-hand-hand-preventing-violence-4363616</guid>
-            <dc:creator><![CDATA[Raian Nafiza]]></dc:creator>
-            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Higher health spending will be best served by greater investment in research]]></title>
-            <description><![CDATA[By Shaikh Masudul Alam]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/higher-health-spending-will-be-best-served-greater-investment-research-4363686</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/higher-health-spending-will-be-best-served-greater-investment-research-4363686</guid>
-            <dc:creator><![CDATA[Shaikh Masudul Alam]]></dc:creator>
-            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[Protect farmers from fertiliser adulteration]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/protect-farmers-fertiliser-adulteration-4364931</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/protect-farmers-fertiliser-adulteration-4364931</guid>
+            <pubDate>Sun, 20 Dec 2026 07:28:27 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[A hate crime against independent journalism and democracy]]></title>
@@ -88,16 +87,16 @@
             <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[Don’t destroy Bangladesh’s football]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/dont-destroy-bangladeshs-football-4363356</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/dont-destroy-bangladeshs-football-4363356</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[BRTC must stop wasting public money]]></title>
             <link>https://www.thedailystar.net/opinion/editorial/news/brtc-must-stop-wasting-public-money-4362671</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/brtc-must-stop-wasting-public-money-4362671</guid>
             <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Cutting Sundarbans' protection is unwise]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/cutting-sundarbans-protection-unwise-4362516</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/cutting-sundarbans-protection-unwise-4362516</guid>
-            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Bangladesh cannot achieve a just transition without green skills]]></title>
@@ -106,6 +105,30 @@
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/bangladesh-cannot-achieve-just-transition-without-green-skills-4362686</guid>
             <dc:creator><![CDATA[Enayet H Jakaria]]></dc:creator>
             <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Restoring local elections must go hand in hand with preventing violence]]></title>
+            <description><![CDATA[By Raian Nafiza]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/restoring-local-elections-must-go-hand-hand-preventing-violence-4363616</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/restoring-local-elections-must-go-hand-hand-preventing-violence-4363616</guid>
+            <dc:creator><![CDATA[Raian Nafiza]]></dc:creator>
+            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Higher health spending will be best served by greater investment in research]]></title>
+            <description><![CDATA[By Shaikh Masudul Alam]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/higher-health-spending-will-be-best-served-greater-investment-research-4363686</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/higher-health-spending-will-be-best-served-greater-investment-research-4363686</guid>
+            <dc:creator><![CDATA[Shaikh Masudul Alam]]></dc:creator>
+            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Leaving or staying? Give coastal families the means to choose]]></title>
+            <description><![CDATA[By Md. Nasif Ahsan  Sardar Al ImranMuhammad Sajjad Md. Nazmus Sadath]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/leaving-or-staying-give-coastal-families-the-means-choose-4363666</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/leaving-or-staying-give-coastal-families-the-means-choose-4363666</guid>
+            <dc:creator><![CDATA[Md. Nasif Ahsan  Sardar Al ImranMuhammad Sajjad Md. Nazmus Sadath]]></dc:creator>
+            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Beyond job creation, our creative economy must secure artistes’ livelihoods]]></title>
@@ -130,30 +153,6 @@
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/delayed-reforms-keep-bangladesh-trapped-slow-growth-4362676</guid>
             <dc:creator><![CDATA[Selim Raihan]]></dc:creator>
             <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[How gender shapes the networks we can build]]></title>
-            <description><![CDATA[By Tazkia Tahia]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/how-gender-shapes-the-networks-we-can-build-4362476</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/how-gender-shapes-the-networks-we-can-build-4362476</guid>
-            <dc:creator><![CDATA[Tazkia Tahia]]></dc:creator>
-            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The pitfalls of putting a bounty on sucker fish]]></title>
-            <description><![CDATA[By Shaik Sadi]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/the-pitfalls-putting-bounty-sucker-fish-4361876</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-pitfalls-putting-bounty-sucker-fish-4361876</guid>
-            <dc:creator><![CDATA[Shaik Sadi]]></dc:creator>
-            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Victory Day / The last day of war, the first day of a dream]]></title>
-            <description><![CDATA[By Mohiuddin Ahmad]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/the-last-day-war-the-first-day-dream-4361881</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-last-day-war-the-first-day-dream-4361881</guid>
-            <dc:creator><![CDATA[Mohiuddin Ahmad]]></dc:creator>
-            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
