@@ -4,17 +4,30 @@
         <description><![CDATA[Latest opinion pieces from The Daily Star]]></description>
         <link>https://www.thedailystar.net</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 21 Dec 2026 08:15:55 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 18:30:45 GMT</lastBuildDate>
         <atom:link href="https://www.thedailystar.net/opinion" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 21 Dec 2026 08:15:55 GMT</pubDate>
+        <pubDate>Mon, 21 Dec 2026 18:30:45 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
+            <title><![CDATA[Are banks ready to counter cyberattacks?]]></title>
+            <description><![CDATA[Recent threats call for coordinated action from the regulator, financial institutions.]]></description>
+            <link>https://www.thedailystar.net/opinion/editorial/news/are-banks-ready-counter-cyberattacks-4366231</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/are-banks-ready-counter-cyberattacks-4366231</guid>
+            <pubDate>Mon, 21 Dec 2026 18:30:45 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Why meditation deserves greater attention in Bangladesh]]></title>
+            <link>https://www.thedailystar.net/opinion/views/news/why-meditation-deserves-greater-attention-bangladesh-4366136</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/why-meditation-deserves-greater-attention-bangladesh-4366136</guid>
+            <pubDate>Mon, 21 Dec 2026 18:30:45 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Bangladesh’s next pharmaceutical revolution must be a scientific one]]></title>
-            <description><![CDATA[Bangladesh’s pharmaceutical industry has evolved from a heavily import-dependent sector into one that is nearly self-sufficient. It now meets approximately 98 percent of domestic demand for medicines and exports to around 150 countries.]]></description>
+            <description><![CDATA[By Nayeem Hossain]]></description>
             <link>https://www.thedailystar.net/opinion/views/news/bangladeshs-next-pharmaceutical-revolution-must-be-scientific-one-4365561</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/bangladeshs-next-pharmaceutical-revolution-must-be-scientific-one-4365561</guid>
             <dc:creator><![CDATA[Nayeem Hossain]]></dc:creator>
-            <pubDate>Mon, 21 Dec 2026 08:15:55 GMT</pubDate>
+            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Undermining judicial independence can never be acceptable]]></title>
@@ -22,7 +35,7 @@
             <link>https://www.thedailystar.net/opinion/views/news/undermining-judicial-independence-can-never-be-acceptable-4365576</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/undermining-judicial-independence-can-never-be-acceptable-4365576</guid>
             <dc:creator><![CDATA[M A MatinSharif Bhuiyan]]></dc:creator>
-            <pubDate>Mon, 21 Dec 2026 08:15:55 GMT</pubDate>
+            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[The state must ensure women vendors' safety on the streets]]></title>
@@ -30,13 +43,13 @@
             <link>https://www.thedailystar.net/opinion/views/news/the-state-must-ensure-women-vendors-safety-the-streets-4365571</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-state-must-ensure-women-vendors-safety-the-streets-4365571</guid>
             <dc:creator><![CDATA[Md Mozammel Haque]]></dc:creator>
-            <pubDate>Mon, 21 Dec 2026 08:15:55 GMT</pubDate>
+            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Our workforce must be future-ready]]></title>
             <link>https://www.thedailystar.net/opinion/editorial/news/our-workforce-must-be-future-ready-4365551</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/our-workforce-must-be-future-ready-4365551</guid>
-            <pubDate>Mon, 21 Dec 2026 08:15:55 GMT</pubDate>
+            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[What happens after research grants end in Bangladesh?]]></title>
@@ -44,28 +57,12 @@
             <link>https://www.thedailystar.net/opinion/views/news/what-happens-after-research-grants-end-bangladesh-4365581</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/what-happens-after-research-grants-end-bangladesh-4365581</guid>
             <dc:creator><![CDATA[Shaikh Afnan Birahim]]></dc:creator>
-            <pubDate>Mon, 21 Dec 2026 08:15:55 GMT</pubDate>
+            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[We want neither violence nor bullets]]></title>
             <link>https://www.thedailystar.net/opinion/editorial/news/we-want-neither-violence-nor-bullets-4365426</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/we-want-neither-violence-nor-bullets-4365426</guid>
-            <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[What do foreign investors need most from Bangladesh?]]></title>
-            <description><![CDATA[By Md. Khademul Islam ChoyonSajid Hossain]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/what-do-foreign-investors-need-most-bangladesh-4364936</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/what-do-foreign-investors-need-most-bangladesh-4364936</guid>
-            <dc:creator><![CDATA[Md. Khademul Islam ChoyonSajid Hossain]]></dc:creator>
-            <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Bangladesh’s green-certified factories are not as sustainable as they seem]]></title>
-            <description><![CDATA[By Polin Kumar Saha]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/bangladeshs-green-certified-factories-are-not-sustainable-they-seem-4364941</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/bangladeshs-green-certified-factories-are-not-sustainable-they-seem-4364941</guid>
-            <dc:creator><![CDATA[Polin Kumar Saha]]></dc:creator>
             <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -97,6 +94,22 @@
             <link>https://www.thedailystar.net/opinion/editorial/news/prison-overcrowding-has-become-human-rights-issue-4363606</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/prison-overcrowding-has-become-human-rights-issue-4363606</guid>
             <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Bangladesh’s green-certified factories are not as sustainable as they seem]]></title>
+            <description><![CDATA[By Polin Kumar Saha]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/bangladeshs-green-certified-factories-are-not-sustainable-they-seem-4364941</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/bangladeshs-green-certified-factories-are-not-sustainable-they-seem-4364941</guid>
+            <dc:creator><![CDATA[Polin Kumar Saha]]></dc:creator>
+            <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[A year of arson attack on The Daily Star, Prothom Alo / The state cannot escape responsibility for the attacks on media outlets]]></title>
+            <description><![CDATA[By Anu Muhammad]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/the-state-cannot-escape-responsibility-the-attacks-media-outlets-4364231</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-state-cannot-escape-responsibility-the-attacks-media-outlets-4364231</guid>
+            <dc:creator><![CDATA[Anu Muhammad]]></dc:creator>
+            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[We need to protect children growing up in prisons]]></title>
@@ -137,22 +150,6 @@
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/bangladesh-cannot-achieve-just-transition-without-green-skills-4362686</guid>
             <dc:creator><![CDATA[Enayet H Jakaria]]></dc:creator>
             <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Restoring local elections must go hand in hand with preventing violence]]></title>
-            <description><![CDATA[By Raian Nafiza]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/restoring-local-elections-must-go-hand-hand-preventing-violence-4363616</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/restoring-local-elections-must-go-hand-hand-preventing-violence-4363616</guid>
-            <dc:creator><![CDATA[Raian Nafiza]]></dc:creator>
-            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Higher health spending will be best served by greater investment in research]]></title>
-            <description><![CDATA[By Shaikh Masudul Alam]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/higher-health-spending-will-be-best-served-greater-investment-research-4363686</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/higher-health-spending-will-be-best-served-greater-investment-research-4363686</guid>
-            <dc:creator><![CDATA[Shaikh Masudul Alam]]></dc:creator>
-            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
