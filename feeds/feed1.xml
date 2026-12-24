@@ -4,219 +4,219 @@
         <description><![CDATA[The very best in news and research across the sciences.]]></description>
         <link>https://www.science.org</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 24 Dec 2026 16:58:21 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 21:50:57 GMT</lastBuildDate>
         <atom:link href="https://feeds.science.org/rss/science.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 24 Dec 2026 16:58:21 GMT</pubDate>
+        <pubDate>Thu, 24 Dec 2026 21:50:57 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
-            <title><![CDATA[Science’s 2026 Breakthrough of the Year: AI transforms math]]></title>
-            <description><![CDATA[Large language models dispatched some of the field’s grandest problems, leaving mathematicians amazed—and concerned]]></description>
-            <link>https://www.science.org/content/article/breakthrough-2026</link>
-            <guid isPermaLink="true">https://www.science.org/content/article/breakthrough-2026</guid>
-            <pubDate>Thu, 17 Dec 2026 18:00:00 GMT</pubDate>
+            <title><![CDATA[Electric-field homogenized self-assembled molecules for efficient, durable perovskite modules | Science]]></title>
+            <description><![CDATA[The inhomogeneous adsorption and uneven coverage of self-assembled molecules (SAMs) remain a critical challenge in the scalable fabrication of perovskite solar devices. We report a physical strategy for SAM homogenization by applying an electric field ...]]></description>
+            <link>https://www.science.org/doi/10.1126/science.aei7982</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aei7982</guid>
+            <pubDate>Thu, 24 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Polyamine dysregulation causes resistance to sodium channel–targeting antiseizure medications | Science]]></title>
-            <description><![CDATA[Epilepsy affects >65 million people worldwide, and seizures remain uncontrolled by medication in about 30% of patients. In this study, we identified altered polyamine metabolism as a mechanism underlying resistance to widely used antiseizure drugs ...]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aef6278</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aef6278</guid>
-            <pubDate>Thu, 17 Dec 2026 14:01:00 GMT</pubDate>
+            <title><![CDATA[Methylome-derived m6-dAMP triggers nucleotide-depleting PUA-Cal+HAD filaments for phage defense | Science]]></title>
+            <description><![CDATA[How bacterial antiphage systems convert small-molecule danger signals into effector responses remains poorly understood. We show that N6-methyl-deoxyadenosine monophosphate (m6-dAMP), released during phage-induced degradation of Dam-methylated host DNA, ...]]></description>
+            <link>https://www.science.org/doi/10.1126/science.aeg3532</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aeg3532</guid>
+            <pubDate>Thu, 24 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[mRNAs undergo 5′ nucleotide additions in response to UTP fluctuations | Science]]></title>
-            <description><![CDATA[Messenger RNA (mRNA) sequences generally match the genomic sequence, except for RNA editing or 3′ end polyadenylation. Here, we describe a form of mRNA processing that adds uridine or adenosine nucleotides to the 5′ end of mRNAs during transcription ...]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aef0738</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aef0738</guid>
-            <pubDate>Thu, 17 Dec 2026 14:01:00 GMT</pubDate>
+            <title><![CDATA[Programmed mineralization of metal oxides by de novo–designed protein templates | Science]]></title>
+            <description><![CDATA[We describe a coupled de novo design and screening approach to identify protein interfaces, which guide the mineralization of specific metal oxides, including technologically relevant materials that are not found in biological systems. We identified two ...]]></description>
+            <link>https://www.science.org/doi/10.1126/science.aef4193</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aef4193</guid>
+            <pubDate>Thu, 24 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Tyrosine halogenation converts α-defensins into potent immunomodulators | Science]]></title>
-            <description><![CDATA[Neutrophils are immune cells that eliminate microbes using a powerful arsenal of reactive oxygen species, hypohalous acids, proteases, and antimicrobial peptides, yet how these cytotoxic effectors act in concert remains poorly understood. Here, we ...]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aee6948</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aee6948</guid>
-            <pubDate>Thu, 17 Dec 2026 14:01:00 GMT</pubDate>
+            <title><![CDATA[Templating and confining calcium phosphate mineralization within designed protein assemblies | Science]]></title>
+            <description><![CDATA[Bone formation involves the deposition of ordered hydroxyapatite (HAp) on collagen fibrils, but the underlying molecular mechanisms remain largely unresolved, limiting the design of protein-apatite hybrid materials. In this study, we show that de novo ...]]></description>
+            <link>https://www.science.org/doi/10.1126/science.aef2946</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aef2946</guid>
+            <pubDate>Thu, 24 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Extracellular matrix regulates lineage plasticity in prostate cancer through YAP/TEAD | Science]]></title>
-            <description><![CDATA[Treatment-related neuroendocrine prostate cancer (NEPC) is an increasingly frequent mechanism of resistance to androgen receptor (AR) pathway inhibition in prostate adenocarcinoma (PRAD). We identify extracellular matrix–integrin–YAP1/TEAD signaling as a ...]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aee0783</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aee0783</guid>
-            <pubDate>Thu, 17 Dec 2026 14:01:00 GMT</pubDate>
+            <title><![CDATA[High-resolution nerve bioelectronics for monitoring and control of pelvic organ function | Science]]></title>
+            <description><![CDATA[Pelvic organ dysfunction is a major driver of disability after spinal cord injury (SCI). Loss of supraspinal communication prevents voluntary urination and defecation. Limited therapeutic options currently leave many patients dependent on lifelong ...]]></description>
+            <link>https://www.science.org/doi/10.1126/science.aee0655</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aee0655</guid>
+            <pubDate>Thu, 24 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Eating battery noodles for in-body power | Science]]></title>
-            <description><![CDATA[Advancement of in-body biomedical devices toward sustainable operation and miniaturization has been hindered by bulky preintegrated batteries, necessitating invasive implantation and replacement with life-threatening complication risks. In this study, we ...]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aec8672</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aec8672</guid>
-            <pubDate>Thu, 17 Dec 2026 14:01:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Repeated evolution of sociality is associated with reduced mutation rates in spiders | Science]]></title>
-            <description><![CDATA[Mutation rates shape the pace of molecular evolution, but what drives their evolution remains unclear. We investigated this question in the spider genus Stegodyphus, in which sociality evolved independently three times within the past million years and ...]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aeb4028</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aeb4028</guid>
-            <pubDate>Thu, 17 Dec 2026 14:01:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Editor’s Note for the Report “Human De-Etiolated-1 Regulates c-Jun by Assembling a CUL4A Ubiquitin Ligase” | Science]]></title>
-            <description><![CDATA[On 27 February 2004, Science published the Report “Human De-Etiolated-1 Regulates c-Jun by Assembling a CUL4A Ubiquitin Ligase” by I. E. Wertz et al. (1). In 2026, comments on PubPeer (2) identified an anomaly in Fig. 2B. The authors provided Science with original images that confirmed that this anomaly was the result of a splice between lanes B and C. The authors also acknowledged that in fig. S11 the β-tubulin loading controls for DDB1 and CUL4A were duplicated. A similar figure in Wertz’s PhD thesis (3) that was based on the same data as fig. S11 does not show a duplication, which strongly suggests that the error was introduced during figure assembly. Science is posting this Editor’s Note to alert readers to these issues. We are not taking further action because the main conclusions of the paper remain supported.]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aeo8920</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aeo8920</guid>
-            <pubDate>Thu, 17 Dec 2026 14:01:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[AI chatbots are surprisingly good at fighting misinformation. Will it last? | Science]]></title>
-            <description><![CDATA[In May 2026, the ChatGPT app reached 1 billion monthly users, making it the fastest growing app in history. In the same month, Google’s AI Overviews feature surpassed 2.5 billion monthly users. Given their exploding popularity, large language models (LLMs) might soon become the single biggest channel through which humans access and interpret information. This raises a critical question: How reliable is that information?]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aen8496</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aen8496</guid>
-            <pubDate>Thu, 17 Dec 2026 14:01:00 GMT</pubDate>
+            <title><![CDATA[The skills that must not be lost | Science]]></title>
+            <description><![CDATA[The use of artificial intelligence (AI) in medicine has been widely perceived as a way to improve patient outcomes, increase efficiency, and lower costs for health systems under resource constraints. However, evidence to date has not matched these expectations.]]></description>
+            <link>https://www.science.org/doi/10.1126/science.aeo0635</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aeo0635</guid>
+            <pubDate>Thu, 24 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[In Other Journals | Science]]></title>
             <description><![CDATA[Editors’ selections from the current scientific literature]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aep0513</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aep0513</guid>
-            <pubDate>Thu, 17 Dec 2026 14:01:00 GMT</pubDate>
+            <link>https://www.science.org/doi/10.1126/science.aep1974</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aep1974</guid>
+            <pubDate>Thu, 24 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[In Science Journals | Science]]></title>
             <description><![CDATA[Highlights from the Science family of journals]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aep0512</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aep0512</guid>
-            <pubDate>Thu, 17 Dec 2026 14:01:00 GMT</pubDate>
+            <link>https://www.science.org/doi/10.1126/science.aep1973</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aep1973</guid>
+            <pubDate>Thu, 24 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Integrate water safety into fire response | Science]]></title>
-            <description><![CDATA[During the January 2025 Palisades Fire in Southern California, water use by firefighters, combined with leaks from damaged buildings, exceeded the water flow that local pipes and pumps could deliver (1). More than 6800 structures were damaged or destroyed, and water leaking from the system caused some pipes to become chemically contaminated and unsafe, posing threats to drinking water that outlasted the fire itself (2). In September 2026, California enacted Senate Bill 1153, which requires water suppliers to add wildfire-specific procedures to their disaster preparedness plans beginning in 2028 (3). However, the Bill does require utility companies to use existing guidance to test water and determine when it is safe to drink again after a wildfire (4).]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aen1621</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aen1621</guid>
-            <pubDate>Thu, 17 Dec 2026 14:01:00 GMT</pubDate>
+            <title><![CDATA[The vigilant ribosome: A molecular rheostat for cell fate decisions | Science]]></title>
+            <description><![CDATA[Ribosomes are viewed as macromolecular machines that translate genetic information into proteins, whereas genotoxic stress responses are ascribed to DNA damage response (DDR) pathways. Both views are incomplete. Genetic and environmental insults ...]]></description>
+            <link>https://www.science.org/doi/10.1126/science.aej0882</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aej0882</guid>
+            <pubDate>Thu, 24 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Cutting curators undermines herbaria | Science]]></title>
-            <description><![CDATA[In his ScienceInsider piece, “Massive herbarium merger rescues century-old plant collection” (4 September 2026, https://scim.ag/herbarium_merger), E. Stokstad reports that the University of North Carolina at Chapel Hill will absorb Duke University’s century-old herbarium. The rescue masks a troubling pattern: Institutions are shedding the people who make such collections useful.]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aem9341</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aem9341</guid>
-            <pubDate>Thu, 17 Dec 2026 14:01:00 GMT</pubDate>
+            <title><![CDATA[A restorative walk through nature | Science]]></title>
+            <description><![CDATA[HomeScienceVol. 394, No. 6831A restorative walk through natureBack To Vol. 394, No. 6831 Full accessLetterOutside the Tower Share on A restorative walk through natureZishan Ahmad WaniAuthors Info & AffiliationsScience24 Dec 2026Vol 394, Issue 6831p. 1416DOI: 10.1126/science.aen4668 PREVIOUS ARTICLEClimate change imperils noncharismatic speciesPreviousNEXT ARTICLEThe vigilant ribosome: A molecular…]]></description>
+            <link>https://www.science.org/doi/10.1126/science.aen4668</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aen4668</guid>
+            <pubDate>Thu, 24 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Include sleep in global change assessments | Science]]></title>
-            <description><![CDATA[HomeScienceVol. 394, No. 6830Include sleep in global change assessmentsBack To Vol. 394, No. 6830 Full accessLetter Share on Include sleep in global change assessmentsNitya Prakash MohantyAuthors Info & AffiliationsScience17 Dec 2026Vol 394, Issue 6830pp. 1313-1314DOI: 10.1126/science.ael7441 PREVIOUS ARTICLEEditor’s Note for the Report “Human De-Etiolated-1 Regulates c-Jun by Assembling a CUL4A …]]></description>
-            <link>https://www.science.org/doi/10.1126/science.ael7441</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.ael7441</guid>
-            <pubDate>Thu, 17 Dec 2026 14:01:00 GMT</pubDate>
+            <title><![CDATA[Climate change imperils noncharismatic species | Science]]></title>
+            <description><![CDATA[Global climate change profoundly alters global biomes through rising temperatures, shifting phenological rhythms, and frequent extreme weather events, posing pervasive threats to all taxonomic groups (1). However, existing global conservation practices, academic research, public funding, and media exposure overwhelmingly favor charismatic species, including large mammals, ornamental birds, and iconic aquatic vertebrates (2). Diverse noncharismatic organisms such as soil invertebrates, microbes, fungi, and small cryptic species are chronically neglected. Under intensified climate stress, the population decline and habitat degradation of noncharismatic species warrant increased conservation attention.]]></description>
+            <link>https://www.science.org/doi/10.1126/science.aen2439</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aen2439</guid>
+            <pubDate>Thu, 24 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Rise of the AI zombies | Science]]></title>
-            <description><![CDATA[Artificial intelligence agents may be smart, but that does not mean they are conscious]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aem6133</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aem6133</guid>
-            <pubDate>Thu, 17 Dec 2026 14:01:00 GMT</pubDate>
+            <title><![CDATA[Emerging pollutant risks in urban floods | Science]]></title>
+            <description><![CDATA[HomeScienceVol. 394, No. 6831Emerging pollutant risks in urban floodsBack To Vol. 394, No. 6831 Full accessLetter Share on Emerging pollutant risks in urban floodsLicheng Peng, Yanping Fan, [...] , Hanxu Bu, and Yifei Sun+1 authors fewerAuthors Info & AffiliationsScience24 Dec 2026Vol 394, Issue 6831p. 1415DOI: 10.1126/science.aen4515 PREVIOUS ARTICLEThe rise of Latin American development theoryP…]]></description>
+            <link>https://www.science.org/doi/10.1126/science.aen4515</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aen4515</guid>
+            <pubDate>Thu, 24 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Protecting patient privacy in clinical foundation models | Science]]></title>
-            <description><![CDATA[Technical and legal strategies can help mitigate unintended leakage of personal data]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aeh8575</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aeh8575</guid>
-            <pubDate>Thu, 17 Dec 2026 14:01:00 GMT</pubDate>
+            <title><![CDATA[The rise of Latin American development theory | Science]]></title>
+            <description><![CDATA[A historian offers a vivid account of the region’s Cold War social science scene]]></description>
+            <link>https://www.science.org/doi/10.1126/science.ael5829</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.ael5829</guid>
+            <pubDate>Thu, 24 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Holding the shape-shifter | Science]]></title>
-            <description><![CDATA[Restoring cell identity may avoid drug resistance in aggressive prostate cancers]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aen4659</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aen4659</guid>
-            <pubDate>Thu, 17 Dec 2026 14:01:00 GMT</pubDate>
+            <title><![CDATA[A bestiary of our new familiars | Science]]></title>
+            <description><![CDATA[AI agents navigate the human world with affection, malice, and bewilderment in a new short story collection]]></description>
+            <link>https://www.science.org/doi/10.1126/science.aek9760</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aek9760</guid>
+            <pubDate>Thu, 24 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[A division of labor in immune tolerance to food | Science]]></title>
-            <description><![CDATA[Distinct antigen-presenting cells cooperate to establish oral tolerance and prevent food allergy]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aej6174</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aej6174</guid>
-            <pubDate>Thu, 17 Dec 2026 14:01:00 GMT</pubDate>
+            <title><![CDATA[Governance constructs for space diplomacy | Science]]></title>
+            <description><![CDATA[Beyond the long-standing UN-centered fora, many others are emerging that may prove consequential]]></description>
+            <link>https://www.science.org/doi/10.1126/science.aei8981</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aei8981</guid>
+            <pubDate>Thu, 24 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Unlocking drug resistance in epilepsy | Science]]></title>
-            <description><![CDATA[Altered polyamine metabolism reduces the effectiveness of common antiseizure medicines]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aen8009</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aen8009</guid>
-            <pubDate>Thu, 17 Dec 2026 14:01:00 GMT</pubDate>
+            <title><![CDATA[Why some infections spark outbreaks | Science]]></title>
+            <description><![CDATA[Isolated cases and transmission chains can help to explain why a pathogen spreads widely in some communities]]></description>
+            <link>https://www.science.org/doi/10.1126/science.aen7008</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aen7008</guid>
+            <pubDate>Thu, 24 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Edible batteries replenish an implant | Science]]></title>
-            <description><![CDATA[Ingestible battery modules assemble inside a body to renew the power supply of resident bioelectronics]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aen4267</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aen4267</guid>
-            <pubDate>Thu, 17 Dec 2026 14:01:00 GMT</pubDate>
+            <title><![CDATA[Engineered proteins grow minerals | Science]]></title>
+            <description><![CDATA[Proteins assemble mineral nanocrystals into hierarchical structures through designed interfaces]]></description>
+            <link>https://www.science.org/doi/10.1126/science.aen8485</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aen8485</guid>
+            <pubDate>Thu, 24 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[2026 Breakdowns of the year | Science]]></title>
-            <description><![CDATA[HomeScienceVol. 394, No. 68302026 Breakdowns of the yearBack To Vol. 394, No. 6830 Full accessFeature2026 Breakthrough of the Year/2026 Breakdowns of the Year Share on 2026 Breakdowns of the yearKai Kupferschmidt, Jeffrey Mervis, and Brendan BorrellAuthors Info & AffiliationsScience17 Dec 2026Vol 394, Issue 6830pp. 1298-1299DOI: 10.1126/science.aep0961 PREVIOUS ARTICLE2026 Runners-upPreviousNEXT …]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aep0961</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aep0961</guid>
-            <pubDate>Thu, 17 Dec 2026 14:01:00 GMT</pubDate>
+            <title><![CDATA[Implantable bioelectronic medicine for spinal cord injury | Science]]></title>
+            <description><![CDATA[A device that monitors and modulates pelvic function in mobile rodents is a step toward restorative neuroprosthetics]]></description>
+            <link>https://www.science.org/doi/10.1126/science.aen8494</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aen8494</guid>
+            <pubDate>Thu, 24 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[2026 Runners-up | Science]]></title>
-            <description><![CDATA[HomeScienceVol. 394, No. 68302026 Runners-upBack To Vol. 394, No. 6830 Full accessFeature2026 Breakthrough of the Year/2026 Runners-Up Share on 2026 Runners-upJocelyn Kaiser, Jennie Erin Smith, [...] , Adrian Cho, Jon Cohen, [...] , Paul Voosen, Daniel Clery, and Ann Gibbons+4 authors +2 authors fewerAuthors Info & AffiliationsScience17 Dec 2026Vol 394, Issue 6830pp. 1292-1297DOI: 10.1126/science…]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aep0960</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aep0960</guid>
-            <pubDate>Thu, 17 Dec 2026 14:01:00 GMT</pubDate>
+            <title><![CDATA[Chetverikov’s century of genetics | Science]]></title>
+            <description><![CDATA[One hundred years of progress followed a classic paper in evolutionary genetics]]></description>
+            <link>https://www.science.org/doi/10.1126/science.aem8745</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aem8745</guid>
+            <pubDate>Thu, 24 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Science is more than the answer | Science]]></title>
-            <description><![CDATA[“I checked it very thoroughly and that quite definitely is the answer.” So says the computer Deep Thought to the character Loonquawl in Douglas Adams’s 1979 novel, The Hitchhiker’s Guide to the Galaxy. After 7.5 million years of calculating, the computer ...]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aeo8932</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aeo8932</guid>
-            <pubDate>Thu, 17 Dec 2026 14:01:00 GMT</pubDate>
+            <title><![CDATA[More AI requires more mathematicians | Science]]></title>
+            <description><![CDATA[A sense of crisis in mathematics has been growing as long-standing research challenges are seemingly conquered by artificial intelligence (AI). Just last month, a mathematician at the AI company Anthropic announced a proof of the Riemann hypothesis, ...]]></description>
+            <link>https://www.science.org/doi/10.1126/science.aen5026</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aen5026</guid>
+            <pubDate>Thu, 24 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Ancient Peruvians built big to withstand—and benefit from—El Niño]]></title>
-            <description><![CDATA[Dams, canals, and more helped ancient people survive and thrive amid extreme weather]]></description>
-            <link>https://www.science.org/content/article/ancient-peruvians-built-big-withstand-and-benefit-el-niño</link>
-            <guid isPermaLink="true">https://www.science.org/content/article/ancient-peruvians-built-big-withstand-and-benefit-el-niño</guid>
-            <pubDate>Wed, 16 Dec 2026 18:45:00 GMT</pubDate>
+            <title><![CDATA[A mischievous mathematician creates physical objects that defy intuition]]></title>
+            <description><![CDATA[In coaxing symmetric shapes to behave bizarrely, Gábor Domokos hopes to show math’s beauty in the age of AI]]></description>
+            <link>https://www.science.org/content/article/mischievous-mathematician-creates-physical-objects-defy-intuition</link>
+            <guid isPermaLink="true">https://www.science.org/content/article/mischievous-mathematician-creates-physical-objects-defy-intuition</guid>
+            <pubDate>Fri, 18 Dec 2026 20:30:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[OpenAI Foundation emerges as a major funder of biomedical research]]></title>
-            <description><![CDATA[With an estimated $160 billion in assets, the new philanthropy announces $200 million in grants for TB and newborn mortality]]></description>
-            <link>https://www.science.org/content/article/openai-foundation-emerges-major-funder-biomedical-research</link>
-            <guid isPermaLink="true">https://www.science.org/content/article/openai-foundation-emerges-major-funder-biomedical-research</guid>
-            <pubDate>Wed, 16 Dec 2026 14:00:00 GMT</pubDate>
+            <title><![CDATA[‘Giant experiment’ will give endangered fish new migration route through massive sea wall]]></title>
+            <description><![CDATA[Winding artificial river will allow fish to pass through a century-old dike on the Dutch Wadden Sea coast]]></description>
+            <link>https://www.science.org/content/article/giant-experiment-will-give-endangered-fish-new-migration-route-through-massive-sea-wall</link>
+            <guid isPermaLink="true">https://www.science.org/content/article/giant-experiment-will-give-endangered-fish-new-migration-route-through-massive-sea-wall</guid>
+            <pubDate>Fri, 18 Dec 2026 20:30:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[In China, a neuroscientist is on a quest to spot dyslexia early]]></title>
-            <description><![CDATA[Li Hai Tan studies how the reading disorder manifests differently in Chinese—and how to help affected kids]]></description>
-            <link>https://www.science.org/content/article/china-neuroscientist-quest-spot-dyslexia-early</link>
-            <guid isPermaLink="true">https://www.science.org/content/article/china-neuroscientist-quest-spot-dyslexia-early</guid>
-            <pubDate>Tue, 15 Dec 2026 21:30:00 GMT</pubDate>
+            <title><![CDATA[PET scans can detect ‘zombie’ cells linked to aging and cancer]]></title>
+            <description><![CDATA[For the first time, researchers use imaging technology to visualize senescent cells in humans]]></description>
+            <link>https://www.science.org/content/article/pet-scans-can-detect-zombie-cells-linked-aging-and-cancer</link>
+            <guid isPermaLink="true">https://www.science.org/content/article/pet-scans-can-detect-zombie-cells-linked-aging-and-cancer</guid>
+            <pubDate>Fri, 18 Dec 2026 18:35:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Evidence that we age in ‘bursts’ may be a statistical illusion]]></title>
-            <description><![CDATA[Critics are poking holes in high-profile claims based on age-related changes in blood]]></description>
-            <link>https://www.science.org/content/article/evidence-we-age-bursts-may-be-statistical-illusion</link>
-            <guid isPermaLink="true">https://www.science.org/content/article/evidence-we-age-bursts-may-be-statistical-illusion</guid>
-            <pubDate>Tue, 15 Dec 2026 21:15:00 GMT</pubDate>
+            <title><![CDATA[New brain-stimulation approach could create richer visual experiences for blind people]]></title>
+            <description><![CDATA[Experiments that produce hallucinations in monkeys pave the way for first human tests]]></description>
+            <link>https://www.science.org/content/article/new-brain-stimulation-approach-could-create-richer-visual-experiences-blind-people</link>
+            <guid isPermaLink="true">https://www.science.org/content/article/new-brain-stimulation-approach-could-create-richer-visual-experiences-blind-people</guid>
+            <pubDate>Thu, 17 Dec 2026 21:55:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[AI sniffs out hundreds of papers with ‘data’ cooked up by random number generators]]></title>
-            <description><![CDATA[Trawl through millions of papers captures high-profile journals and authors—including a Nobelist]]></description>
-            <link>https://www.science.org/content/article/ai-sniffs-out-hundreds-papers-data-cooked-random-number-generators</link>
-            <guid isPermaLink="true">https://www.science.org/content/article/ai-sniffs-out-hundreds-papers-data-cooked-random-number-generators</guid>
-            <pubDate>Tue, 15 Dec 2026 16:05:00 GMT</pubDate>
+            <title><![CDATA[Meet the scientists checking the health claims for RFK’s favorite peptides]]></title>
+            <description><![CDATA[Researchers have faced funding challenges, skepticism from colleagues, and questionable peptide suppliers—“I’ve got a guy”]]></description>
+            <link>https://www.science.org/content/article/meet-scientists-checking-health-claims-rfk-s-favorite-peptides</link>
+            <guid isPermaLink="true">https://www.science.org/content/article/meet-scientists-checking-health-claims-rfk-s-favorite-peptides</guid>
+            <pubDate>Thu, 17 Dec 2026 21:05:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Southern Ocean nears ominous shell-dissolving threshold]]></title>
-            <description><![CDATA[Robotic floats show Antarctic waters are a few years away from an acidification tipping point]]></description>
-            <link>https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold</link>
-            <guid isPermaLink="true">https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold</guid>
-            <pubDate>Fri, 11 Dec 2026 20:18:00 GMT</pubDate>
+            <title><![CDATA[U.S. company moves to fix sickle cell disease mutations directly in patients]]></title>
+            <description><![CDATA[Tessera’s proposed clinical trial would test in vivo gene-editing method that could make cures for blood disorder cheaper and easier]]></description>
+            <link>https://www.science.org/content/article/u-s-company-moves-fix-sickle-cell-disease-mutations-directly-patients</link>
+            <guid isPermaLink="true">https://www.science.org/content/article/u-s-company-moves-fix-sickle-cell-disease-mutations-directly-patients</guid>
+            <pubDate>Thu, 17 Dec 2026 18:25:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[New far-right state government could shake up German research]]></title>
-            <description><![CDATA[AfD promises to reform universities in Saxony-Anhalt and remove “ideology” from research, but its victory may have limited national impact for now]]></description>
-            <link>https://www.science.org/content/article/new-far-right-state-government-could-shake-german-research</link>
-            <guid isPermaLink="true">https://www.science.org/content/article/new-far-right-state-government-could-shake-german-research</guid>
-            <pubDate>Wed, 09 Dec 2026 15:40:00 GMT</pubDate>
+            <title><![CDATA[Human pathogen takes ‘violent’ approach to invading our cellular command centers]]></title>
+            <description><![CDATA[Bacterium physically forces its way into the nucleus, offering insights into peculiar microbial lifestyle]]></description>
+            <link>https://www.science.org/content/article/human-pathogen-takes-violent-approach-invading-our-cellular-command-centers</link>
+            <guid isPermaLink="true">https://www.science.org/content/article/human-pathogen-takes-violent-approach-invading-our-cellular-command-centers</guid>
+            <pubDate>Wed, 16 Dec 2026 21:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[After AI backlash, a U.K. funder returned to human reviewers—and got very different results]]></title>
+            <description><![CDATA[Bulk of projects now recommended for funding had been discarded by “AI triage,” though organization defends its methods]]></description>
+            <link>https://www.science.org/content/article/after-ai-backlash-u-k-funder-returned-human-reviewers-and-got-very-different-results</link>
+            <guid isPermaLink="true">https://www.science.org/content/article/after-ai-backlash-u-k-funder-returned-human-reviewers-and-got-very-different-results</guid>
+            <pubDate>Tue, 15 Dec 2026 18:25:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Zero-shot de novo design of a metalloenzyme | Science]]></title>
+            <description><![CDATA[De novo design of enzymes is a frontier challenge that requires consideration of catalytic mechanism and optimization across biochemical and biophysical criteria. Here, we present dEVA (design by evolutionary algorithm), a multiobjective protein design ...]]></description>
+            <link>https://www.science.org/doi/10.1126/science.aej3009</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aej3009</guid>
+            <pubDate>Thu, 19 Nov 2026 14:01:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Long-term local circulation of an Andes virus lineage in northern Patagonia is linked to the M/V Hondius outbreak | Science]]></title>
+            <description><![CDATA[In 2026, a hantavirus pulmonary syndrome (HPS) outbreak caused by Andes virus (ANDV) occurred on a cruise ship. Analyses revealed an unexpected relationship to an outbreak in Argentina in 2018. Retrospective investigation clarified that the 2018 outbreak ...]]></description>
+            <link>https://www.science.org/doi/10.1126/science.aej1679</link>
+            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aej1679</guid>
+            <pubDate>Thu, 12 Nov 2026 14:01:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
