@@ -4,22 +4,60 @@
         <description><![CDATA[Latest opinion pieces from The Daily Star]]></description>
         <link>https://www.thedailystar.net</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 25 Dec 2026 02:02:52 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 09:45:49 GMT</lastBuildDate>
         <atom:link href="https://www.thedailystar.net/opinion" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 25 Dec 2026 02:02:52 GMT</pubDate>
+        <pubDate>Fri, 25 Dec 2026 09:45:49 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
-            <title><![CDATA[Food adulteration is a crisis of accountability]]></title>
-            <description><![CDATA[Between February and October this year, the Bangladesh Food Safety Authority (BFSA) tested 25,521 food samples and found irregularities in 6,928 of them. That is more than one in every four. Thirty-seven products were withdrawn from the market, including edible oil, bread, cakes, powdered milk, and baby food. What that tells us is that while Bangladesh does not lack food safety rules, it lacks a market where they are implemented successfully.]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/food-adulteration-crisis-accountability-4368646</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/food-adulteration-crisis-accountability-4368646</guid>
-            <dc:creator><![CDATA[Mahmodul Hasan Shesheir Rasel Hussain]]></dc:creator>
-            <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[To fight off the hackers, our banks need more than an off switch]]></title>
+            <description><![CDATA[For years, a sophisticated cyberattack needed time, money and rare skill. AI is making all three cheaper.]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/fight-the-hackers-our-banks-need-more-switch-4368916</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/fight-the-hackers-our-banks-need-more-switch-4368916</guid>
+            <dc:creator><![CDATA[Zarif Faiaz]]></dc:creator>
+            <pubDate>Fri, 25 Dec 2026 09:45:49 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What is missing from Bangladesh’s Rohingya diplomacy?]]></title>
+            <description><![CDATA[By Mir Ahmad Bin Quasem]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/what-missing-bangladeshs-rohingya-diplomacy-4368921</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/what-missing-bangladeshs-rohingya-diplomacy-4368921</guid>
+            <dc:creator><![CDATA[Mir Ahmad Bin Quasem]]></dc:creator>
+            <pubDate>Fri, 25 Dec 2026 09:45:49 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Bangladesh needs to make its regulations on sugary drinks work]]></title>
+            <description><![CDATA[By SM AbdullahRumana Huque]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/bangladesh-needs-make-its-regulations-sugary-drinks-work-4368926</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/bangladesh-needs-make-its-regulations-sugary-drinks-work-4368926</guid>
+            <dc:creator><![CDATA[SM AbdullahRumana Huque]]></dc:creator>
+            <pubDate>Fri, 25 Dec 2026 09:45:49 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Alleged rape attempt by police shocking]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/alleged-rape-attempt-police-shocking-4368911</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/alleged-rape-attempt-police-shocking-4368911</guid>
+            <pubDate>Fri, 25 Dec 2026 09:45:49 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[We cannot fight poverty with outdated data]]></title>
+            <description><![CDATA[By Rizwana Tabassum]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/we-cannot-fight-poverty-outdated-data-4368931</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/we-cannot-fight-poverty-outdated-data-4368931</guid>
+            <dc:creator><![CDATA[Rizwana Tabassum]]></dc:creator>
+            <pubDate>Fri, 25 Dec 2026 09:45:49 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Why should ordinary people suffer due to AL men's vandalism?]]></title>
             <link>https://www.thedailystar.net/opinion/editorial/news/why-should-ordinary-people-suffer-due-al-mens-vandalism-4368766</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/why-should-ordinary-people-suffer-due-al-mens-vandalism-4368766</guid>
+            <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Food adulteration is a crisis of accountability]]></title>
+            <description><![CDATA[By Mahmodul Hasan Shesheir Rasel Hussain]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/food-adulteration-crisis-accountability-4368646</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/food-adulteration-crisis-accountability-4368646</guid>
+            <dc:creator><![CDATA[Mahmodul Hasan Shesheir Rasel Hussain]]></dc:creator>
             <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -29,41 +67,9 @@
             <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[A smart power grid can unlock Bangladesh's energy potential]]></title>
-            <description><![CDATA[By Shahriar Ahmed Chowdhury]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/smart-power-grid-can-unlock-bangladeshs-energy-potential-4368051</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/smart-power-grid-can-unlock-bangladeshs-energy-potential-4368051</guid>
-            <dc:creator><![CDATA[Shahriar Ahmed Chowdhury]]></dc:creator>
-            <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Party vigilantism must not be tolerated]]></title>
             <link>https://www.thedailystar.net/opinion/editorial/news/party-vigilantism-must-not-be-tolerated-4367911</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/party-vigilantism-must-not-be-tolerated-4367911</guid>
-            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[How Eisenkot is Netanyahu 2.0]]></title>
-            <description><![CDATA[By Jamal Kanj]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/how-eisenkot-netanyahu-20-4367796</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/how-eisenkot-netanyahu-20-4367796</guid>
-            <dc:creator><![CDATA[Jamal Kanj]]></dc:creator>
-            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Is the market ready to make room for women with skills?]]></title>
-            <description><![CDATA[By Nuzaira Binte NeazSheikh Touhidul Haque Md. Anik Islam]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/the-market-ready-make-room-women-skills-4368076</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-market-ready-make-room-women-skills-4368076</guid>
-            <dc:creator><![CDATA[Nuzaira Binte NeazSheikh Touhidul Haque Md. Anik Islam]]></dc:creator>
-            <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Is the government backtracking on judicial independence?]]></title>
-            <description><![CDATA[By Khan Khalid Adnan]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/the-government-backtracking-judicial-independence-4367306</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-government-backtracking-judicial-independence-4367306</guid>
-            <dc:creator><![CDATA[Khan Khalid Adnan]]></dc:creator>
             <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -91,10 +97,36 @@
             <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Our workforce must be future-ready]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/our-workforce-must-be-future-ready-4365551</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/our-workforce-must-be-future-ready-4365551</guid>
-            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[How Eisenkot is Netanyahu 2.0]]></title>
+            <description><![CDATA[By Jamal Kanj]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/how-eisenkot-netanyahu-20-4367796</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/how-eisenkot-netanyahu-20-4367796</guid>
+            <dc:creator><![CDATA[Jamal Kanj]]></dc:creator>
+            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Is the government backtracking on judicial independence?]]></title>
+            <description><![CDATA[By Khan Khalid Adnan]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/the-government-backtracking-judicial-independence-4367306</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-government-backtracking-judicial-independence-4367306</guid>
+            <dc:creator><![CDATA[Khan Khalid Adnan]]></dc:creator>
+            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Is the market ready to make room for women with skills?]]></title>
+            <description><![CDATA[By Nuzaira Binte NeazSheikh Touhidul Haque Md. Anik Islam]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/the-market-ready-make-room-women-skills-4368076</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-market-ready-make-room-women-skills-4368076</guid>
+            <dc:creator><![CDATA[Nuzaira Binte NeazSheikh Touhidul Haque Md. Anik Islam]]></dc:creator>
+            <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Upcoming UP polls will test BNP's commitment to democracy]]></title>
+            <description><![CDATA[By Saiful Islam]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/upcoming-polls-will-test-bnps-commitment-democracy-4367316</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/upcoming-polls-will-test-bnps-commitment-democracy-4367316</guid>
+            <dc:creator><![CDATA[Saiful Islam]]></dc:creator>
+            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Customers shouldn't have to pay for banks' failure to protect themselves]]></title>
@@ -119,38 +151,6 @@
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/how-technology-can-bring-students-back-the-classroom-4367596</guid>
             <dc:creator><![CDATA[Md. Mizanoor Rahman]]></dc:creator>
             <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Local elections must lead to genuine autonomy]]></title>
-            <description><![CDATA[By Badiul Alam Majumdar]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/local-elections-must-lead-genuine-autonomy-4366536</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/local-elections-must-lead-genuine-autonomy-4366536</guid>
-            <dc:creator><![CDATA[Badiul Alam Majumdar]]></dc:creator>
-            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The sediment crisis that threatens Bangladesh's delta]]></title>
-            <description><![CDATA[By Ahad Chowdhury]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/the-sediment-crisis-threatens-bangladeshs-delta-4366541</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-sediment-crisis-threatens-bangladeshs-delta-4366541</guid>
-            <dc:creator><![CDATA[Ahad Chowdhury]]></dc:creator>
-            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[For inclusive development in Bangladesh, bank credits must flow beyond big cities]]></title>
-            <description><![CDATA[By Fahmida Khatun]]></description>
-            <link>https://www.thedailystar.net/opinion/views/macro-mirror/news/inclusive-development-bangladesh-bank-credits-must-flow-beyond-big-cities-4366546</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/macro-mirror/news/inclusive-development-bangladesh-bank-credits-must-flow-beyond-big-cities-4366546</guid>
-            <dc:creator><![CDATA[Fahmida Khatun]]></dc:creator>
-            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why meditation deserves greater attention in Bangladesh]]></title>
-            <description><![CDATA[By Israt Jahan Kakoly]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/why-meditation-deserves-greater-attention-bangladesh-4366136</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/why-meditation-deserves-greater-attention-bangladesh-4366136</guid>
-            <dc:creator><![CDATA[Israt Jahan Kakoly]]></dc:creator>
-            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
