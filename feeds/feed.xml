@@ -4,13 +4,45 @@
         <description><![CDATA[Latest opinion pieces from The Daily Star]]></description>
         <link>https://www.thedailystar.net</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 26 Dec 2026 01:58:13 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 08:14:51 GMT</lastBuildDate>
         <atom:link href="https://www.thedailystar.net/opinion" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 26 Dec 2026 01:58:13 GMT</pubDate>
+        <pubDate>Sat, 26 Dec 2026 08:14:51 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
+            <title><![CDATA[As income tax filing goes digital, how should we treat past undeclared assets?]]></title>
+            <description><![CDATA[Bangladesh is undergoing a significant economic and technological transformation.]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/income-tax-filing-goes-digital-how-should-we-treat-past-undeclared-assets-4369556</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/income-tax-filing-goes-digital-how-should-we-treat-past-undeclared-assets-4369556</guid>
+            <dc:creator><![CDATA[Faysal Islam]]></dc:creator>
+            <pubDate>Sat, 26 Dec 2026 08:14:51 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Bangladesh's Grievance Redress System needs a greater public reach]]></title>
+            <description><![CDATA[By Md Rakibul Hasan]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/bangladeshs-grievance-redress-system-needs-greater-public-reach-4369561</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/bangladeshs-grievance-redress-system-needs-greater-public-reach-4369561</guid>
+            <dc:creator><![CDATA[Md Rakibul Hasan]]></dc:creator>
+            <pubDate>Sat, 26 Dec 2026 08:14:51 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The indignities we carry across borders]]></title>
+            <description><![CDATA[By Shamsad Mortuza]]></description>
+            <link>https://www.thedailystar.net/opinion/views/blowin-the-wind/news/the-indignities-we-carry-across-borders-4369566</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/blowin-the-wind/news/the-indignities-we-carry-across-borders-4369566</guid>
+            <dc:creator><![CDATA[Shamsad Mortuza]]></dc:creator>
+            <pubDate>Sat, 26 Dec 2026 08:14:51 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Taking Bangladesh's textile heritage global, beyond RMG]]></title>
+            <description><![CDATA[By Habibur RahmanMd Shihab Uddin]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/taking-bangladeshs-textile-heritage-global-beyond-rmg-4369571</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/taking-bangladeshs-textile-heritage-global-beyond-rmg-4369571</guid>
+            <dc:creator><![CDATA[Habibur RahmanMd Shihab Uddin]]></dc:creator>
+            <pubDate>Sat, 26 Dec 2026 08:14:51 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[To fight off the hackers, our banks need more than an off switch]]></title>
-            <description><![CDATA[For years, a sophisticated cyberattack needed time, money and rare skill. AI is making all three cheaper.]]></description>
+            <description><![CDATA[By Zarif Faiaz]]></description>
             <link>https://www.thedailystar.net/opinion/views/news/fight-the-hackers-our-banks-need-more-switch-4368916</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/fight-the-hackers-our-banks-need-more-switch-4368916</guid>
             <dc:creator><![CDATA[Zarif Faiaz]]></dc:creator>
@@ -39,11 +71,15 @@
             <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[We cannot fight poverty with outdated data]]></title>
-            <description><![CDATA[By Rizwana Tabassum]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/we-cannot-fight-poverty-outdated-data-4368931</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/we-cannot-fight-poverty-outdated-data-4368931</guid>
-            <dc:creator><![CDATA[Rizwana Tabassum]]></dc:creator>
+            <title><![CDATA[We have to rethink labour migration]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/we-have-rethink-labour-migration-4369551</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/we-have-rethink-labour-migration-4369551</guid>
+            <pubDate>Sat, 26 Dec 2026 08:14:51 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How long must we wait for clean air?]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/how-long-must-we-wait-clean-air-4369421</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/how-long-must-we-wait-clean-air-4369421</guid>
             <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -51,6 +87,18 @@
             <link>https://www.thedailystar.net/opinion/editorial/news/why-should-ordinary-people-suffer-due-al-mens-vandalism-4368766</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/why-should-ordinary-people-suffer-due-al-mens-vandalism-4368766</guid>
             <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Development must not cost us our hills]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/development-must-not-cost-us-our-hills-4368046</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/development-must-not-cost-us-our-hills-4368046</guid>
+            <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Party vigilantism must not be tolerated]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/party-vigilantism-must-not-be-tolerated-4367911</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/party-vigilantism-must-not-be-tolerated-4367911</guid>
+            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Food adulteration is a crisis of accountability]]></title>
@@ -61,40 +109,12 @@
             <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Development must not cost us our hills]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/development-must-not-cost-us-our-hills-4368046</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/development-must-not-cost-us-our-hills-4368046</guid>
+            <title><![CDATA[A smart power grid can unlock Bangladesh's energy potential]]></title>
+            <description><![CDATA[By Shahriar Ahmed Chowdhury]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/smart-power-grid-can-unlock-bangladeshs-energy-potential-4368051</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/smart-power-grid-can-unlock-bangladeshs-energy-potential-4368051</guid>
+            <dc:creator><![CDATA[Shahriar Ahmed Chowdhury]]></dc:creator>
             <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[How long must we wait for clean air?]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/how-long-must-we-wait-clean-air-4369421</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/how-long-must-we-wait-clean-air-4369421</guid>
-            <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Party vigilantism must not be tolerated]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/party-vigilantism-must-not-be-tolerated-4367911</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/party-vigilantism-must-not-be-tolerated-4367911</guid>
-            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Vulnerable women must not be left behind]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/vulnerable-women-must-not-be-left-behind-4367301</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/vulnerable-women-must-not-be-left-behind-4367301</guid>
-            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Implement media reform now]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/implement-media-reform-now-4367096</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/implement-media-reform-now-4367096</guid>
-            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[What is holding up justice for Dipu Chandra Das?]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/what-holding-justice-dipu-chandra-das-4366531</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/what-holding-justice-dipu-chandra-das-4366531</guid>
-            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[How Eisenkot is Netanyahu 2.0]]></title>
@@ -134,22 +154,6 @@
             <link>https://www.thedailystar.net/opinion/views/news/customers-shouldnt-have-pay-banks-failure-protect-themselves-4367321</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/customers-shouldnt-have-pay-banks-failure-protect-themselves-4367321</guid>
             <dc:creator><![CDATA[H. M. Raj]]></dc:creator>
-            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Shastho Batayon must become a permanent state-run service]]></title>
-            <description><![CDATA[By Sumit Banik]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/shastho-batayon-must-become-permanent-state-run-service-4367311</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/shastho-batayon-must-become-permanent-state-run-service-4367311</guid>
-            <dc:creator><![CDATA[Sumit Banik]]></dc:creator>
-            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[How technology can bring students back to the classroom]]></title>
-            <description><![CDATA[By Md. Mizanoor Rahman]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/how-technology-can-bring-students-back-the-classroom-4367596</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/how-technology-can-bring-students-back-the-classroom-4367596</guid>
-            <dc:creator><![CDATA[Md. Mizanoor Rahman]]></dc:creator>
             <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
