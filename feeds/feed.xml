@@ -4,17 +4,25 @@
         <description><![CDATA[Latest opinion pieces from The Daily Star]]></description>
         <link>https://www.thedailystar.net</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 27 Dec 2026 03:49:32 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 10:53:45 GMT</lastBuildDate>
         <atom:link href="https://www.thedailystar.net/opinion" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 27 Dec 2026 03:49:32 GMT</pubDate>
+        <pubDate>Sun, 27 Dec 2026 10:53:45 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
-            <title><![CDATA[The state bus service that forgot to run buses]]></title>
-            <description><![CDATA[The state-run Bangladesh Road Transport Corporation (BRTC) ought to be the backbone of public transport in Dhaka.]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/the-state-bus-service-forgot-run-buses-4370451</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-state-bus-service-forgot-run-buses-4370451</guid>
+            <title><![CDATA[BRTC: The state bus service that forgot to run buses]]></title>
+            <description><![CDATA[For most people in Dhaka, a BRTC bus is something you occasionally use, and definitely not something you can count on.]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/brtc-the-state-bus-service-forgot-run-buses-4370451</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/brtc-the-state-bus-service-forgot-run-buses-4370451</guid>
             <dc:creator><![CDATA[Dhrubo Alam]]></dc:creator>
-            <pubDate>Sun, 27 Dec 2026 03:49:32 GMT</pubDate>
+            <pubDate>Sun, 27 Dec 2026 10:53:45 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Ahead of COP32, Bangladesh needs to set its climate priorities right]]></title>
+            <description><![CDATA[By Farah Kabir]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/ahead-cop32-bangladesh-needs-set-its-climate-priorities-right-4370461</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/ahead-cop32-bangladesh-needs-set-its-climate-priorities-right-4370461</guid>
+            <dc:creator><![CDATA[Farah Kabir]]></dc:creator>
+            <pubDate>Sun, 27 Dec 2026 10:53:45 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[We need an accountable upper house elected by the people]]></title>
@@ -22,7 +30,15 @@
             <link>https://www.thedailystar.net/opinion/views/news/we-need-accountable-upper-house-elected-the-people-4370476</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/we-need-accountable-upper-house-elected-the-people-4370476</guid>
             <dc:creator><![CDATA[Mahmudur Rahman Saidy]]></dc:creator>
-            <pubDate>Sun, 27 Dec 2026 03:49:32 GMT</pubDate>
+            <pubDate>Sun, 27 Dec 2026 10:53:45 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Cutting Sundarbans' protection sets a dangerous precedent for Bangladesh’s forests]]></title>
+            <description><![CDATA[By Shaik Sadi]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/cutting-sundarbans-protection-sets-dangerous-precedent-bangladeshs-forests-4370481</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/cutting-sundarbans-protection-sets-dangerous-precedent-bangladeshs-forests-4370481</guid>
+            <dc:creator><![CDATA[Shaik Sadi]]></dc:creator>
+            <pubDate>Sun, 27 Dec 2026 10:53:45 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[When a fun ride turns tragic]]></title>
@@ -55,20 +71,10 @@
             <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Taking Bangladesh's textile heritage global, beyond RMG]]></title>
-            <description><![CDATA[By Habibur RahmanMd Shihab Uddin]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/taking-bangladeshs-textile-heritage-global-beyond-rmg-4369571</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/taking-bangladeshs-textile-heritage-global-beyond-rmg-4369571</guid>
-            <dc:creator><![CDATA[Habibur RahmanMd Shihab Uddin]]></dc:creator>
-            <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[To fight off the hackers, our banks need more than an off switch]]></title>
-            <description><![CDATA[By Zarif Faiaz]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/fight-the-hackers-our-banks-need-more-switch-4368916</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/fight-the-hackers-our-banks-need-more-switch-4368916</guid>
-            <dc:creator><![CDATA[Zarif Faiaz]]></dc:creator>
-            <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[Restore public access to parks, playgrounds]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/restore-public-access-parks-playgrounds-4370441</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/restore-public-access-parks-playgrounds-4370441</guid>
+            <pubDate>Sun, 27 Dec 2026 10:53:45 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[We have to rethink labour migration]]></title>
@@ -95,10 +101,20 @@
             <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Development must not cost us our hills]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/development-must-not-cost-us-our-hills-4368046</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/development-must-not-cost-us-our-hills-4368046</guid>
-            <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[To fight off the hackers, our banks need more than an off switch]]></title>
+            <description><![CDATA[By Zarif Faiaz]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/fight-the-hackers-our-banks-need-more-switch-4368916</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/fight-the-hackers-our-banks-need-more-switch-4368916</guid>
+            <dc:creator><![CDATA[Zarif Faiaz]]></dc:creator>
+            <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What is missing from Bangladesh’s Rohingya diplomacy?]]></title>
+            <description><![CDATA[By Mir Ahmad Bin Quasem]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/what-missing-bangladeshs-rohingya-diplomacy-4368921</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/what-missing-bangladeshs-rohingya-diplomacy-4368921</guid>
+            <dc:creator><![CDATA[Mir Ahmad Bin Quasem]]></dc:creator>
+            <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Bangladesh needs to make its regulations on sugary drinks work]]></title>
@@ -139,22 +155,6 @@
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/how-eisenkot-netanyahu-20-4367796</guid>
             <dc:creator><![CDATA[Jamal Kanj]]></dc:creator>
             <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Is the government backtracking on judicial independence?]]></title>
-            <description><![CDATA[By Khan Khalid Adnan]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/the-government-backtracking-judicial-independence-4367306</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-government-backtracking-judicial-independence-4367306</guid>
-            <dc:creator><![CDATA[Khan Khalid Adnan]]></dc:creator>
-            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Is the market ready to make room for women with skills?]]></title>
-            <description><![CDATA[By Nuzaira Binte NeazSheikh Touhidul Haque Md. Anik Islam]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/the-market-ready-make-room-women-skills-4368076</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-market-ready-make-room-women-skills-4368076</guid>
-            <dc:creator><![CDATA[Nuzaira Binte NeazSheikh Touhidul Haque Md. Anik Islam]]></dc:creator>
-            <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
