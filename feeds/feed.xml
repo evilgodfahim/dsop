@@ -4,17 +4,24 @@
         <description><![CDATA[Latest opinion pieces from The Daily Star]]></description>
         <link>https://www.thedailystar.net</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 28 Dec 2026 09:10:08 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 20:31:13 GMT</lastBuildDate>
         <atom:link href="https://www.thedailystar.net/opinion" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 28 Dec 2026 09:10:08 GMT</pubDate>
+        <pubDate>Mon, 28 Dec 2026 20:31:13 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
-            <title><![CDATA[A tumultuous year for banking, and the concerns ahead]]></title>
-            <description><![CDATA[The year 2026 has been a turbulent year for the country’s banking sector, raising further uncertainty for 2027.]]></description>
+            <title><![CDATA[Daily Star Editorial  / Sheikh Hasina’s violence-instigating drama]]></title>
+            <description><![CDATA[India must stop supporting these provocations.]]></description>
+            <link>https://www.thedailystar.net/opinion/editorial/news/sheikh-hasinas-violence-instigating-drama-4371981</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/sheikh-hasinas-violence-instigating-drama-4371981</guid>
+            <pubDate>Mon, 28 Dec 2026 20:31:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Opinion / A tumultuous year for banking, and the concerns ahead]]></title>
+            <description><![CDATA[By Birupaksha Paul]]></description>
             <link>https://www.thedailystar.net/opinion/views/news/tumultuous-year-banking-and-the-concerns-ahead-4371216</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/tumultuous-year-banking-and-the-concerns-ahead-4371216</guid>
             <dc:creator><![CDATA[Birupaksha Paul]]></dc:creator>
-            <pubDate>Mon, 28 Dec 2026 09:10:08 GMT</pubDate>
+            <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[The race for grades comes at the cost of our children]]></title>
@@ -22,7 +29,7 @@
             <link>https://www.thedailystar.net/opinion/views/news/the-race-grades-comes-the-cost-our-children-4371231</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-race-grades-comes-the-cost-our-children-4371231</guid>
             <dc:creator><![CDATA[Nusrat Jahan Tanima]]></dc:creator>
-            <pubDate>Mon, 28 Dec 2026 09:10:08 GMT</pubDate>
+            <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[BRTC: The state bus service that forgot to run buses]]></title>
@@ -38,7 +45,7 @@
             <link>https://www.thedailystar.net/opinion/views/news/bangladesh-needs-lasting-framework-adolescent-srhr-support-4371236</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/bangladesh-needs-lasting-framework-adolescent-srhr-support-4371236</guid>
             <dc:creator><![CDATA[Yeashir ArafathSaraban Tahura Ether]]></dc:creator>
-            <pubDate>Mon, 28 Dec 2026 09:10:08 GMT</pubDate>
+            <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[The man who raised the flag: Remembering the many lives of ASM Abdur Rob]]></title>
@@ -46,7 +53,7 @@
             <link>https://www.thedailystar.net/opinion/views/news/the-man-who-raised-the-flag-remembering-the-many-lives-asm-abdur-rob-4371226</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-man-who-raised-the-flag-remembering-the-many-lives-asm-abdur-rob-4371226</guid>
             <dc:creator><![CDATA[Mohiuddin Ahmad]]></dc:creator>
-            <pubDate>Mon, 28 Dec 2026 09:10:08 GMT</pubDate>
+            <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Ahead of COP32, Bangladesh needs to set its climate priorities right]]></title>
@@ -65,18 +72,10 @@
             <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Cutting Sundarbans' protection sets a dangerous precedent for Bangladesh’s forests]]></title>
-            <description><![CDATA[By Shaik Sadi]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/cutting-sundarbans-protection-sets-dangerous-precedent-bangladeshs-forests-4370481</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/cutting-sundarbans-protection-sets-dangerous-precedent-bangladeshs-forests-4370481</guid>
-            <dc:creator><![CDATA[Shaik Sadi]]></dc:creator>
-            <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Biranganas deserve more than symbolic recognition]]></title>
             <link>https://www.thedailystar.net/opinion/editorial/news/biranganas-deserve-more-symbolic-recognition-4371211</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/biranganas-deserve-more-symbolic-recognition-4371211</guid>
-            <pubDate>Mon, 28 Dec 2026 09:10:08 GMT</pubDate>
+            <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Don’t deviate far from the July charter]]></title>
@@ -103,6 +102,14 @@
             <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[As income tax filing goes digital, how should we treat past undeclared assets?]]></title>
+            <description><![CDATA[By Faysal Islam]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/income-tax-filing-goes-digital-how-should-we-treat-past-undeclared-assets-4369556</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/income-tax-filing-goes-digital-how-should-we-treat-past-undeclared-assets-4369556</guid>
+            <dc:creator><![CDATA[Faysal Islam]]></dc:creator>
+            <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Bangladesh's Grievance Redress System needs a greater public reach]]></title>
             <description><![CDATA[By Md Rakibul Hasan]]></description>
             <link>https://www.thedailystar.net/opinion/views/news/bangladeshs-grievance-redress-system-needs-greater-public-reach-4369561</link>
@@ -120,10 +127,10 @@
         </item>
         <item>
             <title><![CDATA[Taking Bangladesh's textile heritage global, beyond RMG]]></title>
-            <description><![CDATA[By Habibur RahmanMd Shihab Uddin]]></description>
+            <description><![CDATA[By Md Shihab UddinMd Habibur Rahman]]></description>
             <link>https://www.thedailystar.net/opinion/views/news/taking-bangladeshs-textile-heritage-global-beyond-rmg-4369571</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/taking-bangladeshs-textile-heritage-global-beyond-rmg-4369571</guid>
-            <dc:creator><![CDATA[Habibur RahmanMd Shihab Uddin]]></dc:creator>
+            <dc:creator><![CDATA[Md Shihab UddinMd Habibur Rahman]]></dc:creator>
             <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -148,14 +155,6 @@
             <link>https://www.thedailystar.net/opinion/views/news/bangladesh-needs-make-its-regulations-sugary-drinks-work-4368926</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/bangladesh-needs-make-its-regulations-sugary-drinks-work-4368926</guid>
             <dc:creator><![CDATA[SM AbdullahRumana Huque]]></dc:creator>
-            <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[We cannot fight poverty with outdated data]]></title>
-            <description><![CDATA[By Rizwana Tabassum]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/we-cannot-fight-poverty-outdated-data-4368931</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/we-cannot-fight-poverty-outdated-data-4368931</guid>
-            <dc:creator><![CDATA[Rizwana Tabassum]]></dc:creator>
             <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
