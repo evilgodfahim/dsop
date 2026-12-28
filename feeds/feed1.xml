@@ -4,9 +4,9 @@
         <description><![CDATA[The very best in news and research across the sciences.]]></description>
         <link>https://www.science.org</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 28 Dec 2026 01:53:05 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 09:10:10 GMT</lastBuildDate>
         <atom:link href="https://feeds.science.org/rss/science.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 28 Dec 2026 01:53:05 GMT</pubDate>
+        <pubDate>Mon, 28 Dec 2026 09:10:10 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
             <title><![CDATA[Electric-field homogenized self-assembled molecules for efficient, durable perovskite modules | Science]]></title>
@@ -139,13 +139,6 @@
             <description><![CDATA[One hundred years of progress followed a classic paper in evolutionary genetics]]></description>
             <link>https://www.science.org/doi/10.1126/science.aem8745</link>
             <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aem8745</guid>
-            <pubDate>Thu, 24 Dec 2026 14:01:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[More AI requires more mathematicians | Science]]></title>
-            <description><![CDATA[A sense of crisis in mathematics has been growing as long-standing research challenges are seemingly conquered by artificial intelligence (AI). Just last month, a mathematician at the AI company Anthropic announced a proof of the Riemann hypothesis, ...]]></description>
-            <link>https://www.science.org/doi/10.1126/science.aen5026</link>
-            <guid isPermaLink="true">https://www.science.org/doi/10.1126/science.aen5026</guid>
             <pubDate>Thu, 24 Dec 2026 14:01:00 GMT</pubDate>
         </item>
         <item>
