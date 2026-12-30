@@ -4,13 +4,45 @@
         <description><![CDATA[Latest opinion pieces from The Daily Star]]></description>
         <link>https://www.thedailystar.net</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 30 Dec 2026 01:04:47 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 08:53:32 GMT</lastBuildDate>
         <atom:link href="https://www.thedailystar.net/opinion" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 30 Dec 2026 01:04:47 GMT</pubDate>
+        <pubDate>Wed, 30 Dec 2026 08:53:32 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
+            <title><![CDATA[India’s costly choice to indulge an ousted foreign leader]]></title>
+            <description><![CDATA[Five months apart, two press conferences held by Sheikh Hasina, who took refuge in Delhi after fleeing the 2024 mass uprising in Bangladesh, could not have offered a starker contrast in India’s role as her host.]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/indias-costly-choice-indulge-ousted-foreign-leader-4373021</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/indias-costly-choice-indulge-ousted-foreign-leader-4373021</guid>
+            <dc:creator><![CDATA[Kamal Ahmed]]></dc:creator>
+            <pubDate>Wed, 30 Dec 2026 08:53:32 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[India has tried the wind. Now let the sun shine]]></title>
+            <description><![CDATA[By Mir Ahmad Bin Quasem]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/india-has-tried-the-wind-now-let-the-sun-shine-4373026</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/india-has-tried-the-wind-now-let-the-sun-shine-4373026</guid>
+            <dc:creator><![CDATA[Mir Ahmad Bin Quasem]]></dc:creator>
+            <pubDate>Wed, 30 Dec 2026 08:53:32 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[1st death anniversary of Khaleda Zia / Khaleda Zia's role in transforming Bangladesh's economy]]></title>
+            <description><![CDATA[By Rashed Al Mahmud Titumir]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/khaleda-zias-role-transforming-bangladeshs-economy-4373031</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/khaleda-zias-role-transforming-bangladeshs-economy-4373031</guid>
+            <dc:creator><![CDATA[Rashed Al Mahmud Titumir]]></dc:creator>
+            <pubDate>Wed, 30 Dec 2026 08:53:32 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What 2026 taught us about food security, and what 2027 demands]]></title>
+            <description><![CDATA[By Selim Raihan]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/what-2026-taught-us-about-food-security-and-what-2027-demands-4373036</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/what-2026-taught-us-about-food-security-and-what-2027-demands-4373036</guid>
+            <dc:creator><![CDATA[Selim Raihan]]></dc:creator>
+            <pubDate>Wed, 30 Dec 2026 08:53:32 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Opinion / The absurd theatre of waiting for Hasina]]></title>
-            <description><![CDATA[As the year draws to a close, Bangladesh’s political landscape bears an uncanny resemblance to Irish-French playwright Samuel Beckett’s tragicomedy Waiting for Godot, epitomising the theatre of the absurd.]]></description>
+            <description><![CDATA[By Manzoor Ahmed]]></description>
             <link>https://www.thedailystar.net/opinion/views/news/the-absurd-theatre-waiting-hasina-4372121</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-absurd-theatre-waiting-hasina-4372121</guid>
             <dc:creator><![CDATA[Manzoor Ahmed]]></dc:creator>
@@ -39,40 +71,22 @@
             <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Daily Star Editorial  / Sheikh Hasina’s violence-instigating drama]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/sheikh-hasinas-violence-instigating-drama-4371981</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/sheikh-hasinas-violence-instigating-drama-4371981</guid>
-            <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Public university recruitment must be free from political favouritism]]></title>
-            <description><![CDATA[By Arafat Rahaman]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/public-university-recruitment-must-be-free-political-favouritism-4372166</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/public-university-recruitment-must-be-free-political-favouritism-4372166</guid>
-            <dc:creator><![CDATA[Arafat Rahaman]]></dc:creator>
-            <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Opinion / A tumultuous year for banking, and the concerns ahead]]></title>
-            <description><![CDATA[By Birupaksha Paul]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/tumultuous-year-banking-and-the-concerns-ahead-4371216</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/tumultuous-year-banking-and-the-concerns-ahead-4371216</guid>
-            <dc:creator><![CDATA[Birupaksha Paul]]></dc:creator>
-            <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The race for grades comes at the cost of our children]]></title>
-            <description><![CDATA[By Nusrat Jahan Tanima]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/the-race-grades-comes-the-cost-our-children-4371231</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-race-grades-comes-the-cost-our-children-4371231</guid>
-            <dc:creator><![CDATA[Nusrat Jahan Tanima]]></dc:creator>
-            <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[Why is justice still so elusive for rape victims?]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/why-justice-still-so-elusive-rape-victims-4373016</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/why-justice-still-so-elusive-rape-victims-4373016</guid>
+            <pubDate>Wed, 30 Dec 2026 08:53:32 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Verify overseas jobs before clearance]]></title>
             <link>https://www.thedailystar.net/opinion/editorial/news/verify-overseas-jobs-clearance-4372106</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/verify-overseas-jobs-clearance-4372106</guid>
             <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Daily Star Editorial  / Sheikh Hasina’s violence-instigating drama]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/sheikh-hasinas-violence-instigating-drama-4371981</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/sheikh-hasinas-violence-instigating-drama-4371981</guid>
+            <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Biranganas deserve more than symbolic recognition]]></title>
@@ -87,16 +101,28 @@
             <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Restore public access to parks, playgrounds]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/restore-public-access-parks-playgrounds-4370441</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/restore-public-access-parks-playgrounds-4370441</guid>
-            <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[Public university recruitment must be free from political favouritism]]></title>
+            <description><![CDATA[By Arafat Rahaman]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/public-university-recruitment-must-be-free-political-favouritism-4372166</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/public-university-recruitment-must-be-free-political-favouritism-4372166</guid>
+            <dc:creator><![CDATA[Arafat Rahaman]]></dc:creator>
+            <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[When a fun ride turns tragic]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/when-fun-ride-turns-tragic-4370181</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/when-fun-ride-turns-tragic-4370181</guid>
-            <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[The race for grades comes at the cost of our children]]></title>
+            <description><![CDATA[By Nusrat Jahan Tanima]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/the-race-grades-comes-the-cost-our-children-4371231</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-race-grades-comes-the-cost-our-children-4371231</guid>
+            <dc:creator><![CDATA[Nusrat Jahan Tanima]]></dc:creator>
+            <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[BRTC: The state bus service that forgot to run buses]]></title>
+            <description><![CDATA[By Dhrubo Alam]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/brtc-the-state-bus-service-forgot-run-buses-4370451</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/brtc-the-state-bus-service-forgot-run-buses-4370451</guid>
+            <dc:creator><![CDATA[Dhrubo Alam]]></dc:creator>
+            <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Bangladesh needs a lasting framework for adolescent SRHR support]]></title>
@@ -129,30 +155,6 @@
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/we-need-accountable-upper-house-elected-the-people-4370476</guid>
             <dc:creator><![CDATA[Mahmudur Rahman Saidy]]></dc:creator>
             <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Cutting Sundarbans' protection sets a dangerous precedent for Bangladesh’s forests]]></title>
-            <description><![CDATA[By Shaik Sadi]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/cutting-sundarbans-protection-sets-dangerous-precedent-bangladeshs-forests-4370481</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/cutting-sundarbans-protection-sets-dangerous-precedent-bangladeshs-forests-4370481</guid>
-            <dc:creator><![CDATA[Shaik Sadi]]></dc:creator>
-            <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[As income tax filing goes digital, how should we treat past undeclared assets?]]></title>
-            <description><![CDATA[By Faysal Islam]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/income-tax-filing-goes-digital-how-should-we-treat-past-undeclared-assets-4369556</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/income-tax-filing-goes-digital-how-should-we-treat-past-undeclared-assets-4369556</guid>
-            <dc:creator><![CDATA[Faysal Islam]]></dc:creator>
-            <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Bangladesh's Grievance Redress System needs a greater public reach]]></title>
-            <description><![CDATA[By Md Rakibul Hasan]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/bangladeshs-grievance-redress-system-needs-greater-public-reach-4369561</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/bangladeshs-grievance-redress-system-needs-greater-public-reach-4369561</guid>
-            <dc:creator><![CDATA[Md Rakibul Hasan]]></dc:creator>
-            <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
