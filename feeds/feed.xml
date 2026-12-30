@@ -4,17 +4,31 @@
         <description><![CDATA[Latest opinion pieces from The Daily Star]]></description>
         <link>https://www.thedailystar.net</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 30 Dec 2026 08:53:32 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 16:44:55 GMT</lastBuildDate>
         <atom:link href="https://www.thedailystar.net/opinion" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 30 Dec 2026 08:53:32 GMT</pubDate>
+        <pubDate>Wed, 30 Dec 2026 16:44:55 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
+            <title><![CDATA[One year after the tobacco control ordinance, where do we stand?]]></title>
+            <description><![CDATA[Restrictions on smoking in public places have existed for years, yet violations remain common.]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/one-year-after-the-tobacco-control-ordinance-where-do-we-stand-4373526</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/one-year-after-the-tobacco-control-ordinance-where-do-we-stand-4373526</guid>
+            <dc:creator><![CDATA[Mohammad Ihtesham Hassan]]></dc:creator>
+            <pubDate>Wed, 30 Dec 2026 16:44:55 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[India’s costly choice to indulge an ousted foreign leader]]></title>
-            <description><![CDATA[Five months apart, two press conferences held by Sheikh Hasina, who took refuge in Delhi after fleeing the 2024 mass uprising in Bangladesh, could not have offered a starker contrast in India’s role as her host.]]></description>
+            <description><![CDATA[By Kamal Ahmed]]></description>
             <link>https://www.thedailystar.net/opinion/views/news/indias-costly-choice-indulge-ousted-foreign-leader-4373021</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/indias-costly-choice-indulge-ousted-foreign-leader-4373021</guid>
             <dc:creator><![CDATA[Kamal Ahmed]]></dc:creator>
-            <pubDate>Wed, 30 Dec 2026 08:53:32 GMT</pubDate>
+            <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[A fire will not put out the fire]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/fire-will-not-put-out-the-fire-4373711</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/fire-will-not-put-out-the-fire-4373711</guid>
+            <pubDate>Wed, 30 Dec 2026 16:44:55 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[India has tried the wind. Now let the sun shine]]></title>
@@ -22,7 +36,7 @@
             <link>https://www.thedailystar.net/opinion/views/news/india-has-tried-the-wind-now-let-the-sun-shine-4373026</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/india-has-tried-the-wind-now-let-the-sun-shine-4373026</guid>
             <dc:creator><![CDATA[Mir Ahmad Bin Quasem]]></dc:creator>
-            <pubDate>Wed, 30 Dec 2026 08:53:32 GMT</pubDate>
+            <pubDate>Wed, 30 Dec 2026 16:44:55 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[1st death anniversary of Khaleda Zia / Khaleda Zia's role in transforming Bangladesh's economy]]></title>
@@ -30,7 +44,7 @@
             <link>https://www.thedailystar.net/opinion/views/news/khaleda-zias-role-transforming-bangladeshs-economy-4373031</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/khaleda-zias-role-transforming-bangladeshs-economy-4373031</guid>
             <dc:creator><![CDATA[Rashed Al Mahmud Titumir]]></dc:creator>
-            <pubDate>Wed, 30 Dec 2026 08:53:32 GMT</pubDate>
+            <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[What 2026 taught us about food security, and what 2027 demands]]></title>
@@ -38,7 +52,7 @@
             <link>https://www.thedailystar.net/opinion/views/news/what-2026-taught-us-about-food-security-and-what-2027-demands-4373036</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/what-2026-taught-us-about-food-security-and-what-2027-demands-4373036</guid>
             <dc:creator><![CDATA[Selim Raihan]]></dc:creator>
-            <pubDate>Wed, 30 Dec 2026 08:53:32 GMT</pubDate>
+            <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Opinion / The absurd theatre of waiting for Hasina]]></title>
@@ -55,26 +69,10 @@
             <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Opinion / A year of change, but much remains to be accomplished]]></title>
-            <description><![CDATA[By Mohiuddin Ahmad]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/year-change-much-remains-be-accomplished-4372716</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/year-change-much-remains-be-accomplished-4372716</guid>
-            <dc:creator><![CDATA[Mohiuddin Ahmad]]></dc:creator>
-            <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Opinion / We must put national interests above narrow politics]]></title>
-            <description><![CDATA[By Md Jobayer Hossain]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/we-must-put-national-interests-above-narrow-politics-4372136</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/we-must-put-national-interests-above-narrow-politics-4372136</guid>
-            <dc:creator><![CDATA[Md Jobayer Hossain]]></dc:creator>
-            <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Why is justice still so elusive for rape victims?]]></title>
             <link>https://www.thedailystar.net/opinion/editorial/news/why-justice-still-so-elusive-rape-victims-4373016</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/why-justice-still-so-elusive-rape-victims-4373016</guid>
-            <pubDate>Wed, 30 Dec 2026 08:53:32 GMT</pubDate>
+            <pubDate>Wed, 30 Dec 2026 16:44:55 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Verify overseas jobs before clearance]]></title>
@@ -99,6 +97,22 @@
             <link>https://www.thedailystar.net/opinion/editorial/news/dont-deviate-far-the-july-charter-4371046</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/dont-deviate-far-the-july-charter-4371046</guid>
             <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Opinion / We must put national interests above narrow politics]]></title>
+            <description><![CDATA[By Md Jobayer Hossain]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/we-must-put-national-interests-above-narrow-politics-4372136</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/we-must-put-national-interests-above-narrow-politics-4372136</guid>
+            <dc:creator><![CDATA[Md Jobayer Hossain]]></dc:creator>
+            <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Opinion / A tumultuous year for banking, and the concerns ahead]]></title>
+            <description><![CDATA[By Birupaksha Paul]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/tumultuous-year-banking-and-the-concerns-ahead-4371216</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/tumultuous-year-banking-and-the-concerns-ahead-4371216</guid>
+            <dc:creator><![CDATA[Birupaksha Paul]]></dc:creator>
+            <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Public university recruitment must be free from political favouritism]]></title>
@@ -139,22 +153,6 @@
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-man-who-raised-the-flag-remembering-the-many-lives-asm-abdur-rob-4371226</guid>
             <dc:creator><![CDATA[Mohiuddin Ahmad]]></dc:creator>
             <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Ahead of COP32, Bangladesh needs to set its climate priorities right]]></title>
-            <description><![CDATA[By Farah Kabir]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/ahead-cop32-bangladesh-needs-set-its-climate-priorities-right-4370461</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/ahead-cop32-bangladesh-needs-set-its-climate-priorities-right-4370461</guid>
-            <dc:creator><![CDATA[Farah Kabir]]></dc:creator>
-            <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[We need an accountable upper house elected by the people]]></title>
-            <description><![CDATA[By Mahmudur Rahman Saidy]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/we-need-accountable-upper-house-elected-the-people-4370476</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/we-need-accountable-upper-house-elected-the-people-4370476</guid>
-            <dc:creator><![CDATA[Mahmudur Rahman Saidy]]></dc:creator>
-            <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
