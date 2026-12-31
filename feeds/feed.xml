@@ -4,13 +4,29 @@
         <description><![CDATA[Latest opinion pieces from The Daily Star]]></description>
         <link>https://www.thedailystar.net</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 30 Dec 2026 22:37:32 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 03:18:47 GMT</lastBuildDate>
         <atom:link href="https://www.thedailystar.net/opinion" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 30 Dec 2026 22:37:32 GMT</pubDate>
+        <pubDate>Thu, 31 Dec 2026 03:18:47 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
+            <title><![CDATA[We must turn economic stabilisation into recovery in 2027]]></title>
+            <description><![CDATA[The year 2026 has been significant for Bangladesh, both politically and economically. The national election and the formation of a new government in February raised hopes for political stability, economic recovery and institutional renewal.]]></description>
+            <link>https://www.thedailystar.net/opinion/views/macro-mirror/news/we-must-turn-economic-stabilisation-recovery-2027-4374056</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/macro-mirror/news/we-must-turn-economic-stabilisation-recovery-2027-4374056</guid>
+            <dc:creator><![CDATA[Fahmida Khatun]]></dc:creator>
+            <pubDate>Thu, 31 Dec 2026 03:18:47 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Hasina’s theatrics and India’s strategic blunder: What happened and what’s next]]></title>
+            <description><![CDATA[By Ali Riaz]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/hasinas-theatrics-and-indias-strategic-blunder-what-happened-and-whats-next-4374076</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/hasinas-theatrics-and-indias-strategic-blunder-what-happened-and-whats-next-4374076</guid>
+            <dc:creator><![CDATA[Ali Riaz]]></dc:creator>
+            <pubDate>Thu, 31 Dec 2026 03:18:47 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[One year after the tobacco control ordinance, where do we stand?]]></title>
-            <description><![CDATA[Restrictions on smoking in public places have existed for years, yet violations remain common.]]></description>
+            <description><![CDATA[By Mohammad Ihtesham Hassan]]></description>
             <link>https://www.thedailystar.net/opinion/views/news/one-year-after-the-tobacco-control-ordinance-where-do-we-stand-4373526</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/one-year-after-the-tobacco-control-ordinance-where-do-we-stand-4373526</guid>
             <dc:creator><![CDATA[Mohammad Ihtesham Hassan]]></dc:creator>
@@ -28,7 +44,7 @@
             <title><![CDATA[A fire will not put out the fire]]></title>
             <link>https://www.thedailystar.net/opinion/editorial/news/fire-will-not-put-out-the-fire-4373711</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/fire-will-not-put-out-the-fire-4373711</guid>
-            <pubDate>Wed, 30 Dec 2026 22:37:32 GMT</pubDate>
+            <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[India has tried the wind. Now let the sun shine]]></title>
@@ -55,24 +71,16 @@
             <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Opinion / The absurd theatre of waiting for Hasina]]></title>
-            <description><![CDATA[By Manzoor Ahmed]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/the-absurd-theatre-waiting-hasina-4372121</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-absurd-theatre-waiting-hasina-4372121</guid>
-            <dc:creator><![CDATA[Manzoor Ahmed]]></dc:creator>
-            <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[Why is justice still so elusive for rape victims?]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/why-justice-still-so-elusive-rape-victims-4373016</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/why-justice-still-so-elusive-rape-victims-4373016</guid>
+            <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Bring trafficking kingpins to book]]></title>
             <link>https://www.thedailystar.net/opinion/editorial/news/bring-trafficking-kingpins-book-4372821</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/bring-trafficking-kingpins-book-4372821</guid>
             <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why is justice still so elusive for rape victims?]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/why-justice-still-so-elusive-rape-victims-4373016</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/why-justice-still-so-elusive-rape-victims-4373016</guid>
-            <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Verify overseas jobs before clearance]]></title>
@@ -93,10 +101,12 @@
             <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Don’t deviate far from the July charter]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/dont-deviate-far-the-july-charter-4371046</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/dont-deviate-far-the-july-charter-4371046</guid>
-            <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[Opinion / A year of change, but much remains to be accomplished]]></title>
+            <description><![CDATA[By Mohiuddin Ahmad]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/year-change-much-remains-be-accomplished-4372716</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/year-change-much-remains-be-accomplished-4372716</guid>
+            <dc:creator><![CDATA[Mohiuddin Ahmad]]></dc:creator>
+            <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Opinion / We must put national interests above narrow politics]]></title>
@@ -144,14 +154,6 @@
             <link>https://www.thedailystar.net/opinion/views/news/bangladesh-needs-lasting-framework-adolescent-srhr-support-4371236</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/bangladesh-needs-lasting-framework-adolescent-srhr-support-4371236</guid>
             <dc:creator><![CDATA[Yeashir ArafathSaraban Tahura Ether]]></dc:creator>
-            <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The man who raised the flag: Remembering the many lives of ASM Abdur Rob]]></title>
-            <description><![CDATA[By Mohiuddin Ahmad]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/the-man-who-raised-the-flag-remembering-the-many-lives-asm-abdur-rob-4371226</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-man-who-raised-the-flag-remembering-the-many-lives-asm-abdur-rob-4371226</guid>
-            <dc:creator><![CDATA[Mohiuddin Ahmad]]></dc:creator>
             <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
