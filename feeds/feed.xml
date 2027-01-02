@@ -4,16 +4,31 @@
         <description><![CDATA[Latest opinion pieces from The Daily Star]]></description>
         <link>https://www.thedailystar.net</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 01 Jan 2027 23:06:20 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 02 Jan 2027 04:27:17 GMT</lastBuildDate>
         <atom:link href="https://www.thedailystar.net/opinion" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 01 Jan 2027 23:06:20 GMT</pubDate>
+        <pubDate>Sat, 02 Jan 2027 04:27:17 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
+            <title><![CDATA[Bangladesh needs a health revolution, not a construction boom]]></title>
+            <description><![CDATA[As Bangladesh enters 2027, the BNP government is approaching its first anniversary in office. Few election manifestos in Bangladesh’s history have articulated such an ambitious vision for healthcare.]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/bangladesh-needs-health-revolution-not-construction-boom-4375426</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/bangladesh-needs-health-revolution-not-construction-boom-4375426</guid>
+            <dc:creator><![CDATA[Ahmed Mushtaque Raza Chowdhury]]></dc:creator>
+            <pubDate>Sat, 02 Jan 2027 04:27:17 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Towards a more accountable state]]></title>
-            <description><![CDATA[Rise in rights violations in 2026 need stronger institutions, coordinated action.]]></description>
             <link>https://www.thedailystar.net/opinion/editorial/news/towards-more-accountable-state-4375196</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/towards-more-accountable-state-4375196</guid>
-            <pubDate>Fri, 01 Jan 2027 23:06:20 GMT</pubDate>
+            <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[When life gives you a second chance]]></title>
+            <description><![CDATA[By Shamsad Mortuza]]></description>
+            <link>https://www.thedailystar.net/opinion/views/blowin-the-wind/news/when-life-gives-you-second-chance-4375446</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/blowin-the-wind/news/when-life-gives-you-second-chance-4375446</guid>
+            <dc:creator><![CDATA[Shamsad Mortuza]]></dc:creator>
+            <pubDate>Sat, 02 Jan 2027 04:27:17 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Column by Mahfuz Anam / We must make 2027 a turning point for Bangladesh]]></title>
@@ -52,22 +67,6 @@
             <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[The geopolitical consequences of India’s Bangladesh policy]]></title>
-            <description><![CDATA[By Asif Bin Ali]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/the-geopolitical-consequences-indias-bangladesh-policy-4374816</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/the-geopolitical-consequences-indias-bangladesh-policy-4374816</guid>
-            <dc:creator><![CDATA[Asif Bin Ali]]></dc:creator>
-            <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Khaleda Zia and the daughters who grew up]]></title>
-            <description><![CDATA[By M Niaz Asadullah]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/khaleda-zia-and-the-daughters-who-grew-4374341</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/khaleda-zia-and-the-daughters-who-grew-4374341</guid>
-            <dc:creator><![CDATA[M Niaz Asadullah]]></dc:creator>
-            <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Stop the sale of substandard fertilisers]]></title>
             <link>https://www.thedailystar.net/opinion/editorial/news/stop-the-sale-substandard-fertilisers-4374046</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/stop-the-sale-substandard-fertilisers-4374046</guid>
@@ -96,6 +95,22 @@
             <link>https://www.thedailystar.net/opinion/editorial/news/verify-overseas-jobs-clearance-4372106</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/verify-overseas-jobs-clearance-4372106</guid>
             <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Khaleda Zia and the daughters who grew up]]></title>
+            <description><![CDATA[By M Niaz Asadullah]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/khaleda-zia-and-the-daughters-who-grew-4374341</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/khaleda-zia-and-the-daughters-who-grew-4374341</guid>
+            <dc:creator><![CDATA[M Niaz Asadullah]]></dc:creator>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[We must turn economic stabilisation into recovery in 2027]]></title>
+            <description><![CDATA[By Fahmida Khatun]]></description>
+            <link>https://www.thedailystar.net/opinion/views/macro-mirror/news/we-must-turn-economic-stabilisation-recovery-2027-4374056</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/macro-mirror/news/we-must-turn-economic-stabilisation-recovery-2027-4374056</guid>
+            <dc:creator><![CDATA[Fahmida Khatun]]></dc:creator>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[As a Gen Z, I see little sign of July's promise being fulfilled]]></title>
@@ -135,22 +150,6 @@
             <link>https://www.thedailystar.net/opinion/views/news/indias-costly-choice-indulge-ousted-foreign-leader-4373021</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/indias-costly-choice-indulge-ousted-foreign-leader-4373021</guid>
             <dc:creator><![CDATA[Kamal Ahmed]]></dc:creator>
-            <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[India has tried the wind. Now let the sun shine]]></title>
-            <description><![CDATA[By Mir Ahmad Bin Quasem]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/india-has-tried-the-wind-now-let-the-sun-shine-4373026</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/india-has-tried-the-wind-now-let-the-sun-shine-4373026</guid>
-            <dc:creator><![CDATA[Mir Ahmad Bin Quasem]]></dc:creator>
-            <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[1st death anniversary of Khaleda Zia / Khaleda Zia's role in transforming Bangladesh's economy]]></title>
-            <description><![CDATA[By Rashed Al Mahmud Titumir]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/khaleda-zias-role-transforming-bangladeshs-economy-4373031</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/khaleda-zias-role-transforming-bangladeshs-economy-4373031</guid>
-            <dc:creator><![CDATA[Rashed Al Mahmud Titumir]]></dc:creator>
             <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
