@@ -4,17 +4,17 @@
         <description><![CDATA[Latest opinion pieces from The Daily Star]]></description>
         <link>https://www.thedailystar.net</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 02 Jan 2027 04:27:17 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 02 Jan 2027 11:53:35 GMT</lastBuildDate>
         <atom:link href="https://www.thedailystar.net/opinion" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 02 Jan 2027 04:27:17 GMT</pubDate>
+        <pubDate>Sat, 02 Jan 2027 11:53:35 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
-            <title><![CDATA[Bangladesh needs a health revolution, not a construction boom]]></title>
+            <title><![CDATA[Will higher health spending translate into better healthcare?]]></title>
             <description><![CDATA[As Bangladesh enters 2027, the BNP government is approaching its first anniversary in office. Few election manifestos in Bangladesh’s history have articulated such an ambitious vision for healthcare.]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/bangladesh-needs-health-revolution-not-construction-boom-4375426</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/bangladesh-needs-health-revolution-not-construction-boom-4375426</guid>
+            <link>https://www.thedailystar.net/opinion/views/news/will-higher-health-spending-translate-better-healthcare-4375426</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/will-higher-health-spending-translate-better-healthcare-4375426</guid>
             <dc:creator><![CDATA[Ahmed Mushtaque Raza Chowdhury]]></dc:creator>
-            <pubDate>Sat, 02 Jan 2027 04:27:17 GMT</pubDate>
+            <pubDate>Sat, 02 Jan 2027 11:53:35 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Towards a more accountable state]]></title>
@@ -28,7 +28,15 @@
             <link>https://www.thedailystar.net/opinion/views/blowin-the-wind/news/when-life-gives-you-second-chance-4375446</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/blowin-the-wind/news/when-life-gives-you-second-chance-4375446</guid>
             <dc:creator><![CDATA[Shamsad Mortuza]]></dc:creator>
-            <pubDate>Sat, 02 Jan 2027 04:27:17 GMT</pubDate>
+            <pubDate>Sat, 02 Jan 2027 11:53:35 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Bangladesh cannot afford to leave women migrants behind]]></title>
+            <description><![CDATA[By Ananta Neelim]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/bangladesh-cannot-afford-leave-women-migrants-behind-4375436</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/bangladesh-cannot-afford-leave-women-migrants-behind-4375436</guid>
+            <dc:creator><![CDATA[Ananta Neelim]]></dc:creator>
+            <pubDate>Sat, 02 Jan 2027 11:53:35 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Column by Mahfuz Anam / We must make 2027 a turning point for Bangladesh]]></title>
@@ -53,12 +61,10 @@
             <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[We cannot chase economic glory while neglecting the informal sector]]></title>
-            <description><![CDATA[By Sayeed Ahmed]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/we-cannot-chase-economic-glory-while-neglecting-the-informal-sector-4374806</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/we-cannot-chase-economic-glory-while-neglecting-the-informal-sector-4374806</guid>
-            <dc:creator><![CDATA[Sayeed Ahmed]]></dc:creator>
-            <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+            <title><![CDATA[Make cigarettes less affordable]]></title>
+            <link>https://www.thedailystar.net/opinion/editorial/news/make-cigarettes-less-affordable-4375416</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/make-cigarettes-less-affordable-4375416</guid>
+            <pubDate>Sat, 02 Jan 2027 11:53:35 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Why should taxpayers pay for bureaucrats’ luxury?]]></title>
@@ -91,10 +97,12 @@
             <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Verify overseas jobs before clearance]]></title>
-            <link>https://www.thedailystar.net/opinion/editorial/news/verify-overseas-jobs-clearance-4372106</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/editorial/news/verify-overseas-jobs-clearance-4372106</guid>
-            <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[We cannot chase economic glory while neglecting the informal sector]]></title>
+            <description><![CDATA[By Sayeed Ahmed]]></description>
+            <link>https://www.thedailystar.net/opinion/views/news/we-cannot-chase-economic-glory-while-neglecting-the-informal-sector-4374806</link>
+            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/we-cannot-chase-economic-glory-while-neglecting-the-informal-sector-4374806</guid>
+            <dc:creator><![CDATA[Sayeed Ahmed]]></dc:creator>
+            <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Khaleda Zia and the daughters who grew up]]></title>
@@ -142,14 +150,6 @@
             <link>https://www.thedailystar.net/opinion/views/news/one-year-after-the-tobacco-control-ordinance-where-do-we-stand-4373526</link>
             <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/one-year-after-the-tobacco-control-ordinance-where-do-we-stand-4373526</guid>
             <dc:creator><![CDATA[Mohammad Ihtesham Hassan]]></dc:creator>
-            <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[India’s costly choice to indulge an ousted foreign leader]]></title>
-            <description><![CDATA[By Kamal Ahmed]]></description>
-            <link>https://www.thedailystar.net/opinion/views/news/indias-costly-choice-indulge-ousted-foreign-leader-4373021</link>
-            <guid isPermaLink="true">https://www.thedailystar.net/opinion/views/news/indias-costly-choice-indulge-ousted-foreign-leader-4373021</guid>
-            <dc:creator><![CDATA[Kamal Ahmed]]></dc:creator>
             <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
